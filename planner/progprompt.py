@@ -43,6 +43,7 @@ class ProgPrompt:
         kinematic_priors: dict | None = None,
         canonical_type: str | None = None,
         task_spec=None,
+        success_conditions: str | None = None,
     ) -> str | None:
         priors = dict(DEFAULT_KINEMATIC_PRIORS)
         if kinematic_priors:
@@ -97,6 +98,10 @@ class ProgPrompt:
         elif canonical_type:
             spec_block = f"\nCANONICAL TASK FAMILY: {canonical_type}"
 
+        conditions_block = ""
+        if success_conditions:
+            conditions_block = "\n\nTASK SUCCESS CONDITIONS (checked after execution):\n" + success_conditions.strip()
+
         prompt = f"""Synthesize flat executable Python lines to accomplish the robotic manipulation task.
 
 AVAILABLE PRIMITIVE API:
@@ -120,7 +125,7 @@ CALIBRATED KINEMATIC PARAMETERS:
 - Diagonal dual-axis (both X and Y) offset: {priors['diagonal_delta']:.3f} m
 - Re-localize after home(): {priors['require_home_relocate']}{spec_block}
 
-USER TASK: "{task}"{rules_block}
+USER TASK: "{task}"{rules_block}{conditions_block}
 
 OBJECT COLOR ALIASES:
 - kırmızı/red -> "red_cube", mavi/blue -> "blue_cube", yeşil/green -> "green_cube", sarı/yellow -> "yellow_cube"
