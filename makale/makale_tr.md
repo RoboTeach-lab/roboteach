@@ -214,7 +214,7 @@ RoboTeach, deneme sonu geri bildirimiyle görev ailesine göre hareket ayarları
 
 ## Veri ve Kod Erişimi ve Beyanlar
 
-Tüm PyBullet simülasyon ortamları, kalibre dört bakışlı RGB-D algılama modülleri, kanonik görev ontolojisi ayrıştırıcıları, AST korumalı PD becerileri, kıyaslama betikleri ve JSON sonuç dosyaları proje deposunda (`https://github.com/Mahmut-OZTURK/robotech`) açık erişimli olarak sunulmaktadır. Bu araştırma herhangi bir kamu, ticari veya kâr amacı gütmeyen kuruluştan dış finansman almamıştır. Yazarlar herhangi bir çıkar çatışması bulunmadığını beyan eder.
+Tüm PyBullet simülasyon ortamları, kalibre dört bakışlı RGB-D algılama modülleri, kanonik görev ontolojisi ayrıştırıcıları, AST korumalı PD becerileri, kıyaslama betikleri ve JSON sonuç dosyaları proje deposunda (`https://github.com/RoboTeach-lab/roboteach`) açık erişimli olarak sunulmaktadır. Bu araştırma herhangi bir kamu, ticari veya kâr amacı gütmeyen kuruluştan dış finansman almamıştır. Yazarlar herhangi bir çıkar çatışması bulunmadığını beyan eder.
 
 ## Kaynaklar
 

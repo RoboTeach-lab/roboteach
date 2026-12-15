@@ -214,7 +214,7 @@ RoboTeach uses trial-end feedback to adjust motion settings and execution rules 
 
 ## Data and Code Availability and Declarations
 
-All PyBullet simulation environments, calibrated four-view RGB-D perception modules, canonical task ontology parsers, AST-guarded PD skills, benchmark runners, and JSON result artifacts are openly available in the project repository (`https://github.com/Mahmut-OZTURK/robotech`). This research received no external grant or financial support from any funding agency. The authors declare no competing financial or personal interests.
+All PyBullet simulation environments, calibrated four-view RGB-D perception modules, canonical task ontology parsers, AST-guarded PD skills, benchmark runners, and JSON result artifacts are openly available in the project repository (`https://github.com/RoboTeach-lab/roboteach`). This research received no external grant or financial support from any funding agency. The authors declare no competing financial or personal interests.
 
 ## References
 

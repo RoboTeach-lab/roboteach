@@ -242,7 +242,7 @@ Bu çalışmada, doğal dil komutlarını robot hareketine dönüştüren ve eğ
 
 # Veri ve Kod Erişimi
 
-Simülasyon ortamı, algılama, görev ayrıştırma, kod üretimi ve kalibrasyon modülleri, deney betikleri ve tüm sonuç dosyaları https://github.com/Mahmut-OZTURK/robotech adresinde açık erişimle sunulmaktadır. Deneylerde kullanılan rastgele sahne numaraları ve model ayarları depodaki deney betiklerinde yer almaktadır.
+Simülasyon ortamı, algılama, görev ayrıştırma, kod üretimi ve kalibrasyon modülleri, deney betikleri ve tüm sonuç dosyaları https://github.com/RoboTeach-lab/roboteach adresinde açık erişimle sunulmaktadır. Deneylerde kullanılan rastgele sahne numaraları ve model ayarları depodaki deney betiklerinde yer almaktadır.
 
 # Beyanlar
 

@@ -17,7 +17,7 @@ Durum: ✅ yapıldı · 🧪 deney sonucunu bekliyor · ✍️ metinde yapılaca
 | H-h | Tartışma "Kalibrasyonun katkısı ise sınırlı kalmıştır." | Cümlenin önü yok, kopuk | Önceki paragrafa bağlanacak | ✍️ |
 | H-i | Sınırlılıklar: "Gerçek Franka Emika Panda robotuna geçişte…" | Elinde var mı? Hakem "neden denemedin" der; yumuşak geçilsin | Belirli robot adı ve adım adım geçiş planı çıkarılacak; genel ve kısa bir gelecek çalışma cümlesi kalacak | ✍️ |
 | H-j | Sonuç son cümle | Geliştirilen çerçeve öne çıkarılsın | Sonuç, çerçevenin bileşenleri ve yeniden kullanılabilirliğiyle yeniden yazılacak | ✍️ |
-| H-k | Veri erişimi: github.com/Mahmut-OZTURK/robotech | Kişisel hesap değil, ürün adına bir depo | RoboTeach-lab organizasyonu açıldı; depo devrediliyor → github.com/RoboTeach-lab/RoboTeach (devir sonrası teyit) | 👤 |
+| H-k | Veri erişimi: github.com/Mahmut-OZTURK/robotech | Kişisel hesap değil, ürün adına bir depo | RoboTeach-lab organizasyonu açıldı; depo devrediliyor → github.com/RoboTeach-lab/roboteach (devir tamamlandı; metinlerde güncellendi) | ✅ |
 
 ## Hakem raporu
 
