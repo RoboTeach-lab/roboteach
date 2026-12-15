@@ -1,0 +1,30 @@
+{
+  "cube": {
+    "single": 4.25,
+    "four": 2.74,
+    "single_xy": 4.25,
+    "single_z": 0.0,
+    "four_xy": 2.74,
+    "four_z": 0.01,
+    "n": 120
+  },
+  "brown_box": {
+    "single": 17.73,
+    "four": 3.23,
+    "single_xy": 17.01,
+    "single_z": 5.0,
+    "four_xy": 3.23,
+    "four_z": 0.0,
+    "n": 30
+  },
+  "obstacle_wall": {
+    "single": 55.01,
+    "four": 1.05,
+    "single_xy": 1.05,
+    "single_z": 55.0,
+    "four_xy": 1.05,
+    "four_z": 0.0,
+    "n": 30
+  },
+  "note": "RMSE in mm, all objects visible. Box and wall are tall objects: the overhead camera sees their top edges, so a single-view estimate places them too high and off-centre."
+}

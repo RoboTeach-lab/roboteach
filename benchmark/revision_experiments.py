@@ -9,7 +9,10 @@ finished (experiment, arm, task, repetition) cells are skipped on the next run.
   python benchmark/revision_experiments.py --exp nollm       # E4  rule-based planner without an LLM (no API cost)
   python benchmark/revision_experiments.py --exp verbal_emb  # E5  verbal correction with embedding retrieval
   python benchmark/revision_experiments.py --exp calib2      # E6  redesigned calibration (parameter search, gpt-6-luna judge)
-  python benchmark/revision_experiments.py --exp all         # everything above, in this order
+  python benchmark/revision_experiments.py --exp sensitivity # E7  realistic friction 0.3-0.6, poses for stricter thresholds
+  python benchmark/revision_experiments.py --exp judge_audit # E8  judges with/without positions, failure-type confusion
+  python benchmark/revision_experiments.py --exp sensitivity_rule  # E7b same as E7 for the LLM-free planner (no API)
+  python benchmark/revision_experiments.py --exp all         # everything above except E7b, in this order
 
 Every evaluation trial also records:
   * wall contact in the Obstacle task (robot or any cube touching the 11 cm wall at any physics step),
@@ -156,6 +159,34 @@ class WallContactMonitor:
                 break
 
 
+def _final_poses(env: RoboTeachEnv) -> dict:
+    """Position and orientation of every object at the end of a trial (for re-scoring with other thresholds)."""
+    out = {}
+    for name, oid in env.objects.items():
+        pos, orn = p.getBasePositionAndOrientation(oid, physicsClientId=env.client)
+        out[name] = [round(v, 5) for v in list(pos) + list(orn)]
+    return out
+
+
+def _apply_friction(env: RoboTeachEnv, spec: dict | None, seed: int) -> dict | None:
+    """Optional friction override, e.g. {"low": 0.3, "high": 0.6}: one value per cube and for the table, drawn per seed."""
+    if not spec:
+        return None
+    import random
+    rng = random.Random(seed * 7919 + 17)
+    lo, hi = float(spec["low"]), float(spec["high"])
+    used = {}
+    for name, oid in env.objects.items():
+        if name.endswith("_cube"):
+            f = rng.uniform(lo, hi)
+            p.changeDynamics(oid, -1, lateralFriction=f, physicsClientId=env.client)
+            used[name] = round(f, 3)
+    f = rng.uniform(lo, hi)
+    p.changeDynamics(env.table, -1, lateralFriction=f, physicsClientId=env.client)
+    used["table"] = round(f, 3)
+    return used
+
+
 # ---------------------------------------------------------------------------
 # Evaluation worker (one process per seed slice)
 # ---------------------------------------------------------------------------
@@ -196,6 +227,7 @@ def rev_worker(cfg: dict) -> dict:
             camera.set_perturbation(enabled=domain_rand, seed=seed, depth_noise_mm=3.0, extrinsics_mm=3.0, extrinsics_deg=1.5)
             env.reset()
             env.randomize(scene_cfg, seed=seed, domain_randomization=domain_rand)
+            friction = _apply_friction(env, cfg.get("friction"), seed)
             skills.home()
             skills.configure_params(priors)
             monitor.reset()
@@ -247,6 +279,8 @@ def rev_worker(cfg: dict) -> dict:
                 "wall_contact_robot_steps": monitor.robot_hits,
                 "wall_contact_cube_steps": monitor.cube_hits,
                 "trial_time_s": round(time.time() - t0, 2),
+                "final_poses": _final_poses(env),
+                "friction": friction,
                 **counts,
             })
     finally:
@@ -307,8 +341,11 @@ def _save(name: str, payload: dict):
     os.replace(tmp, _path(name))
 
 
+SEED_START = 0
+
+
 def _seeds(t_idx: int, n: int) -> list[int]:
-    return [3000 + t_idx * 100 + tr for tr in range(n)]
+    return [3000 + t_idx * 100 + tr for tr in range(SEED_START, SEED_START + n)]
 
 
 def _calibrated_settings() -> dict:
@@ -605,6 +642,8 @@ def exp_calib2(args):
     arms = {
         "default_no_lift": lambda it, i: (it["synonym_tr"], dict(base, priors=dict(DEFAULT_KINEMATIC_PRIORS))),
         "searched_no_lift": lambda it, i: (it["synonym_tr"], dict(base, priors=calib[it["id"]]["final_priors"])),
+        "oracle_searched_no_lift": lambda it, i: (it["synonym_tr"], dict(base, priors=dict(DEFAULT_KINEMATIC_PRIORS,
+                                                                                            **calib[it["id"]]["chosen_by_oracle"]))),
     }
     out = run_arms("e6_calibration_v2", arms, args, args.reps, {
         "purpose": "Redesigned calibration: 3x3 grid over two motion settings per task family, each candidate judged on "
@@ -613,8 +652,123 @@ def exp_calib2(args):
         "scenes_per_candidate": args.scenes_per_candidate,
         "search_space": SEARCH_SPACE,
         "calibration_seeds": "6000 + 100 * t_idx + s (disjoint from evaluation seeds 3000 + ...)",
+        "oracle_searched_no_lift": "upper bound: the candidate chosen by the simulator ground truth instead of the judge",
+        "default_no_lift": "also the 'four cameras + the same task instructions' baseline asked for by reviewer 2 (M1)",
     })
     return out
+
+
+# ---------------------------------------------------------------------------
+# E7  sensitivity: realistic friction (0.3-0.6); final poses allow re-scoring with stricter thresholds
+# ---------------------------------------------------------------------------
+REALISTIC_FRICTION = {"low": 0.3, "high": 0.6}
+
+
+def exp_sensitivity(args):
+    cal = _calibrated_settings()
+    arms = {
+        "four_cameras_lowfric": lambda it, i: (it["command_tr"], dict(use_multiview=True, use_ontology=False, use_checkpoints=False,
+                                                                      priors=dict(DEFAULT_KINEMATIC_PRIORS), auto_safe_lift=False,
+                                                                      friction=REALISTIC_FRICTION)),
+        "roboteach_lowfric": lambda it, i: (it["synonym_tr"], dict(use_multiview=True, use_ontology=True, use_checkpoints=True,
+                                                                   priors=cal[it["id"]]["priors"], auto_safe_lift=True,
+                                                                   rules=cal[it["id"]]["rules"], friction=REALISTIC_FRICTION)),
+    }
+    return run_arms("e7_sensitivity", arms, args, 1, {
+        "purpose": "Reviewer 2 M5: cube and table friction drawn from 0.3-0.6 per seed; final poses stored for stricter thresholds.",
+        "friction": REALISTIC_FRICTION,
+    })
+
+
+def exp_sensitivity_rule(args):
+    base = dict(use_multiview=True, use_ontology=True, use_checkpoints=True, planner="rule",
+                priors=dict(DEFAULT_KINEMATIC_PRIORS), auto_safe_lift=True)
+    arms = {"rule_planner_lowfric": lambda it, i: (it["synonym_tr"], dict(base, friction=REALISTIC_FRICTION)),
+            "rule_planner_nominal": lambda it, i: (it["synonym_tr"], dict(base))}
+    return run_arms("e7b_sensitivity_rule", arms, args, 1, {"purpose": "Same as E7 for the LLM-free planner (no API).",
+                                                             "friction": REALISTIC_FRICTION})
+
+
+# ---------------------------------------------------------------------------
+# E8  judge audit: two judges, with and without detected positions, failure-type confusion matrix
+# ---------------------------------------------------------------------------
+def _judge_worker(cfg: dict) -> list[dict]:
+    from evaluation.vlm_scorer import VLMScorer
+    item, t_idx, arm = cfg["item"], cfg["t_idx"], cfg["arm"]
+    cal = cfg["cal"]
+    env = RoboTeachEnv(headless=True, seed=500, include_container=True, include_obstacle=False)
+    camera = SimCamera(headless=True, physics_client_id=env.client)
+    loc = VisionLocator(camera, env.object_dimensions)
+    skills = RobotSkills(env.robot_id, env.objects, loc, control_mode="pd", realtime=False, physics_client_id=env.client)
+    cap = CaP(skills, physics_client_id=env.client)
+    planner = ProgPrompt()
+    ont = CanonicalTaskOntology(llm_client=None)
+    oracle = GroundTruthOracle(env)
+    judges = {m: VLMScorer(camera, model=m) for m in cfg["judges"]}
+    spec = ont.parse(item["command_tr"])
+    use_ont = arm == "roboteach"
+    cmd = item["synonym_tr"] if use_ont else item["command_tr"]
+    eval_spec = ont.parse(cmd)
+    priors = dict(cal["priors"]) if use_ont else dict(DEFAULT_KINEMATIC_PRIORS)
+    priors["auto_safe_lift"] = use_ont
+    checkpoints = ont.decompose_checkpoints(eval_spec) if use_ont else [cmd]
+    out = []
+    try:
+        for seed in cfg["seeds"]:
+            env.reset()
+            env.randomize(spec.to_scene_config(), seed=seed)
+            skills.home()
+            skills.configure_params(priors)
+            for cp in checkpoints:
+                loc.clear_cache()
+                objs, desc, _ = collect_scene(loc)
+                plan = planner.plan(task=cp, scene_description=desc, objects=objs, kinematic_priors=priors,
+                                    extra_instructions=cal["rules"] if use_ont else None,
+                                    canonical_type=eval_spec.canonical_type if use_ont else None,
+                                    task_spec=eval_spec if (use_ont and len(checkpoints) == 1) else None)
+                if not plan or not cap.execute(plan, scorer=None, enable_step_integrity=False):
+                    skills.home()
+                    break
+                skills.home()
+            gt = oracle.evaluate(spec)
+            loc.clear_cache()
+            det = loc.locate_all_detailed()
+            rec = {"task": item["id"], "arm": arm, "seed": seed, "oracle_success": bool(gt["success"]),
+                   "oracle_code": gt.get("failure_code"), "judges": {}}
+            for m, sc in judges.items():
+                for mode, d in (("with_positions", det), ("image_only", None)):
+                    t0 = time.time()
+                    v = sc.evaluate(item["command_tr"], perceived_details=d, prefer_multimodal=True, allow_pointcloud_fallback=False)
+                    rec["judges"][f"{m}|{mode}"] = {"success": bool(v.get("success")), "code": v.get("failure_code"),
+                                                    "error": bool(v.get("evaluation_error")), "latency_s": round(time.time() - t0, 2)}
+            out.append(rec)
+    finally:
+        env.close()
+    return out
+
+
+def exp_judge_audit(args):
+    payload = _load("e8_judge_audit")
+    done = {(r["task"], r["arm"]) for r in payload.get("records", [])}
+    cal = _calibrated_settings()
+    judges = ["gpt-4.1", "gpt-6-luna"]
+    cfgs = []
+    for t_idx, item in enumerate(BENCHMARK_TASKS):
+        for arm in ("four_cameras", "roboteach"):
+            if (item["id"], arm) in done:
+                continue
+            seeds = [7000 + t_idx * 100 + k + (0 if arm == "four_cameras" else 50) for k in range(args.audit_per_cell)]
+            cfgs.append({"item": item, "t_idx": t_idx, "arm": arm, "seeds": seeds, "cal": cal[item["id"]], "judges": judges})
+    payload["protocol"] = {"purpose": "Reviewer 1 4.6 / Reviewer 2 M7: both judges with and without detected positions, "
+                                      "failure-type agreement with the simulator; new scenes (7000 + ...).",
+                           "judges": judges, "per_cell": args.audit_per_cell}
+    ctx = multiprocessing.get_context("spawn")
+    with ProcessPoolExecutor(max_workers=max(1, args.workers), mp_context=ctx) as pool:
+        for cfg, recs in zip(cfgs, pool.map(_judge_worker, cfgs)):
+            payload.setdefault("records", []).extend(recs)
+            _save("e8_judge_audit", payload)
+            print(f"[e8] {cfg['item']['id']:<22} {cfg['arm']:<13} {sum(r['oracle_success'] for r in recs)}/{len(recs)} oracle successes", flush=True)
+    return payload
 
 
 EXPERIMENTS = {
@@ -624,6 +778,9 @@ EXPERIMENTS = {
     "nollm": exp_nollm,
     "verbal_emb": exp_verbal_emb,
     "calib2": exp_calib2,
+    "sensitivity": exp_sensitivity,
+    "sensitivity_rule": exp_sensitivity_rule,
+    "judge_audit": exp_judge_audit,
 }
 
 
@@ -638,12 +795,16 @@ def main():
     ap.add_argument("--judge-model", type=str, default="gpt-6-luna")
     ap.add_argument("--calib-iters", type=int, default=5)
     ap.add_argument("--scenes-per-candidate", type=int, default=3)
+    ap.add_argument("--seed-start", type=int, default=0, help="evaluate seeds start..start+trials-1 (for splitting a cell)")
+    ap.add_argument("--audit-per-cell", type=int, default=10, help="judge audit: scenes per task and arm (2 arms x 6 tasks)")
     args = ap.parse_args()
+    global SEED_START
+    SEED_START = args.seed_start
 
-    needs_api = args.exp != "nollm"
+    needs_api = args.exp not in ("nollm", "sensitivity_rule")
     if needs_api and not (os.getenv("OPENAI_API_KEY") or "").strip():
         raise SystemExit("OPENAI_API_KEY missing in .env")
-    order = list(EXPERIMENTS) if args.exp == "all" else [args.exp]
+    order = [e for e in EXPERIMENTS if e != "sensitivity_rule"] if args.exp == "all" else [args.exp]
     for name in order:
         print(f"===== {name} =====", flush=True)
         EXPERIMENTS[name](args)

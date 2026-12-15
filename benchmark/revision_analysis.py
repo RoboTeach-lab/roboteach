@@ -24,6 +24,51 @@ SHORT = {"T1_STACK_ORDERED": "Tower", "T2_ALIGN_ROW": "Row", "T3_DIAGONAL_PAIR":
          "T4_PLACE_INSIDE": "Box", "T5_UNSTACK_SWAP": "Swap", "T6_OBSTACLE_CLEARANCE": "Obstacle"}
 
 
+# --- Re-scoring of stacking tasks with stricter thresholds from the stored final poses (reviewer 2, M5) ---
+STACK_TASKS = {"T1_STACK_ORDERED": ["blue_cube", "red_cube", "green_cube", "yellow_cube"],
+               "T5_UNSTACK_SWAP": ["red_cube", "blue_cube"],
+               "T6_OBSTACLE_CLEARANCE": ["red_cube", "blue_cube"]}
+THRESHOLDS = {"paper (32 mm, 0.35 rad)": (0.032, 0.35), "strict (20 mm, 0.20 rad)": (0.020, 0.20),
+              "very strict (10 mm, 0.10 rad)": (0.010, 0.10)}
+
+
+def _tilt(q):
+    x, y, z, w = q
+    r22 = 1 - 2 * (x * x + y * y)
+    return math.acos(max(-1.0, min(1.0, abs(r22))))
+
+
+def stack_ok(poses: dict, order: list[str], xy_max: float, tilt_max: float) -> bool:
+    for name in ("red_cube", "blue_cube", "green_cube", "yellow_cube"):
+        pz = poses.get(name)
+        if pz and (pz[2] < 0.36 or abs(pz[0]) > 0.58 or abs(pz[1]) > 0.58):
+            return False
+    if poses[order[0]][2] > 0.475:
+        return False
+    for lo, up in zip(order[:-1], order[1:]):
+        a, b = poses[lo], poses[up]
+        if b[2] - a[2] < 0.036:
+            return False
+        if math.hypot(b[0] - a[0], b[1] - a[1]) > xy_max or _tilt(b[3:7]) > tilt_max:
+            return False
+    return True
+
+
+def threshold_table(reps: dict) -> dict | None:
+    """Success on the three stacking tasks under each threshold, summed over repetitions that stored poses."""
+    out = {k: 0 for k in THRESHOLDS}
+    n = 0
+    for cells in reps.values():
+        for t, order in STACK_TASKS.items():
+            for r in cells.get(t, {}).get("records", []):
+                if "final_poses" not in r:
+                    continue
+                n += 1
+                for k, (xy, tl) in THRESHOLDS.items():
+                    out[k] += int(bool(r["success"]) and stack_ok(r["final_poses"], order, xy, tl)) if k != "paper (32 mm, 0.35 rad)" else int(bool(r["success"]))
+    return {"trials": n, **out} if n else None
+
+
 def ok(rec: dict, strict_wall: bool) -> bool:
     if not rec["success"]:
         return False
@@ -81,6 +126,9 @@ def summarise_arm(reps: dict) -> dict:
         pooled += s
         pooled_strict += s2
         n_pooled += len(o)
+    th = threshold_table(reps)
+    if th:
+        res["stacking_thresholds"] = th
     if totals:
         res["mean"] = round(statistics.mean(totals), 2)
         res["sd"] = round(statistics.stdev(totals), 2) if len(totals) > 1 else 0.0
@@ -146,6 +194,10 @@ def main():
             lines.append(f"| {arm} | {len(s['reps'])} | {s['mean']} ± {s['sd']} | {s['pooled_pct']} [{s['pooled_ci95_pct'][0]}–{s['pooled_ci95_pct'][1]}] | "
                          f"{s['mean_strict']} ± {s['sd_strict']} | {r1['per_task']} | {sum(v['ast_rejected'] for v in s['reps'].values())} | "
                          f"{sum(v['empty_plans'] for v in s['reps'].values())} | {r1['mean_trial_time_s']} |")
+        lines.append("")
+        for arm, s in arms.items():
+            if s.get("stacking_thresholds"):
+                lines.append(f"- {arm} stacking tasks under stricter thresholds: {s['stacking_thresholds']}")
         lines.append("")
     lines += ["## Paired tests (exact McNemar, Holm-Bonferroni over all tests below)", "", "| comparison | b | c | p | p (Holm) |", "|---|---|---|---|---|"]
     for k, v in tests.items():

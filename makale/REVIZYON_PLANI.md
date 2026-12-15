@@ -17,7 +17,7 @@ Durum: ✅ yapıldı · 🧪 deney sonucunu bekliyor · ✍️ metinde yapılaca
 | H-h | Tartışma "Kalibrasyonun katkısı ise sınırlı kalmıştır." | Cümlenin önü yok, kopuk | Önceki paragrafa bağlanacak | ✍️ |
 | H-i | Sınırlılıklar: "Gerçek Franka Emika Panda robotuna geçişte…" | Elinde var mı? Hakem "neden denemedin" der; yumuşak geçilsin | Belirli robot adı ve adım adım geçiş planı çıkarılacak; genel ve kısa bir gelecek çalışma cümlesi kalacak | ✍️ |
 | H-j | Sonuç son cümle | Geliştirilen çerçeve öne çıkarılsın | Sonuç, çerçevenin bileşenleri ve yeniden kullanılabilirliğiyle yeniden yazılacak | ✍️ |
-| H-k | Veri erişimi: github.com/Mahmut-OZTURK/robotech | Kişisel hesap değil, ürün adına bir depo | Yeni organizasyon/depo açılıp aktarılacak; bağlantı güncellenecek (hakem W7 ile aynı) | 👤 |
+| H-k | Veri erişimi: github.com/Mahmut-OZTURK/robotech | Kişisel hesap değil, ürün adına bir depo | RoboTeach-lab organizasyonu açıldı; depo devrediliyor → github.com/RoboTeach-lab/RoboTeach (devir sonrası teyit) | 👤 |
 
 ## Hakem raporu
 
@@ -47,3 +47,30 @@ Durum: ✅ yapıldı · 🧪 deney sonucunu bekliyor · ✍️ metinde yapılaca
 Yatay RMSE: k = 0,82 → 8,5 mm; k = 1,0 → 4,5 mm; k = 1,2 → 2,9 mm.
 Eğik kameralar küpün iki yüzünü gördüğü için görünen noktaların ortancası merkeze r'den uzaktadır.
 Deneyler k = 0,82 ile yapıldığından makalede bu değer korunup ölçüm ve iyileştirme olanağı raporlanacak.
+
+## Girişe eklenecek 2025–2026 kaynakları (H-d)
+
+- K. Kawaharazuka, J. Oh, J. Yamada, I. Posner, Y. Zhu, "Vision-language-action models for robotics: A review towards real-world applications," *IEEE Access*, vol. 13, 2025, doi: 10.1109/ACCESS.2025.3609980. — Görülmemiş görevlere genelleme ve simülasyondan gerçeğe aktarım hâlâ çözülmemiş.
+- M. Ud Din, W. Akram, L. Saad Saoud, J. Rosell, I. Hussain, "Multimodal fusion with vision-language-action models for robotic manipulation: A systematic review," *Information Fusion*, vol. 129, Art. no. 104062, 2026, doi: 10.1016/j.inffus.2025.104062. — Karmaşık, uzun ufuklu görevleri birlikte sınayan kıyaslama ve simülatör eksikliği.
+
+## Kaynakça notları
+
+- Hakemin "[9]'daki XX yer tutucusu" dediği değer hata değildir: RSS 2024 bildirileri "Robotics: Science and Systems XX" cildindedir ve DOI 10.15607/RSS.2024.XX.090 doğrudur (roboticsproceedings.org/rss20/p090.html). Kaynakta cilt adı açıkça yazılacak; π0 için de aynı biçimde "XXI".
+- [37] Voyager (TMLR 2024), [38] Eureka (ICLR 2024), [39] Rocamonde vd. (ICLR 2024): sayfa numarası olmayan yayınlar; OpenReview bağlantıları eklenecek.
+
+## Hakem 2 (ikinci rapor, M1–M9) — ek maddeler ve durum
+
+| # | Talep | Durum |
+|---|---|---|
+| M1 | Dört kamera + aynı görev talimatları; LLM'siz deterministik planlayıcı; tüm istemler | E6 `default_no_lift` kolu = "dört kamera + aynı talimatlar" (güvenli yükselme yok) 🧪 · LLM'siz planlayıcı ✅ (161/180; DR 154; gerçekçi sürtünme 169) · istemler Ek B ✅ |
+| M2 | Ayrıştırıcısız 71 vs 106; 71'in "sözel (doğrudan)" ile aynı olması | Kök neden bulundu (Swap'ı yasaklayan öğrenilmiş kural) + E2 🧪 · 71 = 71 tesadüf: görev bazında 5/5/23/6/2/30 ve 3/4/23/7/7/27 ✅ |
+| M3 | Kalibrasyon katkısı; kasıtlı yanlış başlangıç | E1: kalibrasyonlu 152,3 ± 1,5 vs kalibrasyonsuz 151,3 ± 3,1, üç tekrarda p ≥ 0,66 ✅ · E6 parametre araması + simülatör-gerçeği üst sınır kolu 🧪 |
+| M4 | 3–5 tekrar, ort. ± SS | E1 3 tekrar ✅ |
+| M5 | Eşik duyarlılığı, gerçekçi sürtünme, çarpışma sayımı, Row boşluğu terimi | Sıkı eşik yeniden puanlama ✅ (RoboTeach istif 135→120→85 /150; dört kamera 109→99→87) · gerçekçi sürtünme: kural planlayıcı ✅, RoboTeach/dört kamera E7 🧪 · çarpışma ✅ · Row: 46–95 mm merkezden merkeze uzaklık (oracle) — metinde "merkezler arası uzaklık" yazılacak ✍️ |
+| M6 | 0,82; kutu modeli oturtma; nesne türüne göre RMSE; derinlik doğrusallaştırma; Row'da yan kamerasız düşüş; Tablo 5 birimi | 0,82 ölçümü ✅ · nesne türüne göre RMSE ✅ (küp 4,3/2,7 mm; kutu 17,7/3,2; duvar 55,0/1,1 — tek/dört) · derinlik near/far ile doğrusallaştırılıyor (camera.py) ✅ · Row mekanizması ✅: yan kamerasız kolda robot kolu bir sonraki küpü tepe kamerasından gizliyor, konum sorgusu boş dönüyor → kavrama hatası · Tablo 5 birimi: nesne başına ✍️ · kutu modeli oturtma: k ölçümüyle yanıt + gelecek çalışma ✍️ |
+| M7 | Hakem neden VLM; konumsuz hakem; haksız ret; neden gpt-4.1; aynı aile; hata türü karışıklık matrisi | E8 🧪 · gerekçe metinde ✍️ |
+| M8 | Model sürümü, ayarlar, PD kazançları, T, yerçekimi, sabitler | Ek A ✅ · Düzeltme: denetleyici PyBullet POSITION_CONTROL (Kp 0,28, Kd 1,05, tork sınırı 240/140 N·m, 160 adım = 0,67 s, yerçekimi telafisi motor kısıtı içinde) — Denklem 4 metni düzeltilecek ✍️ · açık ağırlıklı model: isteğe bağlı, gelecek çalışma |
+| M9 | Gerçek robot / iddiaları "simülasyonda" daralt | Başlık ve iddialar "simülasyonda" ✍️ (H-i ile uyumlu) |
+| Minör | LLM+P, AutoTAMP, KnowNo, DoReMi, Socratic Models; "kutu" çok anlamlılığı; Swap başlangıç durumu; yeniden ölçüm neden varsayılan değil; silindir r; Denklem 4 yerçekimi; Wilson; TOST/eşdeğerlik dili; Holm ✅; 23 hata analizi; hakem denetimi örneklemi; gürültü dağılımı (Gauss); Türkçe şekiller; Şekil 3a kamera yerleşimi; görev adları italik; öz kısaltma; arXiv DOI → bildiri DOI; Diffusion Policy yılı | ✍️ |
+
+Kaynak bilgileri doğrulandı: LLM+P (arXiv:2304.11477, 2023) · AutoTAMP (ICRA 2024, ss. 6695–6702) · KnowNo (CoRL 2023, PMLR 229:661–682) · DoReMi (arXiv:2307.00329, 2023) · Socratic Models (ICLR 2023).
