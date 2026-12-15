@@ -74,3 +74,25 @@ Deneyler k = 0,82 ile yapıldığından makalede bu değer korunup ölçüm ve i
 | Minör | LLM+P, AutoTAMP, KnowNo, DoReMi, Socratic Models; "kutu" çok anlamlılığı; Swap başlangıç durumu; yeniden ölçüm neden varsayılan değil; silindir r; Denklem 4 yerçekimi; Wilson; TOST/eşdeğerlik dili; Holm ✅; 23 hata analizi; hakem denetimi örneklemi; gürültü dağılımı (Gauss); Türkçe şekiller; Şekil 3a kamera yerleşimi; görev adları italik; öz kısaltma; arXiv DOI → bildiri DOI; Diffusion Policy yılı | ✍️ |
 
 Kaynak bilgileri doğrulandı: LLM+P (arXiv:2304.11477, 2023) · AutoTAMP (ICRA 2024, ss. 6695–6702) · KnowNo (CoRL 2023, PMLR 229:661–682) · DoReMi (arXiv:2307.00329, 2023) · Socratic Models (ICLR 2023).
+
+## Sonuçtan bağımsız düzeltmeler — uygulandı (15 Aralık 2026)
+
+LaTeX (TR `latex/main.tex`, EN `latex/main_en.tex`), ekler (`latex/ekler_tr.tex`, `latex/ekler_en.tex`), kaynakça ve Şekil 1 ile 3 güncellendi. Düzeltme betikleri `rev/` altında.
+
+- Hoca: a (öz cümlesi), b (öz: kesin McNemar), c (robot manipülasyonu), d (Kawaharazuka 2025, Ud Din 2026), e (3.5 başlığı + güvenli yükselme tanımı), f (180 sahne açıklaması), g (4.2 başlığı), h (kalibrasyon cümlesi bağlandı), i (gerçek robot paragrafı yumuşatıldı), j (sonuçta çerçeve vurgusu), k (depo bağlantısı) ✅
+- Başlık "Simülasyonda" ile daraltıldı, kalibrasyon başlıktan çıkarıldı; 4 yazar ve yeni e-postalar ✅
+- İlgili çalışmalar: LLM+P, AutoTAMP, KnowNo, DoReMi, Socratic Models + yapılandırılmış çıktı tartışması ✅
+- Giriş: "tüm açık çevrim yöntemler" genellemesi daraltıldı; "lost in the middle" gerekçesi kaldırıldı ✅
+- Yöntem: masa yüksekliği ve koordinat sistemi, nominal sürtünme, kamera dış/iç parametreleri (Ek A), derinlik doğrusallaştırma, 24 nokta gerekçesi, 0,82 katsayısının kaynağı ve ölçümü, u_xy normalizasyonu, Denklem 3 sabitleri, Denklem 4 düzeltmesi (POSITION_CONTROL, kazançlar, tork sınırları, T, yerçekimi), model kimliği ve ayarları, AST ret politikası, komut imzaları (Ek A), istemler (Ek B) ✅
+- "kutu" çok anlamlılığı, Swap başlangıç durumunun dilden alınması, yeniden ölçümün neden varsayılan olmadığı, Tablo 2 değerlerinin kaynağı ve 62 mm / üç nokta çakışması, kalibrasyonun başvuru tablosu olduğu ✅
+- Hakem: neden VLM, neden üç kamera, konum verildiği, gpt-4.1 seçimi, aynı aile yanlılığı ✅
+- İstatistik: Holm, eşdeğerlik dili (TOST yerine güven aralığı), Gauss gürültü, tekrar sayısı ✅
+- Tablo 1: Row merkezden merkeze tanımı, Diagonal her çift, eşik gerekçesi ve sıkı eşik notu, Obstacle temas kaydı ✅
+- Tablo 5 birimi (nesne başına ölçüm), silindir/prizmada r = 25 mm ✅
+- Görev adları italik ve ilk geçişte Türkçe karşılıklı ✅
+- Kaynakça: arXiv DOI'leri PMLR/RSS/ICLR bağlantılarıyla değiştirildi, RSS cilt adları (XX, XXI) açık yazıldı, Diffusion Policy 2025, OpenVLA-OFT RSS DOI ✅
+- Şekil 1 (AST, güvenli yükselme, kalibrasyon kayıtları) ve Şekil 3 (0,82·r, kamera yerleşimi) TR ve EN yeniden çizildi ✅
+- Üretken YZ beyanı taslağı yazıldı (yazarlar onaylamalı) ✍️; CRediT yazarlarca doldurulacak 👤
+
+### Sonuçlara bağlı olarak bekleyenler
+Öz ve sayılar, Tablo 3–6 (ort. ± SS, Wilson GA, Holm, duvar teması, sıkı eşik, sürtünme), W2 ayrıştırması, E3/E5/E6/E8 bölümleri, kalibrasyon tartışması, 23 hata analizi, Şekil 4 (TR/EN, hata çubuklu), hakem denetimi örneklemi, "dört yöntem" sayımı, `makale_tr_v2.md` → docx ve Google Doc eşitlemesi, iki hakeme yanıt mektubu.

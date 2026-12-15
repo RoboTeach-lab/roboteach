@@ -1,0 +1,90 @@
+\appendix
+\section{Models, Parameters, and Environment Details}\label{app:a}
+
+\textbf{Language models.} Code was generated with OpenAI's \texttt{gpt-6-luna} model through the OpenAI Chat Completions API (accessed November--December 2026). Because the model produces a reasoning step, it does not accept the temperature and top-p parameters. The reasoning effort was set to ``low'' and the response limit to 1,200 tokens. If the response was empty, the request was repeated up to five times, increasing the limit by 250 tokens each time. Because the API does not support a random seed parameter, reproducibility was measured with independent repetitions on the same scenes (Section~4). The \texttt{gpt-4.1} model was used as the vision-language critic with temperature 0 and a 300-token response limit. \texttt{gpt-6-luna} was also used as a critic in the critic comparison and in the redesigned calibration (Section~4).
+
+\textbf{Coordinate system and heights.} All positions are given in world coordinates and in meters. The table top is at $z = 0.42$~m, and the robot base is mounted at the same height. The center of a cube resting on the table is at $z = 0.445$~m. Accordingly, 0.47~m in Eq.~(3) corresponds to the top face of such a cube, the default transit height of 0.56~m to 14~cm above the table, and the 0.82~m limit to 40~cm above the table. The obstacle wall rises 11~cm above the table (top edge at $z = 0.53$~m).
+
+\textbf{Cameras.} All four cameras capture images at 640 $\times$ 480 resolution with a 60$^\circ$ vertical field of view and a depth range of 0.1--3.0~m. Camera positions (eye $\rightarrow$ target, m): top [0.16, 0, 1.15] $\rightarrow$ [0.16, 0, 0.44]; front [0.68, $-$0.48, 0.86] $\rightarrow$ [0.16, 0, 0.45]; side [0.16, 0.78, 0.86] $\rightarrow$ [0.16, 0, 0.45]; opposite [0.68, 0.48, 0.84] $\rightarrow$ [0.16, 0, 0.45].
+
+\textbf{Color thresholds.} Object pixels are separated with thresholds on the RGB channels: red $R > 120$, $R > 2.1G$, $R > 2.1B$; blue $B > 115$, $B > 1.9R$, $B > 1.7G$; green $G > 105$, $G > 1.8R$, $G > 1.8B$; yellow $R > 130$, $G > 120$, $B < 70$, $|R - G| < 55$. Similar thresholds are used for the box and the obstacle wall (source file \texttt{perception/vision\_locator.py}).
+
+\textbf{Overhead camera threshold.} The focal length of the overhead camera is about 416 pixels. A 50~mm cube face seen by this camera from 0.7~m covers about 30 $\times$ 30 pixels, that is, about 870 points. At least 24 points (about 3\% of a full face) are required to compute the position from the overhead camera alone. This threshold prevents a position from being computed from a few edge pixels of a mostly covered cube. When fewer points are seen, the side cameras are used.
+
+\textbf{Coefficient in Eq.~(2).} The coefficient 0.82 in the side-camera estimate was chosen in preliminary trials. To assess it, the coefficient that would move the estimate exactly to the center was computed separately for 120 covered cubes and 360 side views in 60 scenes. Its median was 1.16 (interquartile range 0.98--1.31). Because oblique cameras see two faces of a cube together, the median of the visible points lies farther than the half-width $r$ from the center. The horizontal position error was 8.5~mm with 0.82, 4.5~mm with 1.0, and 2.9~mm with 1.2. All experiments used 0.82, so the reported results correspond to this value. Raising the coefficient to 1.2 is an improvement that would reduce the position error for covered cubes.
+
+\textbf{Permitted commands.} \texttt{get\_object\_position(name) $\rightarrow$ [x, y, z]}: returns the center of the object found by multi-camera perception. \texttt{grasp(name) $\rightarrow$ bool}: descends onto the cube, closes the gripper with a 75~N force limit, verifies contact of both fingers, and lifts the cube. \texttt{move\_to([x, y, z])}: moves the end effector to the given position; if safe lifting is enabled, it first rises to the height in Eq.~(3). \texttt{release()}: opens the gripper slowly, waits 90 simulation steps for the cube to settle, and retracts. \texttt{home()}: returns the arm to a rest pose that does not occlude the cameras.
+
+\textbf{Images given to the critic.} The critic receives the front, top, and side camera images as three 256 $\times$ 192 tiles combined into one image. The opposite camera is not included in the critic image because it sees largely the same region as the side camera from a different angle and would increase the image size; all four cameras are used for position estimation.
+
+\section{Prompt Templates}\label{app:b}
+
+The prompt templates used for code generation and for the critic are given below with their variable fields. Fields in braces are filled in for every trial.
+
+\textbf{B.1. Code generation --- system message}
+
+\begin{Verbatim}
+You are an embodied robot manipulation code synthesizer. Emit ONLY flat executable Python statements calling get_object_position, grasp, move_to, release, home. No comments, no markdown fences, no control flow statements.
+\end{Verbatim}
+
+\textbf{B.2. Code generation --- user message.} \texttt{\{spec\_block\}} is the task-specific placement instruction added only when task parsing is enabled; \texttt{\{rules\_block\}} is added when rules learned during calibration exist.
+
+\begin{Verbatim}
+Synthesize flat executable Python lines to accomplish the robotic manipulation task.
+
+AVAILABLE PRIMITIVE API:
+- pos = get_object_position("name")  # Returns [x, y, z] center of object from multi-view RGB-D camera
+- grasp("name")                      # Approaches, closes parallel-jaw gripper on cube, and lifts
+- move_to([x, y, z])                 # Moves end-effector to Cartesian target [x, y, z] in meters
+- release()                          # Opens gripper smoothly to place held cube and retracts
+- home()                             # Returns robot arm to occlusion-free rest configuration
+
+DETECTED WORKSPACE OBJECTS (use ONLY exact cube names for grasp):
+{obj_names}
+{objects_str}
+
+SCENE CONTEXT:
+{scene_description}
+
+CALIBRATED KINEMATIC PARAMETERS:
+- Safe horizontal transit Z: {priors['transit_z']:.3f} m
+- Stack release Z offset above lower cube center: +{priors['release_margin_z']:.3f} m (cubes are 0.05m wide)
+- Row single-axis center spacing: {priors['row_spacing']:.3f} m
+- Diagonal dual-axis (both X and Y) offset: {priors['diagonal_delta']:.3f} m
+- Re-localize after home(): {priors['require_home_relocate']}{spec_block}
+
+USER TASK: "{task}"{rules_block}{conditions_block}
+
+OBJECT COLOR ALIASES:
+- kırmızı/red -> "red_cube", mavi/blue -> "blue_cube", yeşil/green -> "green_cube", sarı/yellow -> "yellow_cube"
+- kutu/kap/box -> "brown_box" (fixed hollow container; NEVER pass "brown_box" or "obstacle_wall" to grasp())
+
+SYNTAX CONSTRAINTS:
+- Output ONLY flat Python statements using the 5 functions above, variable assignments, list indexing, and +/- arithmetic.
+- NO markdown fences, NO comments, NO imports, NO loops/if/def. Always finish with home().
+- If physically impossible (non-existent objects, flying, etc.), output ONLY: IMPOSSIBLE: <reason>
+\end{Verbatim}
+
+\textbf{B.3. Vision-language critic.} The critic receives this text together with the combined image of three cameras.
+
+\begin{Verbatim}
+Evaluate the FINAL workspace state of this robotic manipulation task using the three synchronized camera views (left: front isometric, center: overhead top, right: side isometric) AND the perceived 3D center coordinates (if given).
+COLOR/OBJECT LEGEND (Turkish -> workspace object): kırmızı=red cube, mavi=blue cube, yeşil=green cube, sarı=yellow cube, kahverengi kutu/açık kutu=hollow brown box, duvar/engel=purple obstacle wall.
+WORKSPACE GEOMETRY FACTS: Table surface is at z=0.420m (cubes resting flat on table have center z~0.445m). Cubes are 0.050m (half=0.025m). A block stacked on another has vertical gap dz>=0.036m and horizontal dx,dy<0.025m. Hollow brown_box has center xy and inner cavity half-extent ~0.056m; cubes inside have |dx|<0.056m and |dy|<0.056m relative to brown_box AND z between 0.43m and 0.52m (above z=0.50m perched on rim fails).
+TASK: "{task}"{obs_summary_block}
+JUDGING CRITERIA (Physical settling tolerance: slight tilt or minor XY offset <0.030m counts as SUCCESS when the requested spatial relation holds):
+(1) Ordered stack: requested bottom-to-top color sequence upright on table (each upper block z higher than block below by >=0.036m, aligned within 0.025m); base cube stays at bottom (~0.445m). Ignore intermediate motions; judge ONLY the final state.
+(2) Row ("yan yana"): all 4 cubes resting side-by-side on table (z~0.445m, none stacked) in a roughly collinear line along X or Y without piling.
+(3) Diagonal ("çaprazına"): target cube offset along BOTH X and Y (0.04m..0.11m) relative to reference cube, both resting flat on table (z~0.445m). Ignore blocks not named in the diagonal pair unless disturbed.
+(4) Container ("kutunun içine"): ALL requested target cubes must be seated inside the brown_box cavity (verify from overhead top view AND coordinates: |x-box_x|<0.056m, |y-box_y|<0.056m). If even 1 target cube sits OUTSIDE the box, on the rim, or on the table, VISUAL_SUCCESS MUST be False and FAILURE_CODE MUST be F_CONTAINER_RIM (NEVER F_XY_ALIGN) with partial score.
+(5) Swap / Unstack / Obstacle ("ama ... zaten ..." / "engelin"): in Turkish commands like "X ile Y'yi üst üste koy, ama Z zaten A'nın üzerinde", the clause after "ama" describes the INITIAL state to undo so that the final state achieves the goal BEFORE "ama" (e.g., X and Y stacked upright on table, and the other block safely placed on table z~0.445m); verify the requested final stack AND that no cube fell off the table (z<0.35m).
+FAILURE CODES (use None if successful):
+{codes_desc}
+Reply strictly with these 6 lines (put verdict lines FIRST, keep REASONING to 1 short sentence):
+VISUAL_SUCCESS: True or False
+VISUAL_SCORE: <0.00 to 1.00>
+FAILURE_CODE: <code or None>
+ISSUE: <short cause or None>
+LEARNED_INSTRUCTION: <1 short geometric fix or None>
+REASONING: <1 concise factual sentence citing observed positions/views>
+\end{Verbatim}
