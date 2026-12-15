@@ -1,0 +1,136 @@
+{
+  "by_experiment": {
+    "e4_rule_planner": {
+      "rule_planner": {
+        "reps": {
+          "rep1": {
+            "success": 161,
+            "trials": 180,
+            "ci95_pct": [
+              84.1,
+              93.14
+            ],
+            "success_wall_strict": 161,
+            "per_task": {
+              "Tower": 18,
+              "Row": 28,
+              "Diagonal": 25,
+              "Box": 30,
+              "Swap": 30,
+              "Obstacle": 30
+            },
+            "obstacle_wall_contacts": 0,
+            "ast_rejected": 0,
+            "empty_plans": 0,
+            "runtime_errors": 3,
+            "plans": 210,
+            "mean_trial_time_s": 4.82,
+            "llm_calls": 0,
+            "completion_tokens": 0
+          }
+        },
+        "mean": 161,
+        "sd": 0.0,
+        "mean_strict": 161,
+        "sd_strict": 0.0,
+        "pooled_pct": 89.44,
+        "pooled_ci95_pct": [
+          84.1,
+          93.14
+        ],
+        "pooled_strict_pct": 89.44,
+        "pooled_strict_ci95_pct": [
+          84.1,
+          93.14
+        ]
+      },
+      "rule_planner_dr": {
+        "reps": {
+          "rep1": {
+            "success": 154,
+            "trials": 180,
+            "ci95_pct": [
+              79.68,
+              89.95
+            ],
+            "success_wall_strict": 154,
+            "per_task": {
+              "Tower": 14,
+              "Row": 26,
+              "Diagonal": 27,
+              "Box": 29,
+              "Swap": 30,
+              "Obstacle": 28
+            },
+            "obstacle_wall_contacts": 0,
+            "ast_rejected": 0,
+            "empty_plans": 0,
+            "runtime_errors": 2,
+            "plans": 210,
+            "mean_trial_time_s": 4.78,
+            "llm_calls": 0,
+            "completion_tokens": 0
+          }
+        },
+        "mean": 154,
+        "sd": 0.0,
+        "mean_strict": 154,
+        "sd_strict": 0.0,
+        "pooled_pct": 85.56,
+        "pooled_ci95_pct": [
+          79.68,
+          89.95
+        ],
+        "pooled_strict_pct": 85.56,
+        "pooled_strict_ci95_pct": [
+          79.68,
+          89.95
+        ]
+      },
+      "rule_planner_no_lift": {
+        "reps": {
+          "rep1": {
+            "success": 128,
+            "trials": 180,
+            "ci95_pct": [
+              64.1,
+              77.24
+            ],
+            "success_wall_strict": 110,
+            "per_task": {
+              "Tower": 23,
+              "Row": 15,
+              "Diagonal": 19,
+              "Box": 24,
+              "Swap": 29,
+              "Obstacle": 18
+            },
+            "obstacle_wall_contacts": 30,
+            "ast_rejected": 0,
+            "empty_plans": 0,
+            "runtime_errors": 7,
+            "plans": 210,
+            "mean_trial_time_s": 3.14,
+            "llm_calls": 0,
+            "completion_tokens": 0
+          }
+        },
+        "mean": 128,
+        "sd": 0.0,
+        "mean_strict": 110,
+        "sd_strict": 0.0,
+        "pooled_pct": 71.11,
+        "pooled_ci95_pct": [
+          64.1,
+          77.24
+        ],
+        "pooled_strict_pct": 61.11,
+        "pooled_strict_ci95_pct": [
+          53.83,
+          67.93
+        ]
+      }
+    }
+  },
+  "paired_tests": {}
+}

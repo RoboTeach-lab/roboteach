@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 716" width="1200" height="716" font-family="Liberation Sans, Arial, Helvetica, sans-serif">
+  <defs>
+    <marker id="arr-navy" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f2942"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#b45309"/>
+    </marker>
+    <marker id="arr-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#6d28d9"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="716" fill="#ffffff"/>
+  <rect x="8" y="8" width="1184" height="700" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" rx="8"/>
+
+  <!-- Header -->
+  <rect x="8" y="8" width="1184" height="44" fill="#0f2942" rx="8"/>
+  <rect x="8" y="32" width="1184" height="20" fill="#0f2942"/>
+  <text x="600" y="37" text-anchor="middle" fill="#ffffff" font-size="20" font-weight="bold">RoboTeach Sistem Mimarisi ve Üç Ayrıştırılmış Çalışma Zaman Ölçeği</text>
+
+  <!-- Clear Feedback Corridor at y=56..78 -->
+  <path d="M 1160 571 L 1182 571 L 1182 68 L 850 68 L 850 122" fill="none" stroke="#b45309" stroke-width="2.2" stroke-dasharray="6,4" marker-end="url(#arr-amber)"/>
+  <rect x="632" y="56" width="436" height="22" fill="#fffbeb" stroke="#fcd34d" stroke-width="1" rx="4"/>
+  <text x="850" y="72" text-anchor="middle" fill="#b45309" font-size="13" font-weight="bold">Güncel Hareket Parametreleri ve Kurallar → Sonraki Deneme</text>
+
+  <!-- ==================== TIMESCALE B (TOP) ==================== -->
+  <rect x="24" y="84" width="1152" height="190" fill="#f8fafc" stroke="#2563eb" stroke-width="1.5" rx="8"/>
+  <rect x="24" y="84" width="1152" height="30" fill="#dbeafe" rx="8"/>
+  <rect x="24" y="102" width="1152" height="12" fill="#dbeafe"/>
+  <text x="40" y="105" fill="#1e3a8a" font-size="14" font-weight="bold">ZAMAN ÖLÇEĞİ B — Görev ve Alt-Hedefler Arası Yeniden Algılama (Ayrık Döngü; T5 Oracle Kapısız Bölünür)</text>
+
+  <rect x="38" y="126" width="174" height="106" fill="#ffffff" stroke="#64748b" stroke-width="1.5" rx="6"/>
+  <text x="125" y="149" text-anchor="middle" fill="#0f2942" font-size="15.5" font-weight="bold">Komut (TR / EN)</text>
+  <text x="125" y="172" text-anchor="middle" fill="#334155" font-size="13.5">Serbest doğal dil</text>
+  <text x="125" y="192" text-anchor="middle" fill="#334155" font-size="13.5">6 görev ailesi (T1–T6)</text>
+  <text x="125" y="212" text-anchor="middle" fill="#475569" font-size="13.5">+ iki dilli eş anlamlılar</text>
+
+  <line x1="212" y1="179" x2="236" y2="179" stroke="#0f2942" stroke-width="2" marker-end="url(#arr-navy)"/>
+
+  <rect x="240" y="126" width="224" height="106" fill="#eff6ff" stroke="#2563eb" stroke-width="1.7" rx="6"/>
+  <text x="352" y="149" text-anchor="middle" fill="#1e40af" font-size="15.5" font-weight="bold">Kanonik Görev Ontolojisi</text>
+  <text x="252" y="172" fill="#1e293b" font-size="13.5">• Deterministik aile + nesne</text>
+  <text x="262" y="190" fill="#1e293b" font-size="13.5">sırası, çiftler ve kap anahtarı</text>
+  <text x="252" y="213" fill="#1d4ed8" font-size="13.5" font-weight="bold">• T5 ayrımı: alt-hedefler (g1, g2)</text>
+
+  <line x1="464" y1="179" x2="488" y2="179" stroke="#0f2942" stroke-width="2" marker-end="url(#arr-navy)"/>
+
+  <rect x="492" y="126" width="224" height="106" fill="#eff6ff" stroke="#2563eb" stroke-width="1.7" rx="6"/>
+  <text x="604" y="149" text-anchor="middle" fill="#1e40af" font-size="15.5" font-weight="bold">4-Bakışlı RGB-D Algılama</text>
+  <text x="504" y="172" fill="#1e293b" font-size="13.5">• Önbelleği sil ve 4 kare çek</text>
+  <text x="504" y="192" fill="#1e293b" font-size="13.5">• Kromatik maske + yanal ışın</text>
+  <text x="504" y="212" fill="#1d4ed8" font-size="13.5" font-weight="bold">• Alt-hedef başına taze 3B poz</text>
+
+  <line x1="716" y1="179" x2="740" y2="179" stroke="#0f2942" stroke-width="2" marker-end="url(#arr-navy)"/>
+
+  <rect x="744" y="126" width="212" height="106" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.7" rx="6"/>
+  <text x="850" y="149" text-anchor="middle" fill="#115e59" font-size="15.5" font-weight="bold">Politika Sentezleyicisi</text>
+  <text x="850" y="170" text-anchor="middle" fill="#0f766e" font-size="13.5" font-weight="bold">(gpt-6-luna, reasoning=low)</text>
+  <text x="756" y="192" fill="#1e293b" font-size="13.5">• 3B poz + ontoloji çıktısı</text>
+  <text x="756" y="212" fill="#1e293b" font-size="13.5">• Kalibre parametre ve kurallar</text>
+
+  <line x1="956" y1="179" x2="980" y2="179" stroke="#0f2942" stroke-width="2" marker-end="url(#arr-navy)"/>
+
+  <rect x="984" y="126" width="176" height="106" fill="#ffffff" stroke="#0f2942" stroke-width="1.7" rx="6"/>
+  <text x="1072" y="149" text-anchor="middle" fill="#0f2942" font-size="15" font-weight="bold">AST Güvenlik Kalkanı</text>
+  <text x="994" y="172" fill="#1e293b" font-size="13">• 5 ilkel + min/max izni</text>
+  <text x="994" y="192" fill="#1e293b" font-size="13">• Döngü &amp; import engeli</text>
+  <text x="994" y="212" fill="#dc2626" font-size="13" font-weight="bold">• Kavrama temas kontrolü</text>
+
+  <rect x="380" y="240" width="656" height="24" fill="#eff6ff" stroke="#93c5fd" stroke-width="1" rx="4"/>
+  <text x="708" y="257" text-anchor="middle" fill="#1e40af" font-size="12.2" font-weight="bold">T5 Döngüsü: g1 yürüt → home() → Önbelleği Sil → 4-Bakışlı Algıla → g2 sentezle (Ara Oracle Yok)</text>
+
+  <!-- ==================== TIMESCALE A (MIDDLE) ==================== -->
+  <rect x="24" y="310" width="1152" height="148" fill="#f8fafc" stroke="#0f766e" stroke-width="1.6" rx="8"/>
+  <rect x="24" y="310" width="1152" height="30" fill="#ccfbf1" rx="8"/>
+  <rect x="24" y="328" width="1152" height="12" fill="#ccfbf1"/>
+  <text x="40" y="331" fill="#115e59" font-size="15.5" font-weight="bold">ZAMAN ÖLÇEĞİ A — İç Fiziksel Kontrol ve Temas Yürütme Döngüsü (240 Hz PyBullet Fiziği, dt = 1/240 s)</text>
+
+  <rect x="42" y="352" width="348" height="92" fill="#ffffff" stroke="#0f2942" stroke-width="1.5" rx="6"/>
+  <text x="216" y="374" text-anchor="middle" fill="#0f2942" font-size="15" font-weight="bold">1. Güvenli-Z Süpürme Hacmi Köprüsü</text>
+  <text x="56" y="396" fill="#1e293b" font-size="13.2">• Δxy &gt; 35 mm için etkinleşir (açık olduğunda)</text>
+  <text x="56" y="416" fill="#1e293b" font-size="13.2">• Algılanan max_top+0,11 m ve hedef+0,085 m aşar</text>
+  <text x="56" y="434" fill="#475569" font-size="12.5">• Sınır: x[-0,35; 0,40], y[-0,32; 0,35], z[0,43; 0,84]</text>
+
+  <line x1="390" y1="398" x2="418" y2="398" stroke="#0f766e" stroke-width="2" marker-end="url(#arr-teal)"/>
+
+  <rect x="422" y="352" width="356" height="92" fill="#ffffff" stroke="#0f2942" stroke-width="1.5" rx="6"/>
+  <text x="600" y="374" text-anchor="middle" fill="#0f2942" font-size="15" font-weight="bold">2. Minimum-Sarsıntılı IK + Eklem PD</text>
+  <text x="436" y="396" fill="#1e293b" font-size="13.2">• IK çözücü: 600 iter, 1e-5 tolerans (7-DOF Panda)</text>
+  <text x="436" y="416" fill="#1e293b" font-size="13.2">• Beşinci der. profil s(τ); Kp=0,28, Kd=1,05</text>
+  <text x="436" y="434" fill="#475569" font-size="12.5">• Eklem kuvvet tavanı: [240,240,240,240,140,140,140] N·m</text>
+
+  <line x1="778" y1="398" x2="806" y2="398" stroke="#0f766e" stroke-width="2" marker-end="url(#arr-teal)"/>
+
+  <rect x="810" y="352" width="350" height="92" fill="#ffffff" stroke="#0f2942" stroke-width="1.5" rx="6"/>
+  <text x="985" y="374" text-anchor="middle" fill="#0f2942" font-size="15" font-weight="bold">3. Sürtünmeli Paralel-Çene Teması</text>
+  <text x="822" y="396" fill="#1e293b" font-size="13">• Parmak motor kuvvet limiti: 75 N kapat / 80 N aç</text>
+  <text x="822" y="416" fill="#1e293b" font-size="13">• Elastomer (bağ 9–10): μ = 3,0, koni sürtünmesi</text>
+  <text x="822" y="434" fill="#dc2626" font-size="13" font-weight="bold">• Çift taraflı temas kontrolü; SIFIR sabit-bağ</text>
+
+  <path d="M 1072 232 L 1072 306" fill="none" stroke="#0f2942" stroke-width="2.2" marker-end="url(#arr-navy)"/>
+  <text x="1062" y="296" text-anchor="end" fill="#0f2942" font-size="12.5" font-weight="bold">Doğrulanmış Plan</text>
+
+  <path d="M 604 310 L 604 268" fill="none" stroke="#1d4ed8" stroke-width="2" stroke-dasharray="5,3" marker-end="url(#arr-blue)"/>
+  <text x="594" y="296" text-anchor="end" fill="#1d4ed8" font-size="12.5" font-weight="bold">g1 sonrası home() → Yeniden Algıla</text>
+
+  <!-- ==================== TIMESCALE C (LOWER) ==================== -->
+  <rect x="24" y="486" width="1152" height="142" fill="#f8fafc" stroke="#6d28d9" stroke-width="1.6" rx="8"/>
+  <rect x="24" y="486" width="1152" height="30" fill="#ede9fe" rx="8"/>
+  <rect x="24" y="504" width="1152" height="12" fill="#ede9fe"/>
+  <text x="40" y="507" fill="#4c1d95" font-size="15.5" font-weight="bold">ZAMAN ÖLÇEĞİ C — Deneme Sonu Geri Bildirimli Kalibrasyon (Denemeler Arası; Görev Ailesi Başına Maks. 5 Deneme)</text>
+
+  <rect x="42" y="528" width="530" height="86" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6" rx="6"/>
+  <text x="307" y="550" text-anchor="middle" fill="#5b21b6" font-size="15.5" font-weight="bold">Çapraz-Aile Çok Kipli VLM Hakem (gpt-4.1, T = 0)</text>
+  <text x="56" y="572" fill="#1e293b" font-size="13.5">• Son durum 768×192 3-bakışlı RGB şerit + algılanan 3B özeti inceler</text>
+  <text x="56" y="592" fill="#1e293b" font-size="13.5">• Geçer/kalır, skor &amp; 6 arıza sınıfından birini üretir (hatada güvenli ret)</text>
+  <text x="56" y="608" fill="#6d28d9" font-size="13" font-weight="bold">• Ardışık 2 geçerde yakınsar (çalışmada T3 ve T5 güncellenmiştir)</text>
+
+  <line x1="572" y1="571" x2="612" y2="571" stroke="#6d28d9" stroke-width="2.2" marker-end="url(#arr-violet)"/>
+
+  <rect x="616" y="528" width="544" height="86" fill="#fffbeb" stroke="#d97706" stroke-width="1.6" rx="6"/>
+  <text x="888" y="550" text-anchor="middle" fill="#92400e" font-size="15.5" font-weight="bold">Çift Kanallı Görev-Ailesi Kalibrasyon Belleği</text>
+  <text x="630" y="572" fill="#1e293b" font-size="13.5">• Hareket Parametreleri: transit_z (0,56→0,68 m), bırakma payı (75→52 mm)</text>
+  <text x="630" y="592" fill="#1e293b" font-size="13.5">• Görev Kuralları: arıza anahtarı başına ≤1 tekil kural (sabit istem boyutu)</text>
+  <text x="630" y="608" fill="#b45309" font-size="13" font-weight="bold">• Kanonik görev ailesiyle indekslenir (eş anlamlı anahtar kopması yok)</text>
+
+  <path d="M 307 458 L 307 482" fill="none" stroke="#6d28d9" stroke-width="2.2" marker-end="url(#arr-violet)"/>
+  <text x="318" y="476" fill="#6d28d9" font-size="12.5" font-weight="bold">Deneme Sonu RGB Şerit + 3B Koordinatlar</text>
+
+  <!-- ==================== STRICT ORACLE ISOLATION ==================== -->
+  <rect x="24" y="640" width="1152" height="54" fill="#fefce8" stroke="#ca8a04" stroke-width="1.7" stroke-dasharray="8,4" rx="8"/>
+  <text x="600" y="662" text-anchor="middle" fill="#854d0e" font-size="15" font-weight="bold">İZOLASYON SINIRI — Ground-Truth Oracle (Yalnızca Değerlendirme ve Hakem Denetimi)</text>
+  <text x="600" y="683" text-anchor="middle" fill="#713f12" font-size="13.5">Algılama, ontoloji, politika sentezi ve bellek oracle’a asla erişmez; son poz ve temasları çevrimdışı ölçer.</text>
+</svg>

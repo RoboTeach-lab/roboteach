@@ -1,0 +1,169 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" width="1200" height="620" font-family="Liberation Sans, Arial, Helvetica, sans-serif">
+  <defs>
+    <marker id="arr-dark" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f2942"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="620" fill="#ffffff"/>
+  <rect x="8" y="8" width="1184" height="604" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" rx="8"/>
+
+  <!-- Top Header -->
+  <rect x="8" y="8" width="1184" height="44" fill="#0f2942" rx="8"/>
+  <rect x="8" y="32" width="1184" height="20" fill="#0f2942"/>
+  <text x="600" y="37" text-anchor="middle" fill="#ffffff" font-size="20" font-weight="bold">Çok Bakışlı 3B Çalışma Alanı Geometrisi ve Yanal Bakış Işını Telafisi</text>
+
+  <!-- ==================== PANEL A ==================== -->
+  <rect x="22" y="64" width="566" height="534" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.4" rx="8"/>
+  <rect x="22" y="64" width="566" height="32" fill="#e2e8f0" rx="8"/>
+  <rect x="22" y="84" width="566" height="12" fill="#e2e8f0"/>
+  <text x="305" y="86" text-anchor="middle" fill="#0f2942" font-size="16" font-weight="bold">(a) 4-Kameralı Düzenek ve Çalışma Alanı Boyutları (Üst X–Y Planı)</text>
+
+  <rect x="125" y="222" width="286" height="286" fill="#f1f5f9" stroke="#64748b" stroke-width="1.8" rx="4"/>
+  <text x="132" y="239" fill="#475569" font-size="11.2" font-weight="bold">Masa 1,1×1,1 m</text>
+  <text x="132" y="254" fill="#475569" font-size="10.8">(z=0,42 m, μ=1,2)</text>
+
+  <rect x="164" y="274" width="195" height="174" fill="#ffffff" stroke="#3b82f6" stroke-width="1.5" stroke-dasharray="6,4" rx="3"/>
+  <text x="260" y="486" text-anchor="middle" fill="#1d4ed8" font-size="11" font-weight="bold">Çalışma Sınırı:</text>
+  <text x="260" y="500" text-anchor="middle" fill="#1d4ed8" font-size="11" font-weight="bold">x∈[−0,35; 0,40], y∈[−0,32; 0,35], z∈[0,43; 0,84]</text>
+
+  <rect x="271" y="336" width="42" height="91" fill="#eff6ff" stroke="#93c5fd" stroke-width="1" rx="2"/>
+
+  <circle cx="151" cy="365" r="14" fill="#334155" stroke="#0f172a" stroke-width="1.8"/>
+  <circle cx="151" cy="365" r="5.5" fill="#cbd5e1"/>
+  <text x="72" y="357" text-anchor="middle" fill="#0f2942" font-size="12" font-weight="bold">Panda Tabanı</text>
+  <text x="72" y="372" text-anchor="middle" fill="#475569" font-size="11.5">[−0,40, 0, 0,42]</text>
+  <line x1="115" y1="365" x2="136" y2="365" stroke="#334155" stroke-width="1.2"/>
+
+  <rect x="297.9" y="283.1" width="44.2" height="44.2" fill="#92400e" stroke="#451a03" stroke-width="1.5" rx="2"/>
+  <rect x="302.1" y="287.3" width="35.9" height="35.9" fill="#fef3c7" stroke="#78350f" stroke-width="1"/>
+  <rect x="132" y="280" width="146" height="34" fill="#ffffff" fill-opacity="0.92" rx="3"/>
+  <text x="206" y="294" text-anchor="middle" fill="#78350f" font-size="11.2" font-weight="bold">Kahverengi Kutu [0,25, 0,23]</text>
+  <text x="206" y="309" text-anchor="middle" fill="#92400e" font-size="10.5">17×17 dış / 13,8 cm oyuk</text>
+  <line x1="278" y1="302" x2="297" y2="302" stroke="#78350f" stroke-width="1.2"/>
+
+  <rect x="268" y="361.3" width="57.2" height="7.3" fill="#9333ea" stroke="#581c87" stroke-width="1.2"/>
+  <rect x="148" y="408" width="132" height="32" fill="#ffffff" fill-opacity="0.92" rx="3"/>
+  <text x="214" y="422" text-anchor="middle" fill="#6b21a8" font-size="12" font-weight="bold">Engel Duvarı (T6)</text>
+  <text x="214" y="436" text-anchor="middle" fill="#7e22ce" font-size="11">tepe z=0,53 m [0,16, 0]</text>
+  <line x1="230" y1="409" x2="274" y2="369" stroke="#7e22ce" stroke-width="1.1"/>
+
+  <rect x="275" y="387" width="13" height="13" fill="#dc2626" stroke="#7f1d1d" stroke-width="1"/>
+  <rect x="275" y="341" width="13" height="13" fill="#2563eb" stroke="#1e3a8a" stroke-width="1"/>
+  <rect x="301" y="385" width="13" height="13" fill="#16a34a" stroke="#14532d" stroke-width="1"/>
+  <rect x="301" y="346" width="13" height="13" fill="#eab308" stroke="#713f12" stroke-width="1"/>
+  <text x="498" y="410" text-anchor="middle" fill="#0f2942" font-size="12" font-weight="bold">Dört 50 mm Küp</text>
+  <text x="498" y="425" text-anchor="middle" fill="#475569" font-size="11.5">(0,12 kg, μ = 1,6)</text>
+  <line x1="316" y1="392" x2="438" y2="412" stroke="#64748b" stroke-width="1.1"/>
+
+  <rect x="285" y="142" width="23" height="16" fill="#0f766e" rx="3"/>
+  <polygon points="291,158 302,158 296.6,166" fill="#0f766e"/>
+  <line x1="296.6" y1="168" x2="296.6" y2="354" stroke="#0f766e" stroke-width="1.6" stroke-dasharray="5,4" marker-end="url(#arr-teal)"/>
+  <text x="296" y="126" text-anchor="middle" fill="#0f766e" font-size="12.5" font-weight="bold">Yanal İzometrik Kamera [0,16, 0,78, 0,86] m</text>
+
+  <rect x="425" y="232" width="20" height="16" fill="#0f766e" rx="3" transform="rotate(-40 435 240)"/>
+  <line x1="426" y1="248" x2="306" y2="356" stroke="#0f766e" stroke-width="1.6" stroke-dasharray="5,4" marker-end="url(#arr-teal)"/>
+  <text x="504" y="220" text-anchor="middle" fill="#0f766e" font-size="12.5" font-weight="bold">Karşı İzometrik</text>
+  <text x="504" y="236" text-anchor="middle" fill="#334155" font-size="11.5">[0,68, 0,48, 0,84] m</text>
+
+  <rect x="425" y="482" width="20" height="16" fill="#0f766e" rx="3" transform="rotate(40 435 490)"/>
+  <line x1="426" y1="482" x2="306" y2="374" stroke="#0f766e" stroke-width="1.6" stroke-dasharray="5,4" marker-end="url(#arr-teal)"/>
+  <text x="504" y="488" text-anchor="middle" fill="#0f766e" font-size="12.5" font-weight="bold">Ön İzometrik</text>
+  <text x="504" y="504" text-anchor="middle" fill="#334155" font-size="11.5">[0,68, −0,48, 0,86] m</text>
+
+  <circle cx="296.6" cy="365" r="7" fill="none" stroke="#2563eb" stroke-width="2.2"/>
+  <line x1="303" y1="360" x2="436" y2="334" stroke="#2563eb" stroke-width="1.3"/>
+  <text x="504" y="328" text-anchor="middle" fill="#1d4ed8" font-size="12.5" font-weight="bold">Tepe Kamera</text>
+  <text x="504" y="344" text-anchor="middle" fill="#334155" font-size="11.5">[0,16, 0,00, 1,15] m</text>
+  <text x="504" y="359" text-anchor="middle" fill="#475569" font-size="11">(640×480, FOV 60°)</text>
+
+  <rect x="34" y="528" width="542" height="56" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="5"/>
+  <text x="48" y="549" fill="#0f2942" font-size="12.5" font-weight="bold">Fizik ve Nesne Özellikleri (simulation/env.py):</text>
+  <text x="48" y="571" fill="#334155" font-size="11.5">• Kap duvarı: 70 mm (kenar z=0,49 m)  • Parmaklar: μ=3,0 (bağ 9–10)  • dt=1/240 s, 180 iter</text>
+
+  <!-- ==================== PANEL B ==================== -->
+  <rect x="602" y="64" width="576" height="534" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.4" rx="8"/>
+  <rect x="602" y="64" width="576" height="32" fill="#e2e8f0" rx="8"/>
+  <rect x="602" y="84" width="576" height="12" fill="#e2e8f0"/>
+  <text x="890" y="86" text-anchor="middle" fill="#0f2942" font-size="16" font-weight="bold">(b) Tepe Örtülmesi Altında Yanal Bakış Işını Telafisi</text>
+
+  <rect x="618" y="108" width="544" height="252" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="6"/>
+  <text x="632" y="128" fill="#1e40af" font-size="13.5" font-weight="bold">Yan Kesit: İstiflenmiş Örtülme ve İçe Işın Kaydırması</text>
+
+  <line x1="636" y1="326" x2="1144" y2="326" stroke="#475569" stroke-width="3"/>
+  <text x="640" y="346" fill="#475569" font-size="12.5" font-weight="bold">Masa Yüzeyi z = 0,420 m</text>
+
+  <rect x="850" y="256" width="80" height="70" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2" rx="2"/>
+  <text x="890" y="314" text-anchor="middle" fill="#1e3a8a" font-size="11.5" font-weight="bold">Alt (0,445)</text>
+
+  <rect x="850" y="185" width="80" height="70" fill="#fee2e2" stroke="#dc2626" stroke-width="2" rx="2"/>
+  <text x="890" y="224" text-anchor="middle" fill="#991b1b" font-size="12.5" font-weight="bold">Üst Küp</text>
+
+  <rect x="838" y="139" width="104" height="21" fill="#eff6ff" stroke="#2563eb" stroke-width="1.2" rx="4"/>
+  <text x="890" y="154" text-anchor="middle" fill="#1d4ed8" font-size="11.5" font-weight="bold">Tepe (1,15 m)</text>
+  <line x1="866" y1="160" x2="866" y2="183" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="4,3" marker-end="url(#arr-red)"/>
+  <line x1="914" y1="160" x2="914" y2="183" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="4,3" marker-end="url(#arr-red)"/>
+  <text x="1048" y="160" text-anchor="middle" fill="#dc2626" font-size="12.5" font-weight="bold">Tepe Görüşü Örtülü (&lt;24 px)</text>
+  <text x="1048" y="177" text-anchor="middle" fill="#7f1d1d" font-size="12">Yanal 3-bakışlı füzyonu tetikler</text>
+
+  <rect x="630" y="176" width="120" height="36" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.4" rx="4"/>
+  <text x="690" y="194" text-anchor="middle" fill="#115e59" font-size="12.5" font-weight="bold">Yanal Kamera</text>
+  <text x="690" y="208" text-anchor="middle" fill="#0f766e" font-size="11.5">(0,84–0,86 m)</text>
+
+  <line x1="744" y1="212" x2="846" y2="288" stroke="#0f766e" stroke-width="2" stroke-dasharray="5,3" marker-end="url(#arr-teal)"/>
+
+  <circle cx="850" cy="291" r="5" fill="#ea580c" stroke="#7c2d12" stroke-width="1.2"/>
+  <line x1="854" y1="291" x2="886" y2="291" stroke="#0f2942" stroke-width="2.5" marker-end="url(#arr-dark)"/>
+  <circle cx="890" cy="291" r="5" fill="#0f766e" stroke="#0f2942" stroke-width="1.2"/>
+
+  <text x="738" y="280" text-anchor="middle" fill="#9a3412" font-size="12" font-weight="bold">Görünen Yan Yüzey</text>
+  <text x="738" y="296" text-anchor="middle" fill="#9a3412" font-size="11.5">medyanı (surf_med)</text>
+
+  <text x="1044" y="256" text-anchor="middle" fill="#0f2942" font-size="12.2" font-weight="bold">İçe Doğru Işın Telafisi:</text>
+  <text x="1044" y="274" text-anchor="middle" fill="#0f766e" font-size="12" font-weight="bold">XY += 0,82 × r_half × u_ray</text>
+  <text x="1044" y="292" text-anchor="middle" fill="#1e293b" font-size="11.5">(r_half = 25 mm → +20,5 mm)</text>
+  <text x="1044" y="310" text-anchor="middle" fill="#1d4ed8" font-size="11.2" font-weight="bold">Z = clip(med(pts_z), 0,445, 0,78)</text>
+
+  <!-- Sub-panel B2 -->
+  <rect x="618" y="374" width="544" height="212" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="6"/>
+  <text x="632" y="396" fill="#1e40af" font-size="14" font-weight="bold">Yatay Plan: Örtülü Blok Üzerinde 3-Bakışlı Medyan Füzyonu</text>
+
+  <rect x="766" y="444" width="70" height="70" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2" rx="2"/>
+
+  <line x1="801" y1="406" x2="801" y2="440" stroke="#0f766e" stroke-width="1.8" stroke-dasharray="4,3" marker-end="url(#arr-teal)"/>
+  <circle cx="801" cy="444" r="4.5" fill="#ea580c"/>
+  <line x1="801" y1="448" x2="801" y2="473" stroke="#0f2942" stroke-width="2" marker-end="url(#arr-dark)"/>
+  <text x="720" y="418" text-anchor="middle" fill="#0f766e" font-size="12" font-weight="bold">Yanal Işın</text>
+
+  <line x1="884" y1="548" x2="840" y2="510" stroke="#0f766e" stroke-width="1.8" stroke-dasharray="4,3" marker-end="url(#arr-teal)"/>
+  <circle cx="836" cy="506" r="4.5" fill="#ea580c"/>
+  <line x1="833" y1="503" x2="807" y2="483" stroke="#0f2942" stroke-width="2" marker-end="url(#arr-dark)"/>
+  <text x="890" y="564" text-anchor="middle" fill="#0f766e" font-size="12" font-weight="bold">Ön İzo Işını</text>
+
+  <line x1="884" y1="418" x2="840" y2="452" stroke="#0f766e" stroke-width="1.8" stroke-dasharray="4,3" marker-end="url(#arr-teal)"/>
+  <circle cx="836" cy="455" r="4.5" fill="#ea580c"/>
+  <line x1="833" y1="458" x2="807" y2="476" stroke="#0f2942" stroke-width="2" marker-end="url(#arr-dark)"/>
+  <text x="892" y="414" text-anchor="middle" fill="#0f766e" font-size="12" font-weight="bold">Karşı İzo Işını</text>
+
+  <circle cx="801" cy="479" r="5.5" fill="#0f766e" stroke="#0f2942" stroke-width="1.4"/>
+  <text x="692" y="484" text-anchor="middle" fill="#0f2942" font-size="12.5" font-weight="bold">Füzyon Merkezi</text>
+  <text x="692" y="500" text-anchor="middle" fill="#0f766e" font-size="12">(Bakış Medyanı)</text>
+
+  <rect x="944" y="408" width="204" height="164" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.3" rx="6"/>
+  <text x="1046" y="430" text-anchor="middle" fill="#115e59" font-size="13.5" font-weight="bold">Örtülme Telafi Adımları</text>
+  <text x="954" y="452" fill="#1e293b" font-size="12">1. Tepe piksel &lt; 24 piksel</text>
+  <text x="954" y="472" fill="#1e293b" font-size="12">2. Süz &amp; buda (88. yüzdelik)</text>
+  <text x="954" y="492" fill="#1e293b" font-size="12">3. İçe +0,82·r_half kaydır</text>
+  <text x="954" y="512" fill="#1e293b" font-size="12">4. Medyan Z ∈ [0,445, 0,78]</text>
+  <text x="954" y="532" fill="#1e293b" font-size="12">5. ≤3 bakış arasında medyan</text>
+  <text x="1046" y="558" text-anchor="middle" fill="#0f766e" font-size="12.5" font-weight="bold">%100 (60/60) &lt; 40 mm</text>
+</svg>

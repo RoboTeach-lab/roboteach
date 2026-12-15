@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 716" width="1200" height="716" font-family="Liberation Sans, Arial, Helvetica, sans-serif">
+  <defs>
+    <marker id="arr-navy" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f2942"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e"/>
+    </marker>
+    <marker id="arr-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#b45309"/>
+    </marker>
+    <marker id="arr-violet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#6d28d9"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="716" fill="#ffffff"/>
+  <rect x="8" y="8" width="1184" height="700" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" rx="8"/>
+
+  <!-- Header -->
+  <rect x="8" y="8" width="1184" height="44" fill="#0f2942" rx="8"/>
+  <rect x="8" y="32" width="1184" height="20" fill="#0f2942"/>
+  <text x="600" y="37" text-anchor="middle" fill="#ffffff" font-size="20" font-weight="bold">RoboTeach Architecture &amp; Three Separated Operational Timescales</text>
+
+  <!-- Clear Feedback Corridor at y=56..78 -->
+  <path d="M 1160 571 L 1182 571 L 1182 68 L 850 68 L 850 122" fill="none" stroke="#b45309" stroke-width="2.2" stroke-dasharray="6,4" marker-end="url(#arr-amber)"/>
+  <rect x="646" y="56" width="408" height="22" fill="#fffbeb" stroke="#fcd34d" stroke-width="1" rx="4"/>
+  <text x="850" y="72" text-anchor="middle" fill="#b45309" font-size="13" font-weight="bold">Updated Motion Params &amp; Task Rules → Next Trial</text>
+
+  <!-- ==================== TIMESCALE B (TOP): PER-TASK & SUB-GOAL LOOP ==================== -->
+  <rect x="24" y="84" width="1152" height="190" fill="#f8fafc" stroke="#2563eb" stroke-width="1.5" rx="8"/>
+  <rect x="24" y="84" width="1152" height="30" fill="#dbeafe" rx="8"/>
+  <rect x="24" y="102" width="1152" height="12" fill="#dbeafe"/>
+  <text x="40" y="105" fill="#1e3a8a" font-size="14" font-weight="bold">TIMESCALE B — Per-Task &amp; Between-Subgoal Re-Perception (Discrete Sub-Goal Loop; T5 Split Without Oracle Gate)</text>
+
+  <rect x="38" y="126" width="174" height="106" fill="#ffffff" stroke="#64748b" stroke-width="1.5" rx="6"/>
+  <text x="125" y="149" text-anchor="middle" fill="#0f2942" font-size="15.5" font-weight="bold">Command (TR / EN)</text>
+  <text x="125" y="172" text-anchor="middle" fill="#334155" font-size="13.5">Free-form instruction</text>
+  <text x="125" y="192" text-anchor="middle" fill="#334155" font-size="13.5">6 task families (T1–T6)</text>
+  <text x="125" y="212" text-anchor="middle" fill="#475569" font-size="13.5">+ bilingual paraphrases</text>
+
+  <line x1="212" y1="179" x2="236" y2="179" stroke="#0f2942" stroke-width="2" marker-end="url(#arr-navy)"/>
+
+  <rect x="240" y="126" width="224" height="106" fill="#eff6ff" stroke="#2563eb" stroke-width="1.7" rx="6"/>
+  <text x="352" y="149" text-anchor="middle" fill="#1e40af" font-size="15.5" font-weight="bold">Canonical Task Ontology</text>
+  <text x="252" y="172" fill="#1e293b" font-size="13.5">• Deterministic family + object</text>
+  <text x="262" y="190" fill="#1e293b" font-size="13.5">order, pairs &amp; container key</text>
+  <text x="252" y="213" fill="#1d4ed8" font-size="13.5" font-weight="bold">• T5 split: sub-goals (g1, g2)</text>
+
+  <line x1="464" y1="179" x2="488" y2="179" stroke="#0f2942" stroke-width="2" marker-end="url(#arr-navy)"/>
+
+  <rect x="492" y="126" width="224" height="106" fill="#eff6ff" stroke="#2563eb" stroke-width="1.7" rx="6"/>
+  <text x="604" y="149" text-anchor="middle" fill="#1e40af" font-size="15.5" font-weight="bold">4-View RGB-D Perception</text>
+  <text x="504" y="172" fill="#1e293b" font-size="13.5">• Clear cache &amp; capture 4 views</text>
+  <text x="504" y="192" fill="#1e293b" font-size="13.5">• Chromatic mask + lateral ray</text>
+  <text x="504" y="212" fill="#1d4ed8" font-size="13.5" font-weight="bold">• Fresh 3D poses per sub-goal</text>
+
+  <line x1="716" y1="179" x2="740" y2="179" stroke="#0f2942" stroke-width="2" marker-end="url(#arr-navy)"/>
+
+  <rect x="744" y="126" width="212" height="106" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.7" rx="6"/>
+  <text x="850" y="149" text-anchor="middle" fill="#115e59" font-size="15.5" font-weight="bold">Policy Synthesizer</text>
+  <text x="850" y="170" text-anchor="middle" fill="#0f766e" font-size="13.5" font-weight="bold">(gpt-6-luna, reasoning=low)</text>
+  <text x="756" y="192" fill="#1e293b" font-size="13.5">• Reads 3D poses + ontology</text>
+  <text x="756" y="212" fill="#1e293b" font-size="13.5">• Uses calibrated priors &amp; rules</text>
+
+  <line x1="956" y1="179" x2="980" y2="179" stroke="#0f2942" stroke-width="2" marker-end="url(#arr-navy)"/>
+
+  <rect x="984" y="126" width="176" height="106" fill="#ffffff" stroke="#0f2942" stroke-width="1.7" rx="6"/>
+  <text x="1072" y="149" text-anchor="middle" fill="#0f2942" font-size="15.5" font-weight="bold">AST Safety Guard</text>
+  <text x="996" y="172" fill="#1e293b" font-size="13.5">• 5 primitives + min/max</text>
+  <text x="996" y="192" fill="#1e293b" font-size="13.5">• Blocks loops &amp; imports</text>
+  <text x="996" y="212" fill="#dc2626" font-size="13.5" font-weight="bold">• Stepwise grasp check</text>
+
+  <!-- T5 Sub-goal Pill stops well before arrow at x=1072 -->
+  <rect x="404" y="240" width="632" height="24" fill="#eff6ff" stroke="#93c5fd" stroke-width="1" rx="4"/>
+  <text x="720" y="257" text-anchor="middle" fill="#1e40af" font-size="12.5" font-weight="bold">T5 Loop: Execute g1 → home() → Clear Cache → Re-Perceive 4-View 3D → Synthesize g2 (No Oracle Gate)</text>
+
+  <!-- ==================== TIMESCALE A (MIDDLE): 240 HZ PHYSICAL EXECUTION ==================== -->
+  <rect x="24" y="310" width="1152" height="148" fill="#f8fafc" stroke="#0f766e" stroke-width="1.6" rx="8"/>
+  <rect x="24" y="310" width="1152" height="30" fill="#ccfbf1" rx="8"/>
+  <rect x="24" y="328" width="1152" height="12" fill="#ccfbf1"/>
+  <text x="40" y="331" fill="#115e59" font-size="15.5" font-weight="bold">TIMESCALE A — Inner Physical Control &amp; Contact Execution Loop (240 Hz PyBullet Physics, dt = 1/240 s)</text>
+
+  <rect x="42" y="352" width="348" height="92" fill="#ffffff" stroke="#0f2942" stroke-width="1.5" rx="6"/>
+  <text x="216" y="374" text-anchor="middle" fill="#0f2942" font-size="15" font-weight="bold">1. Safe-Z Swept-Volume Bridge</text>
+  <text x="56" y="396" fill="#1e293b" font-size="13.5">• Triggers when Δxy &gt; 35 mm (when enabled)</text>
+  <text x="56" y="416" fill="#1e293b" font-size="13.5">• Clears perceived max_top+0.11 m &amp; goal+0.085 m</text>
+  <text x="56" y="434" fill="#475569" font-size="12.6">• Clamp: x[-0.35,0.40], y[-0.32,0.35], z[0.43,0.84]</text>
+
+  <line x1="390" y1="398" x2="418" y2="398" stroke="#0f766e" stroke-width="2" marker-end="url(#arr-teal)"/>
+
+  <rect x="422" y="352" width="356" height="92" fill="#ffffff" stroke="#0f2942" stroke-width="1.5" rx="6"/>
+  <text x="600" y="374" text-anchor="middle" fill="#0f2942" font-size="15" font-weight="bold">2. Minimum-Jerk Quintic IK + Joint PD</text>
+  <text x="436" y="396" fill="#1e293b" font-size="13.5">• IK solver: 600 iters, residual tol 1e-5 (7-DOF)</text>
+  <text x="436" y="416" fill="#1e293b" font-size="13.5">• Quintic profile s(τ)=10τ³−15τ⁴+6τ⁵; Kp=0.28, Kd=1.05</text>
+  <text x="436" y="434" fill="#475569" font-size="12.6">• Joint force ceilings: [240,240,240,240,140,140,140] N·m</text>
+
+  <line x1="778" y1="398" x2="806" y2="398" stroke="#0f766e" stroke-width="2" marker-end="url(#arr-teal)"/>
+
+  <rect x="810" y="352" width="350" height="92" fill="#ffffff" stroke="#0f2942" stroke-width="1.5" rx="6"/>
+  <text x="985" y="374" text-anchor="middle" fill="#0f2942" font-size="15" font-weight="bold">3. Frictional Parallel-Jaw Contact</text>
+  <text x="824" y="396" fill="#1e293b" font-size="13.5">• Commanded motor limit: 75 N close / 80 N open</text>
+  <text x="824" y="416" fill="#1e293b" font-size="13.5">• Elastomer fingers (links 9–10): μ = 3.0, cone friction</text>
+  <text x="824" y="434" fill="#dc2626" font-size="13.5" font-weight="bold">• Bilateral contact check; ZERO artificial welds</text>
+
+  <!-- Arrow from AST Guard down to 240 Hz Execution -->
+  <path d="M 1072 232 L 1072 306" fill="none" stroke="#0f2942" stroke-width="2.2" marker-end="url(#arr-navy)"/>
+  <text x="1062" y="296" text-anchor="end" fill="#0f2942" font-size="12.5" font-weight="bold">Verified Plan</text>
+
+  <!-- Arrow from Execution back up to 4-View Perception for T5 subgoal g2 -->
+  <path d="M 604 310 L 604 268" fill="none" stroke="#1d4ed8" stroke-width="2" stroke-dasharray="5,3" marker-end="url(#arr-blue)"/>
+  <text x="594" y="296" text-anchor="end" fill="#1d4ed8" font-size="12.5" font-weight="bold">After g1 home() → Re-Perceive</text>
+
+  <!-- ==================== TIMESCALE C (LOWER): TRIAL-END CALIBRATION ==================== -->
+  <rect x="24" y="486" width="1152" height="142" fill="#f8fafc" stroke="#6d28d9" stroke-width="1.6" rx="8"/>
+  <rect x="24" y="486" width="1152" height="30" fill="#ede9fe" rx="8"/>
+  <rect x="24" y="504" width="1152" height="12" fill="#ede9fe"/>
+  <text x="40" y="507" fill="#4c1d95" font-size="15.5" font-weight="bold">TIMESCALE C — Trial-End Feedback Calibration (Episodic Across Trials; Max 5 Calibration Trials / Task Family)</text>
+
+  <rect x="42" y="528" width="530" height="86" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.6" rx="6"/>
+  <text x="307" y="550" text-anchor="middle" fill="#5b21b6" font-size="15.5" font-weight="bold">Cross-Family Multimodal VLM Critic (gpt-4.1, T = 0)</text>
+  <text x="56" y="572" fill="#1e293b" font-size="13.5">• Inspects terminal 768×192 3-view RGB strip + perceived 3D scene summary</text>
+  <text x="56" y="592" fill="#1e293b" font-size="13.5">• Outputs pass/fail, score, &amp; failure class (F_ORDER..F_COLLISION); fail-closed</text>
+  <text x="56" y="608" fill="#6d28d9" font-size="13" font-weight="bold">• Converges after 2 consecutive passes (T3 &amp; T5 updated in this study)</text>
+
+  <line x1="572" y1="571" x2="612" y2="571" stroke="#6d28d9" stroke-width="2.2" marker-end="url(#arr-violet)"/>
+
+  <rect x="616" y="528" width="544" height="86" fill="#fffbeb" stroke="#d97706" stroke-width="1.6" rx="6"/>
+  <text x="888" y="550" text-anchor="middle" fill="#92400e" font-size="15.5" font-weight="bold">Dual-Channel Task-Family Calibration Memory</text>
+  <text x="630" y="572" fill="#1e293b" font-size="13.5">• Motion Params: transit_z (0.56→0.68 m), release_margin_z (75→52 mm)</text>
+  <text x="630" y="592" fill="#1e293b" font-size="13.5">• Task Rules: ≤1 deduplicated rule per failure code key (zero prompt bloat)</text>
+  <text x="630" y="608" fill="#b45309" font-size="13" font-weight="bold">• Keyed by canonical task family (eliminates paraphrase key mismatch)</text>
+
+  <path d="M 307 458 L 307 482" fill="none" stroke="#6d28d9" stroke-width="2.2" marker-end="url(#arr-violet)"/>
+  <text x="318" y="476" fill="#6d28d9" font-size="12.5" font-weight="bold">Terminal RGB Strip + 3D Coords (End of Trial)</text>
+
+  <!-- ==================== STRICT ORACLE ISOLATION ==================== -->
+  <rect x="24" y="640" width="1152" height="54" fill="#fefce8" stroke="#ca8a04" stroke-width="1.7" stroke-dasharray="8,4" rx="8"/>
+  <text x="600" y="662" text-anchor="middle" fill="#854d0e" font-size="15" font-weight="bold">ISOLATED BENCHMARK ORACLE — Ground-Truth Physical Evaluator (Evaluation &amp; Critic Audit Only)</text>
+  <text x="600" y="683" text-anchor="middle" fill="#713f12" font-size="13.5">Strictly hidden from perception, ontology, policy synthesis, and calibration memory; evaluates terminal poses &amp; contacts offline.</text>
+</svg>

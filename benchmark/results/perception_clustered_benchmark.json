@@ -1,0 +1,1668 @@
+{
+  "api_cost_usd": 0.0,
+  "bootstrap": {
+    "method": "scene_clustered",
+    "n_boot": 2000,
+    "seed": 42
+  },
+  "regimes": {
+    "nominal": {
+      "regime": "nominal",
+      "unoccluded_4_cubes_n120": {
+        "naive_single_view": {
+          "n_scenes": 30,
+          "n_queries": 120,
+          "detected": 120,
+          "detection_rate_pct": 100.0,
+          "rmse_mm": {
+            "n_clusters": 30,
+            "n_obs": 120,
+            "estimate": 4.25,
+            "ci95": [
+              4.03,
+              4.46
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "mae_mm": {
+            "n_clusters": 30,
+            "n_obs": 120,
+            "estimate": 3.41,
+            "ci95": [
+              3.23,
+              3.58
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "median_mm": {
+            "n_clusters": 30,
+            "n_obs": 120,
+            "estimate": 2.52,
+            "ci95": [
+              2.22,
+              2.96
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "iqr_mm": {
+            "n_clusters": 30,
+            "n_obs": 120,
+            "estimate": 4.23,
+            "ci95": [
+              3.51,
+              5.04
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "q25_q75_mm": [
+            1.15,
+            5.38
+          ],
+          "lt_20mm_pct": {
+            "n_clusters": 30,
+            "n_obs": 120,
+            "estimate": 100.0,
+            "ci95": [
+              100.0,
+              100.0
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "lt_40mm_pct": {
+            "n_clusters": 30,
+            "n_obs": 120,
+            "estimate": 100.0,
+            "ci95": [
+              100.0,
+              100.0
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          }
+        },
+        "proposed_4view": {
+          "n_scenes": 30,
+          "n_queries": 120,
+          "detected": 120,
+          "detection_rate_pct": 100.0,
+          "rmse_mm": {
+            "n_clusters": 30,
+            "n_obs": 120,
+            "estimate": 2.74,
+            "ci95": [
+              2.58,
+              2.91
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "mae_mm": {
+            "n_clusters": 30,
+            "n_obs": 120,
+            "estimate": 2.36,
+            "ci95": [
+              2.23,
+              2.51
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "median_mm": {
+            "n_clusters": 30,
+            "n_obs": 120,
+            "estimate": 2.11,
+            "ci95": [
+              1.92,
+              2.34
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "iqr_mm": {
+            "n_clusters": 30,
+            "n_obs": 120,
+            "estimate": 2.34,
+            "ci95": [
+              1.94,
+              2.68
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "q25_q75_mm": [
+            1.16,
+            3.5
+          ],
+          "lt_20mm_pct": {
+            "n_clusters": 30,
+            "n_obs": 120,
+            "estimate": 100.0,
+            "ci95": [
+              100.0,
+              100.0
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "lt_40mm_pct": {
+            "n_clusters": 30,
+            "n_obs": 120,
+            "estimate": 100.0,
+            "ci95": [
+              100.0,
+              100.0
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          }
+        }
+      },
+      "unoccluded_all_6_objects_n180": {
+        "naive_single_view": {
+          "n_scenes": 30,
+          "n_queries": 180,
+          "detected": 180,
+          "detection_rate_pct": 100.0,
+          "rmse_mm": {
+            "n_clusters": 30,
+            "n_obs": 180,
+            "estimate": 23.85,
+            "ci95": [
+              23.82,
+              23.88
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "mae_mm": {
+            "n_clusters": 30,
+            "n_obs": 180,
+            "estimate": 14.4,
+            "ci95": [
+              14.28,
+              14.51
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "median_mm": {
+            "n_clusters": 30,
+            "n_obs": 180,
+            "estimate": 5.47,
+            "ci95": [
+              4.71,
+              6.19
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "iqr_mm": {
+            "n_clusters": 30,
+            "n_obs": 180,
+            "estimate": 16.1,
+            "ci95": [
+              15.88,
+              16.35
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "q25_q75_mm": [
+            1.63,
+            17.73
+          ],
+          "lt_20mm_pct": {
+            "n_clusters": 30,
+            "n_obs": 180,
+            "estimate": 83.33,
+            "ci95": [
+              83.33,
+              83.33
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "lt_40mm_pct": {
+            "n_clusters": 30,
+            "n_obs": 180,
+            "estimate": 83.33,
+            "ci95": [
+              83.33,
+              83.33
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          }
+        },
+        "proposed_4view": {
+          "n_scenes": 30,
+          "n_queries": 180,
+          "detected": 180,
+          "detection_rate_pct": 100.0,
+          "rmse_mm": {
+            "n_clusters": 30,
+            "n_obs": 180,
+            "estimate": 2.63,
+            "ci95": [
+              2.52,
+              2.75
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "mae_mm": {
+            "n_clusters": 30,
+            "n_obs": 180,
+            "estimate": 2.29,
+            "ci95": [
+              2.2,
+              2.39
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "median_mm": {
+            "n_clusters": 30,
+            "n_obs": 180,
+            "estimate": 2.11,
+            "ci95": [
+              1.92,
+              2.34
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "iqr_mm": {
+            "n_clusters": 30,
+            "n_obs": 180,
+            "estimate": 2.17,
+            "ci95": [
+              2.17,
+              2.17
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "q25_q75_mm": [
+            1.05,
+            3.23
+          ],
+          "lt_20mm_pct": {
+            "n_clusters": 30,
+            "n_obs": 180,
+            "estimate": 100.0,
+            "ci95": [
+              100.0,
+              100.0
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "lt_40mm_pct": {
+            "n_clusters": 30,
+            "n_obs": 180,
+            "estimate": 100.0,
+            "ci95": [
+              100.0,
+              100.0
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          }
+        }
+      },
+      "occluded_stacked_n60": {
+        "naive_single_view": {
+          "n_scenes": 30,
+          "n_queries": 60,
+          "detected": 60,
+          "detection_rate_pct": 100.0,
+          "rmse_mm": {
+            "n_clusters": 30,
+            "n_obs": 60,
+            "estimate": 43.91,
+            "ci95": [
+              37.2,
+              50.62
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "mae_mm": {
+            "n_clusters": 30,
+            "n_obs": 60,
+            "estimate": 40.55,
+            "ci95": [
+              35.59,
+              46.16
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "median_mm": {
+            "n_clusters": 30,
+            "n_obs": 60,
+            "estimate": 35.72,
+            "ci95": [
+              33.67,
+              37.97
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "iqr_mm": {
+            "n_clusters": 30,
+            "n_obs": 60,
+            "estimate": 10.64,
+            "ci95": [
+              4.89,
+              24.83
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "q25_q75_mm": [
+            29.86,
+            40.5
+          ],
+          "lt_20mm_pct": {
+            "n_clusters": 30,
+            "n_obs": 60,
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "lt_40mm_pct": {
+            "n_clusters": 30,
+            "n_obs": 60,
+            "estimate": 73.33,
+            "ci95": [
+              58.33,
+              86.67
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          }
+        },
+        "proposed_4view": {
+          "n_scenes": 30,
+          "n_queries": 60,
+          "detected": 60,
+          "detection_rate_pct": 100.0,
+          "rmse_mm": {
+            "n_clusters": 30,
+            "n_obs": 60,
+            "estimate": 27.91,
+            "ci95": [
+              27.0,
+              28.97
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "mae_mm": {
+            "n_clusters": 30,
+            "n_obs": 60,
+            "estimate": 27.76,
+            "ci95": [
+              26.95,
+              28.74
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "median_mm": {
+            "n_clusters": 30,
+            "n_obs": 60,
+            "estimate": 26.89,
+            "ci95": [
+              26.16,
+              27.56
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "iqr_mm": {
+            "n_clusters": 30,
+            "n_obs": 60,
+            "estimate": 2.18,
+            "ci95": [
+              1.5,
+              3.53
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "q25_q75_mm": [
+            25.88,
+            28.07
+          ],
+          "lt_20mm_pct": {
+            "n_clusters": 30,
+            "n_obs": 60,
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "lt_40mm_pct": {
+            "n_clusters": 30,
+            "n_obs": 60,
+            "estimate": 100.0,
+            "ci95": [
+              100.0,
+              100.0
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          }
+        }
+      }
+    },
+    "perturbed_render_and_deproj": {
+      "regime": "perturbed_render_and_deproj",
+      "unoccluded_4_cubes_n120": {
+        "naive_single_view": {
+          "n_scenes": 30,
+          "n_queries": 120,
+          "detected": 120,
+          "detection_rate_pct": 100.0,
+          "rmse_mm": {
+            "n_clusters": 30,
+            "n_obs": 120,
+            "estimate": 5.37,
+            "ci95": [
+              5.11,
+              5.62
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "mae_mm": {
+            "n_clusters": 30,
+            "n_obs": 120,
+            "estimate": 4.86,
+            "ci95": [
+              4.6,
+              5.12
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "median_mm": {
+            "n_clusters": 30,
+            "n_obs": 120,
+            "estimate": 4.61,
+            "ci95": [
+              4.34,
+              5.03
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "iqr_mm": {
+            "n_clusters": 30,
+            "n_obs": 120,
+            "estimate": 3.79,
+            "ci95": [
+              2.88,
+              4.31
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "q25_q75_mm": [
+            2.86,
+            6.65
+          ],
+          "lt_20mm_pct": {
+            "n_clusters": 30,
+            "n_obs": 120,
+            "estimate": 100.0,
+            "ci95": [
+              100.0,
+              100.0
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "lt_40mm_pct": {
+            "n_clusters": 30,
+            "n_obs": 120,
+            "estimate": 100.0,
+            "ci95": [
+              100.0,
+              100.0
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          }
+        },
+        "proposed_4view": {
+          "n_scenes": 30,
+          "n_queries": 120,
+          "detected": 120,
+          "detection_rate_pct": 100.0,
+          "rmse_mm": {
+            "n_clusters": 30,
+            "n_obs": 120,
+            "estimate": 4.2,
+            "ci95": [
+              4.11,
+              4.29
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "mae_mm": {
+            "n_clusters": 30,
+            "n_obs": 120,
+            "estimate": 4.09,
+            "ci95": [
+              4.0,
+              4.18
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "median_mm": {
+            "n_clusters": 30,
+            "n_obs": 120,
+            "estimate": 3.74,
+            "ci95": [
+              3.58,
+              3.89
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "iqr_mm": {
+            "n_clusters": 30,
+            "n_obs": 120,
+            "estimate": 1.41,
+            "ci95": [
+              1.04,
+              1.75
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "q25_q75_mm": [
+            3.36,
+            4.77
+          ],
+          "lt_20mm_pct": {
+            "n_clusters": 30,
+            "n_obs": 120,
+            "estimate": 100.0,
+            "ci95": [
+              100.0,
+              100.0
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "lt_40mm_pct": {
+            "n_clusters": 30,
+            "n_obs": 120,
+            "estimate": 100.0,
+            "ci95": [
+              100.0,
+              100.0
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          }
+        }
+      },
+      "unoccluded_all_6_objects_n180": {
+        "naive_single_view": {
+          "n_scenes": 30,
+          "n_queries": 180,
+          "detected": 180,
+          "detection_rate_pct": 100.0,
+          "rmse_mm": {
+            "n_clusters": 30,
+            "n_obs": 180,
+            "estimate": 24.12,
+            "ci95": [
+              23.74,
+              24.49
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "mae_mm": {
+            "n_clusters": 30,
+            "n_obs": 180,
+            "estimate": 15.41,
+            "ci95": [
+              15.18,
+              15.64
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "median_mm": {
+            "n_clusters": 30,
+            "n_obs": 180,
+            "estimate": 6.71,
+            "ci95": [
+              6.2,
+              7.05
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "iqr_mm": {
+            "n_clusters": 30,
+            "n_obs": 180,
+            "estimate": 13.91,
+            "ci95": [
+              13.29,
+              14.48
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "q25_q75_mm": [
+            3.84,
+            17.75
+          ],
+          "lt_20mm_pct": {
+            "n_clusters": 30,
+            "n_obs": 180,
+            "estimate": 83.33,
+            "ci95": [
+              83.33,
+              83.33
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "lt_40mm_pct": {
+            "n_clusters": 30,
+            "n_obs": 180,
+            "estimate": 83.33,
+            "ci95": [
+              83.33,
+              83.33
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          }
+        },
+        "proposed_4view": {
+          "n_scenes": 30,
+          "n_queries": 180,
+          "detected": 180,
+          "detection_rate_pct": 100.0,
+          "rmse_mm": {
+            "n_clusters": 30,
+            "n_obs": 180,
+            "estimate": 3.99,
+            "ci95": [
+              3.91,
+              4.06
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "mae_mm": {
+            "n_clusters": 30,
+            "n_obs": 180,
+            "estimate": 3.9,
+            "ci95": [
+              3.83,
+              3.96
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "median_mm": {
+            "n_clusters": 30,
+            "n_obs": 180,
+            "estimate": 3.57,
+            "ci95": [
+              3.5,
+              3.63
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "iqr_mm": {
+            "n_clusters": 30,
+            "n_obs": 180,
+            "estimate": 0.84,
+            "ci95": [
+              0.66,
+              0.96
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "q25_q75_mm": [
+            3.32,
+            4.17
+          ],
+          "lt_20mm_pct": {
+            "n_clusters": 30,
+            "n_obs": 180,
+            "estimate": 100.0,
+            "ci95": [
+              100.0,
+              100.0
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "lt_40mm_pct": {
+            "n_clusters": 30,
+            "n_obs": 180,
+            "estimate": 100.0,
+            "ci95": [
+              100.0,
+              100.0
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          }
+        }
+      },
+      "occluded_stacked_n60": {
+        "naive_single_view": {
+          "n_scenes": 30,
+          "n_queries": 60,
+          "detected": 60,
+          "detection_rate_pct": 100.0,
+          "rmse_mm": {
+            "n_clusters": 30,
+            "n_obs": 60,
+            "estimate": 44.09,
+            "ci95": [
+              37.69,
+              50.92
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "mae_mm": {
+            "n_clusters": 30,
+            "n_obs": 60,
+            "estimate": 41.13,
+            "ci95": [
+              36.76,
+              46.37
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "median_mm": {
+            "n_clusters": 30,
+            "n_obs": 60,
+            "estimate": 36.93,
+            "ci95": [
+              34.51,
+              39.66
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "iqr_mm": {
+            "n_clusters": 30,
+            "n_obs": 60,
+            "estimate": 8.81,
+            "ci95": [
+              6.22,
+              22.14
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "q25_q75_mm": [
+            32.93,
+            41.74
+          ],
+          "lt_20mm_pct": {
+            "n_clusters": 30,
+            "n_obs": 60,
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "lt_40mm_pct": {
+            "n_clusters": 30,
+            "n_obs": 60,
+            "estimate": 66.67,
+            "ci95": [
+              51.67,
+              80.0
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          }
+        },
+        "proposed_4view": {
+          "n_scenes": 30,
+          "n_queries": 60,
+          "detected": 60,
+          "detection_rate_pct": 100.0,
+          "rmse_mm": {
+            "n_clusters": 30,
+            "n_obs": 60,
+            "estimate": 27.68,
+            "ci95": [
+              26.91,
+              28.62
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "mae_mm": {
+            "n_clusters": 30,
+            "n_obs": 60,
+            "estimate": 27.57,
+            "ci95": [
+              26.87,
+              28.45
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "median_mm": {
+            "n_clusters": 30,
+            "n_obs": 60,
+            "estimate": 26.84,
+            "ci95": [
+              26.28,
+              27.23
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "iqr_mm": {
+            "n_clusters": 30,
+            "n_obs": 60,
+            "estimate": 1.77,
+            "ci95": [
+              1.29,
+              3.44
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "q25_q75_mm": [
+            25.95,
+            27.72
+          ],
+          "lt_20mm_pct": {
+            "n_clusters": 30,
+            "n_obs": 60,
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "lt_40mm_pct": {
+            "n_clusters": 30,
+            "n_obs": 60,
+            "estimate": 100.0,
+            "ci95": [
+              100.0,
+              100.0
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          }
+        }
+      }
+    },
+    "true_extrinsic_miscalibration": {
+      "regime": "true_extrinsic_miscalibration",
+      "unoccluded_4_cubes_n120": {
+        "naive_single_view": {
+          "n_scenes": 30,
+          "n_queries": 120,
+          "detected": 120,
+          "detection_rate_pct": 100.0,
+          "rmse_mm": {
+            "n_clusters": 30,
+            "n_obs": 120,
+            "estimate": 15.93,
+            "ci95": [
+              14.35,
+              17.49
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "mae_mm": {
+            "n_clusters": 30,
+            "n_obs": 120,
+            "estimate": 15.07,
+            "ci95": [
+              13.4,
+              16.75
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "median_mm": {
+            "n_clusters": 30,
+            "n_obs": 120,
+            "estimate": 15.7,
+            "ci95": [
+              13.07,
+              17.08
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "iqr_mm": {
+            "n_clusters": 30,
+            "n_obs": 120,
+            "estimate": 7.51,
+            "ci95": [
+              5.33,
+              9.63
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "q25_q75_mm": [
+            11.49,
+            19.0
+          ],
+          "lt_20mm_pct": {
+            "n_clusters": 30,
+            "n_obs": 120,
+            "estimate": 81.67,
+            "ci95": [
+              70.83,
+              90.83
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "lt_40mm_pct": {
+            "n_clusters": 30,
+            "n_obs": 120,
+            "estimate": 100.0,
+            "ci95": [
+              100.0,
+              100.0
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          }
+        },
+        "proposed_4view": {
+          "n_scenes": 30,
+          "n_queries": 120,
+          "detected": 120,
+          "detection_rate_pct": 100.0,
+          "rmse_mm": {
+            "n_clusters": 30,
+            "n_obs": 120,
+            "estimate": 15.61,
+            "ci95": [
+              13.99,
+              17.17
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "mae_mm": {
+            "n_clusters": 30,
+            "n_obs": 120,
+            "estimate": 14.77,
+            "ci95": [
+              12.97,
+              16.54
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "median_mm": {
+            "n_clusters": 30,
+            "n_obs": 120,
+            "estimate": 15.91,
+            "ci95": [
+              12.1,
+              17.65
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "iqr_mm": {
+            "n_clusters": 30,
+            "n_obs": 120,
+            "estimate": 8.22,
+            "ci95": [
+              4.77,
+              10.1
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "q25_q75_mm": [
+            10.69,
+            18.91
+          ],
+          "lt_20mm_pct": {
+            "n_clusters": 30,
+            "n_obs": 120,
+            "estimate": 85.83,
+            "ci95": [
+              74.17,
+              95.0
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "lt_40mm_pct": {
+            "n_clusters": 30,
+            "n_obs": 120,
+            "estimate": 100.0,
+            "ci95": [
+              100.0,
+              100.0
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          }
+        }
+      },
+      "unoccluded_all_6_objects_n180": {
+        "naive_single_view": {
+          "n_scenes": 30,
+          "n_queries": 180,
+          "detected": 180,
+          "detection_rate_pct": 100.0,
+          "rmse_mm": {
+            "n_clusters": 30,
+            "n_obs": 180,
+            "estimate": 28.5,
+            "ci95": [
+              27.53,
+              29.49
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "mae_mm": {
+            "n_clusters": 30,
+            "n_obs": 180,
+            "estimate": 23.22,
+            "ci95": [
+              21.73,
+              24.7
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "median_mm": {
+            "n_clusters": 30,
+            "n_obs": 180,
+            "estimate": 17.45,
+            "ci95": [
+              15.74,
+              19.14
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "iqr_mm": {
+            "n_clusters": 30,
+            "n_obs": 180,
+            "estimate": 12.34,
+            "ci95": [
+              8.89,
+              14.6
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "q25_q75_mm": [
+            12.72,
+            25.06
+          ],
+          "lt_20mm_pct": {
+            "n_clusters": 30,
+            "n_obs": 180,
+            "estimate": 62.22,
+            "ci95": [
+              53.89,
+              69.44
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "lt_40mm_pct": {
+            "n_clusters": 30,
+            "n_obs": 180,
+            "estimate": 83.33,
+            "ci95": [
+              83.33,
+              83.33
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          }
+        },
+        "proposed_4view": {
+          "n_scenes": 30,
+          "n_queries": 180,
+          "detected": 180,
+          "detection_rate_pct": 100.0,
+          "rmse_mm": {
+            "n_clusters": 30,
+            "n_obs": 180,
+            "estimate": 15.27,
+            "ci95": [
+              13.62,
+              16.78
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "mae_mm": {
+            "n_clusters": 30,
+            "n_obs": 180,
+            "estimate": 14.37,
+            "ci95": [
+              12.58,
+              16.15
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "median_mm": {
+            "n_clusters": 30,
+            "n_obs": 180,
+            "estimate": 15.43,
+            "ci95": [
+              11.78,
+              17.28
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "iqr_mm": {
+            "n_clusters": 30,
+            "n_obs": 180,
+            "estimate": 8.22,
+            "ci95": [
+              5.49,
+              10.28
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "q25_q75_mm": [
+            10.49,
+            18.71
+          ],
+          "lt_20mm_pct": {
+            "n_clusters": 30,
+            "n_obs": 180,
+            "estimate": 87.22,
+            "ci95": [
+              77.22,
+              95.56
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "lt_40mm_pct": {
+            "n_clusters": 30,
+            "n_obs": 180,
+            "estimate": 100.0,
+            "ci95": [
+              100.0,
+              100.0
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          }
+        }
+      },
+      "occluded_stacked_n60": {
+        "naive_single_view": {
+          "n_scenes": 30,
+          "n_queries": 60,
+          "detected": 60,
+          "detection_rate_pct": 100.0,
+          "rmse_mm": {
+            "n_clusters": 30,
+            "n_obs": 60,
+            "estimate": 47.18,
+            "ci95": [
+              40.08,
+              54.39
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "mae_mm": {
+            "n_clusters": 30,
+            "n_obs": 60,
+            "estimate": 43.69,
+            "ci95": [
+              38.25,
+              49.66
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "median_mm": {
+            "n_clusters": 30,
+            "n_obs": 60,
+            "estimate": 40.07,
+            "ci95": [
+              35.22,
+              46.87
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "iqr_mm": {
+            "n_clusters": 30,
+            "n_obs": 60,
+            "estimate": 15.93,
+            "ci95": [
+              11.59,
+              26.28
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "q25_q75_mm": [
+            32.56,
+            48.5
+          ],
+          "lt_20mm_pct": {
+            "n_clusters": 30,
+            "n_obs": 60,
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "lt_40mm_pct": {
+            "n_clusters": 30,
+            "n_obs": 60,
+            "estimate": 50.0,
+            "ci95": [
+              35.0,
+              66.67
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          }
+        },
+        "proposed_4view": {
+          "n_scenes": 30,
+          "n_queries": 60,
+          "detected": 60,
+          "detection_rate_pct": 100.0,
+          "rmse_mm": {
+            "n_clusters": 30,
+            "n_obs": 60,
+            "estimate": 32.86,
+            "ci95": [
+              28.93,
+              36.55
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "mae_mm": {
+            "n_clusters": 30,
+            "n_obs": 60,
+            "estimate": 31.21,
+            "ci95": [
+              27.56,
+              34.82
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "median_mm": {
+            "n_clusters": 30,
+            "n_obs": 60,
+            "estimate": 32.25,
+            "ci95": [
+              24.24,
+              35.52
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "iqr_mm": {
+            "n_clusters": 30,
+            "n_obs": 60,
+            "estimate": 16.52,
+            "ci95": [
+              10.94,
+              20.2
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "q25_q75_mm": [
+            22.25,
+            38.77
+          ],
+          "lt_20mm_pct": {
+            "n_clusters": 30,
+            "n_obs": 60,
+            "estimate": 15.0,
+            "ci95": [
+              5.0,
+              26.67
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "lt_40mm_pct": {
+            "n_clusters": 30,
+            "n_obs": 60,
+            "estimate": 80.0,
+            "ci95": [
+              66.67,
+              93.33
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          }
+        }
+      }
+    }
+  },
+  "non_cuboid_geometry_check": {
+    "n_scenes": 30,
+    "shapes": {
+      "cube_50mm": {
+        "geometry": "50x50x50 mm cube, random yaw",
+        "localization": {
+          "n_scenes": 30,
+          "n_queries": 30,
+          "detected": 30,
+          "detection_rate_pct": 100.0,
+          "rmse_mm": {
+            "n_clusters": 30,
+            "n_obs": 30,
+            "estimate": 2.35,
+            "ci95": [
+              1.99,
+              2.69
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "mae_mm": {
+            "n_clusters": 30,
+            "n_obs": 30,
+            "estimate": 2.1,
+            "ci95": [
+              1.74,
+              2.48
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "median_mm": {
+            "n_clusters": 30,
+            "n_obs": 30,
+            "estimate": 2.0,
+            "ci95": [
+              1.5,
+              2.72
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "iqr_mm": {
+            "n_clusters": 30,
+            "n_obs": 30,
+            "estimate": 1.86,
+            "ci95": [
+              1.05,
+              2.27
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "q25_q75_mm": [
+            1.16,
+            3.02
+          ],
+          "lt_20mm_pct": {
+            "n_clusters": 30,
+            "n_obs": 30,
+            "estimate": 100.0,
+            "ci95": [
+              100.0,
+              100.0
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "lt_40mm_pct": {
+            "n_clusters": 30,
+            "n_obs": 30,
+            "estimate": 100.0,
+            "ci95": [
+              100.0,
+              100.0
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          }
+        },
+        "grasp_success": 30,
+        "grasp_trials": 30,
+        "grasp_sr_pct": 100.0,
+        "grasp_wilson_ci95_pct": [
+          88.65,
+          100.0
+        ]
+      },
+      "upright_cylinder": {
+        "geometry": "48 mm diameter x 56 mm height upright cylinder, random yaw",
+        "localization": {
+          "n_scenes": 30,
+          "n_queries": 30,
+          "detected": 30,
+          "detection_rate_pct": 100.0,
+          "rmse_mm": {
+            "n_clusters": 30,
+            "n_obs": 30,
+            "estimate": 4.56,
+            "ci95": [
+              4.41,
+              4.7
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "mae_mm": {
+            "n_clusters": 30,
+            "n_obs": 30,
+            "estimate": 4.54,
+            "ci95": [
+              4.4,
+              4.68
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "median_mm": {
+            "n_clusters": 30,
+            "n_obs": 30,
+            "estimate": 4.62,
+            "ci95": [
+              4.21,
+              4.73
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "iqr_mm": {
+            "n_clusters": 30,
+            "n_obs": 30,
+            "estimate": 0.66,
+            "ci95": [
+              0.43,
+              0.88
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "q25_q75_mm": [
+            4.15,
+            4.81
+          ],
+          "lt_20mm_pct": {
+            "n_clusters": 30,
+            "n_obs": 30,
+            "estimate": 100.0,
+            "ci95": [
+              100.0,
+              100.0
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "lt_40mm_pct": {
+            "n_clusters": 30,
+            "n_obs": 30,
+            "estimate": 100.0,
+            "ci95": [
+              100.0,
+              100.0
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          }
+        },
+        "grasp_success": 30,
+        "grasp_trials": 30,
+        "grasp_sr_pct": 100.0,
+        "grasp_wilson_ci95_pct": [
+          88.65,
+          100.0
+        ]
+      },
+      "elongated_block": {
+        "geometry": "96x42x42 mm elongated rectangular block, random yaw",
+        "localization": {
+          "n_scenes": 30,
+          "n_queries": 30,
+          "detected": 30,
+          "detection_rate_pct": 100.0,
+          "rmse_mm": {
+            "n_clusters": 30,
+            "n_obs": 30,
+            "estimate": 4.67,
+            "ci95": [
+              4.49,
+              4.86
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "mae_mm": {
+            "n_clusters": 30,
+            "n_obs": 30,
+            "estimate": 4.64,
+            "ci95": [
+              4.47,
+              4.83
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "median_mm": {
+            "n_clusters": 30,
+            "n_obs": 30,
+            "estimate": 4.38,
+            "ci95": [
+              4.31,
+              4.88
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "iqr_mm": {
+            "n_clusters": 30,
+            "n_obs": 30,
+            "estimate": 0.82,
+            "ci95": [
+              0.39,
+              1.17
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "q25_q75_mm": [
+            4.26,
+            5.09
+          ],
+          "lt_20mm_pct": {
+            "n_clusters": 30,
+            "n_obs": 30,
+            "estimate": 100.0,
+            "ci95": [
+              100.0,
+              100.0
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          },
+          "lt_40mm_pct": {
+            "n_clusters": 30,
+            "n_obs": 30,
+            "estimate": 100.0,
+            "ci95": [
+              100.0,
+              100.0
+            ],
+            "n_boot": 2000,
+            "seed": 42
+          }
+        },
+        "grasp_success": 30,
+        "grasp_trials": 30,
+        "grasp_sr_pct": 100.0,
+        "grasp_wilson_ci95_pct": [
+          88.65,
+          100.0
+        ]
+      }
+    }
+  }
+}

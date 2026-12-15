@@ -1,47 +1,49 @@
-# RoboTeach IEEE Araştırma Makalesi Paketi (TR & EN)
+# RoboTeach Elsevier *Robotics and Autonomous Systems* Manuscript Package (EN & TR)
 
-**Başlık (TR):** Fiziksel Temas Tabanlı Robotik Manipülasyonda Kapalı Döngü Nöro-Sembolik Deneyim Kalibrasyonu, Çok Bakışlı 3B Nokta Bulutu Algılama ve Kanonik Görev Ontolojisi  
-**Title (EN):** Closed-Loop Neuro-Symbolic Experience Calibration, Multi-View 3D Point-Cloud Perception, and Canonical Task Ontology for Contact-Rich Robotic Manipulation  
-**Yazarlar / Authors:** Muhammed Emin Çelik, Barış Kaya, Mahmut Öztürk, İsmail İşeri* (*Sorumlu Yazar / Corresponding Author)  
-**Kurum / Affiliation:** Bilgisayar Mühendisliği Bölümü, Ondokuz Mayıs Üniversitesi, Samsun, Türkiye
+**Title (EN):** RoboTeach: Feedback-Guided, Task-Specific Calibration for Robotic Manipulation in Simulation  
+**Başlık (TR):** RoboTeach: Simülasyonda Robotik Manipülasyon için Göreve Özgü Geri Bildirimli Kalibrasyon  
+**Authors / Yazarlar:** Muhammed Emin Çelik, Barış Kaya, Mahmut Öztürk, İsmail İşeri* (*Corresponding Author / Sorumlu Yazar)  
+**Affiliation / Kurum:** Department of Computer Engineering, Ondokuz Mayıs University, Samsun, Türkiye
 
-## Paket İçeriği
+## Package Contents / Paket İçeriği
 
-| Dosya | Açıklama |
+| File / Dosya | Description / Açıklama |
 | :-- | :-- |
-| `Kapali_Dongu_Noro_Sembolik_Robotik_Manipulasyon_IEEE_TR.docx` | İki sütunlu `Times New Roman` IEEE Transactions/Konferans formatında Türkçe Word makalesi |
-| `Closed_Loop_Neuro_Symbolic_Robotic_Manipulation_IEEE_EN.docx` | İki sütunlu `Times New Roman` IEEE Transactions/Conference formatında İngilizce Word makalesi |
-| `makale_tr.md` | Türkçe tam metin IEEE makale kaynağı (Denklem 1–8, Tablo I–V, 46 hakemli kaynak) |
-| `makale_en.md` | İngilizce tam metin IEEE makale kaynağı (Equations 1–8, Tables I–V, 46 peer-reviewed references) |
-| `latex/main.tex` | `IEEEtran` sınıfında Türkçe LaTeX makale kaynağı |
-| `latex/main_en.tex` | `IEEEtran` sınıfında İngilizce LaTeX makale kaynağı |
-| `latex/references.bib` | 46 hakemli dergi ve konferans yayını içeren BibTeX kaynakçası (sıfır ön-baskı) |
-| `figures/*.svg` ve `figures/*.png` | Vektörel (`.svg`) ve yüksek çözünürlüklü (`2400 px` `.png`) TR/EN akademik şekiller (Görsel Özet + Şekil 1–3) |
+| `RoboTeach_EN.docx` | Single-column Elsevier review Word manuscript in English (native OMML equations, 2400 px figures) |
+| `RoboTeach_TR.docx` | Tek sütunlu Elsevier inceleme formatında Türkçe Word makalesi (yerel OMML denklemleri, 2400 px şekiller) |
+| `makale_en.md` | Full English manuscript source (Equations 1–5, Tables 1–5, Figures 1–4, 44 peer-reviewed references) |
+| `makale_tr.md` | Tam Türkçe makale kaynağı (Denklem 1–5, Tablo 1–5, Şekil 1–4, 44 hakemli kaynak) |
+| `latex/main_en.tex` | `elsarticle` (`preprint,12pt`) English LaTeX source targeting *Robotics and Autonomous Systems* |
+| `latex/main.tex` | `elsarticle` (`preprint,12pt`) Türkçe LaTeX kaynağı (*Robotics and Autonomous Systems* uyumlu) |
+| `latex/references.bib` | 44 verified peer-reviewed BibTeX entries in sequential first-citation order |
+| `figures/system_timescales_{en,tr}.{svg,png}` | Fig. 1 / Şekil 1: Three operational timescales & externalized ground-truth oracle audit boundary |
+| `figures/simulation_environment_{en,tr}.png` | Fig. 2 / Şekil 2: Live 240 Hz PyBullet simulation renders across tasks, occlusion, shapes & VLM strip |
+| `figures/workspace_multiview_geometry_{en,tr}.{svg,png}` | Fig. 3 / Şekil 3: Multi-view 3D workspace geometry & lateral viewing-ray compensation |
+| `figures/empirical_summary_{en,tr}.{svg,png}` | Fig. 4 / Şekil 4: Live rollouts, equal-budget controls, 3D perception CIs & paired VLM critic audits |
 
-## Deneysel Kıyaslamaları Yeniden Üretme
+## Reproducing Benchmarks & Tests / Kıyaslamaları Yeniden Üretme
 
 ```bash
-# 1) Birim ve entegrasyon testleri (17 test)
-PYTHONPATH=.:venv/lib/python3.14/site-packages /usr/bin/pytest tests/ test_dryrun.py -q
+# 1) Unit & integration tests (25 tests)
+PYTHONPATH=.:venv/lib/python3.14/site-packages pytest tests/ test_dryrun.py -q
 
-# 2) 60 sahneli nominal ve gürültülü çok bakışlı 3B RGB-D algılama kıyaslaması
-venv/bin/python -m benchmark.runner --mode perception --scenes 60
+# 2) Scene-clustered 60-scene RGB-D perception + true extrinsic miscalibration + non-cuboid geometry check
+venv/bin/python benchmark/perception_extended.py
 
-# 3) 6 görev ailesi x 4 katman canlı manipülasyon kıyaslaması (n=30 tohum/görev, 720 koşum)
-venv/bin/python -m benchmark.runner --mode live --trials 30
+# 3) 180-paraphrase bilingual ontology benchmark + 60-pair LLM key fragmentation test
+venv/bin/python benchmark/paraphrase_benchmark.py
 
-# 4) Bireysel bileşen çıkarma ve alan rastgeleleştirme (DR) ablasyonu (1.080 koşum)
-venv/bin/python -m benchmark.runner --mode component --trials 30
+# 4) Main 4-tier live benchmark (n=30/task, 720 rollouts), component LOO + DR (1,080 rollouts), and N=120 critic audit
+venv/bin/python -m benchmark.runner --mode all --trials 30
 
-# 5) N=120 çapraz-aile (gpt-4.1) vs aynı-aile (gpt-6-luna) VLM hakem denetimi
-venv/bin/python -m benchmark.runner --mode judge --episodes 20
+# 5) Equal-budget key-matched verbal notes control (180 rollouts) + 90k persisted-memory comparison
+venv/bin/python benchmark/equal_budget_ablation.py
 ```
 
-## LaTeX Derleme Komutları
+## LaTeX Compilation / LaTeX Derleme
 
 ```bash
 cd makale/latex
-pdflatex main.tex && bibtex main && pdflatex main.tex && pdflatex main.tex
 pdflatex main_en.tex && bibtex main_en && pdflatex main_en.tex && pdflatex main_en.tex
+pdflatex main.tex && bibtex main && pdflatex main.tex && pdflatex main.tex
 ```
-
