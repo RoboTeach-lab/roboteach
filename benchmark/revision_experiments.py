@@ -217,6 +217,8 @@ def rev_worker(cfg: dict) -> dict:
 
     spec = ont.parse(cfg["canonical_cmd"])
     eval_spec = ont.parse(cmd)
+    if not eval_spec.matched:  # unknown task: no template, the LLM plans from the command alone
+        use_ontology = False
     scene_cfg = spec.to_scene_config()
     checkpoints = ont.decompose_checkpoints(eval_spec) if (use_ontology and use_checkpoints) else [cmd]
 

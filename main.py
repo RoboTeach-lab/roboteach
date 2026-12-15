@@ -69,8 +69,8 @@ def calibrate(
                 objects=scene_objects,
                 extra_instructions=rules if rules else None,
                 kinematic_priors=priors,
-                canonical_type=spec.canonical_type,
-                task_spec=spec if len(checkpoints) == 1 else None,
+                canonical_type=spec.canonical_type if spec.matched else None,
+                task_spec=spec if (spec.matched and len(checkpoints) == 1) else None,
             )
             if not plan:
                 all_passed = False
@@ -150,8 +150,8 @@ def execute(
                 objects=scene_objects,
                 extra_instructions=rules if rules else None,
                 kinematic_priors=priors,
-                canonical_type=spec.canonical_type,
-                task_spec=spec if len(checkpoints) == 1 else None,
+                canonical_type=spec.canonical_type if spec.matched else None,
+                task_spec=spec if (spec.matched and len(checkpoints) == 1) else None,
             )
             if not plan or not cap.execute(plan, scorer=scorer, enable_step_integrity=True):
                 skills.home()

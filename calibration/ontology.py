@@ -23,6 +23,7 @@ class TaskSpec:
     target_container: str | None = None
     initial_stacks: list[list[str]] = field(default_factory=list)  # [[top, bottom]]
     has_obstacle: bool = False
+    matched: bool = True  # False when no task-type keyword matched (unknown task)
 
     def to_scene_config(self) -> dict:
         return {
@@ -290,6 +291,7 @@ class CanonicalTaskOntology:
             ordered_objects=mentions or list(ALL_CUBES),
             initial_stacks=initial_stacks,
             has_obstacle=has_obstacle,
+            matched=False,
         )
 
     def _resolve_two_object_stack_order(self, clause: str, mentions: list[str]) -> list[str]:
