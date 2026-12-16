@@ -1,5 +1,19 @@
 venv/
 __pycache__/
+.pytest_cache/
 .env
+.env.*
 captures/
 *.pyc
+
+# LaTeX build intermediates and temporary local artifacts
+makale/latex/*.aux
+makale/latex/*.bbl
+makale/latex/*.blg
+makale/latex/*.log
+makale/latex/*.out
+makale/latex/*.spl
+makale/latex/*.pdf
+makale/.prompts_extract.txt
+makale/rev/old/
+RoboTeach Araştırma makalesi barış.docx

@@ -1,0 +1,6242 @@
+{
+  "protocol": {
+    "purpose": "M4/D.6: Expanded generalization with 5 tasks (including compound Box+Stack and Triangle) x 5 bilingual phrasings x 6 scenes = 150 trials per arm.",
+    "tasks": [
+      "T7_BETWEEN",
+      "T8_DISTANCE",
+      "T9_TWO_STACKS",
+      "T10_BOX_AND_STACK",
+      "T11_TRIANGLE"
+    ]
+  },
+  "results": {
+    "roboteach": {
+      "T7_BETWEEN": {
+        "success": 28,
+        "trials": 30,
+        "ci95_pct": [
+          78.68,
+          98.15
+        ],
+        "records": [
+          {
+            "seed": 8500,
+            "phrasing_idx": 0,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 7.52
+          },
+          {
+            "seed": 8501,
+            "phrasing_idx": 0,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 6.27
+          },
+          {
+            "seed": 8502,
+            "phrasing_idx": 0,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 7.34
+          },
+          {
+            "seed": 8503,
+            "phrasing_idx": 0,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 7.05
+          },
+          {
+            "seed": 8504,
+            "phrasing_idx": 0,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 9.57
+          },
+          {
+            "seed": 8505,
+            "phrasing_idx": 0,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 8.05
+          },
+          {
+            "seed": 8510,
+            "phrasing_idx": 1,
+            "success": false,
+            "failure_code": "F_XY_ALIGN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 7.59
+          },
+          {
+            "seed": 8511,
+            "phrasing_idx": 1,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 7.0
+          },
+          {
+            "seed": 8512,
+            "phrasing_idx": 1,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 7.59
+          },
+          {
+            "seed": 8513,
+            "phrasing_idx": 1,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 6.58
+          },
+          {
+            "seed": 8514,
+            "phrasing_idx": 1,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 6.87
+          },
+          {
+            "seed": 8515,
+            "phrasing_idx": 1,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 7.08
+          },
+          {
+            "seed": 8520,
+            "phrasing_idx": 2,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 6.45
+          },
+          {
+            "seed": 8521,
+            "phrasing_idx": 2,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 5.42
+          },
+          {
+            "seed": 8522,
+            "phrasing_idx": 2,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 5.53
+          },
+          {
+            "seed": 8523,
+            "phrasing_idx": 2,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 6.16
+          },
+          {
+            "seed": 8524,
+            "phrasing_idx": 2,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 6.49
+          },
+          {
+            "seed": 8525,
+            "phrasing_idx": 2,
+            "success": false,
+            "failure_code": "F_XY_ALIGN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 6.49
+          },
+          {
+            "seed": 8530,
+            "phrasing_idx": 3,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 6.48
+          },
+          {
+            "seed": 8531,
+            "phrasing_idx": 3,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 6.48
+          },
+          {
+            "seed": 8532,
+            "phrasing_idx": 3,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 7.42
+          },
+          {
+            "seed": 8533,
+            "phrasing_idx": 3,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 6.22
+          },
+          {
+            "seed": 8534,
+            "phrasing_idx": 3,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 4.93
+          },
+          {
+            "seed": 8535,
+            "phrasing_idx": 3,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 7.18
+          },
+          {
+            "seed": 8540,
+            "phrasing_idx": 4,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 6.8
+          },
+          {
+            "seed": 8541,
+            "phrasing_idx": 4,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 5.97
+          },
+          {
+            "seed": 8542,
+            "phrasing_idx": 4,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 6.0
+          },
+          {
+            "seed": 8543,
+            "phrasing_idx": 4,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 4.86
+          },
+          {
+            "seed": 8544,
+            "phrasing_idx": 4,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 7.59
+          },
+          {
+            "seed": 8545,
+            "phrasing_idx": 4,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 6.1
+          }
+        ],
+        "elapsed_s": 36.7
+      },
+      "T8_DISTANCE": {
+        "success": 29,
+        "trials": 30,
+        "ci95_pct": [
+          83.33,
+          99.41
+        ],
+        "records": [
+          {
+            "seed": 8600,
+            "phrasing_idx": 0,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 7.08
+          },
+          {
+            "seed": 8601,
+            "phrasing_idx": 0,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 7.49
+          },
+          {
+            "seed": 8602,
+            "phrasing_idx": 0,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 5.16
+          },
+          {
+            "seed": 8603,
+            "phrasing_idx": 0,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 7.61
+          },
+          {
+            "seed": 8604,
+            "phrasing_idx": 0,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 6.75
+          },
+          {
+            "seed": 8605,
+            "phrasing_idx": 0,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 9.05
+          },
+          {
+            "seed": 8610,
+            "phrasing_idx": 1,
+            "success": false,
+            "failure_code": "F_XY_ALIGN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 6.2
+          },
+          {
+            "seed": 8611,
+            "phrasing_idx": 1,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 8.28
+          },
+          {
+            "seed": 8612,
+            "phrasing_idx": 1,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 9.81
+          },
+          {
+            "seed": 8613,
+            "phrasing_idx": 1,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 6.46
+          },
+          {
+            "seed": 8614,
+            "phrasing_idx": 1,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 7.26
+          },
+          {
+            "seed": 8615,
+            "phrasing_idx": 1,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 6.56
+          },
+          {
+            "seed": 8620,
+            "phrasing_idx": 2,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 4.81
+          },
+          {
+            "seed": 8621,
+            "phrasing_idx": 2,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 6.7
+          },
+          {
+            "seed": 8622,
+            "phrasing_idx": 2,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 5.9
+          },
+          {
+            "seed": 8623,
+            "phrasing_idx": 2,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 5.7
+          },
+          {
+            "seed": 8624,
+            "phrasing_idx": 2,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 6.36
+          },
+          {
+            "seed": 8625,
+            "phrasing_idx": 2,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 8.12
+          },
+          {
+            "seed": 8630,
+            "phrasing_idx": 3,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 5.97
+          },
+          {
+            "seed": 8631,
+            "phrasing_idx": 3,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 7.43
+          },
+          {
+            "seed": 8632,
+            "phrasing_idx": 3,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 7.95
+          },
+          {
+            "seed": 8633,
+            "phrasing_idx": 3,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 6.0
+          },
+          {
+            "seed": 8634,
+            "phrasing_idx": 3,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 7.59
+          },
+          {
+            "seed": 8635,
+            "phrasing_idx": 3,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 6.29
+          },
+          {
+            "seed": 8640,
+            "phrasing_idx": 4,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 7.3
+          },
+          {
+            "seed": 8641,
+            "phrasing_idx": 4,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 6.51
+          },
+          {
+            "seed": 8642,
+            "phrasing_idx": 4,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 6.08
+          },
+          {
+            "seed": 8643,
+            "phrasing_idx": 4,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 6.39
+          },
+          {
+            "seed": 8644,
+            "phrasing_idx": 4,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 7.25
+          },
+          {
+            "seed": 8645,
+            "phrasing_idx": 4,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 6.95
+          }
+        ],
+        "elapsed_s": 38.2
+      },
+      "T9_TWO_STACKS": {
+        "success": 30,
+        "trials": 30,
+        "ci95_pct": [
+          88.65,
+          100.0
+        ],
+        "records": [
+          {
+            "seed": 8700,
+            "phrasing_idx": 0,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": true,
+            "parser_type": "STACK_ORDERED",
+            "used_template": true,
+            "trial_time_s": 11.27
+          },
+          {
+            "seed": 8701,
+            "phrasing_idx": 0,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": true,
+            "parser_type": "STACK_ORDERED",
+            "used_template": true,
+            "trial_time_s": 10.66
+          },
+          {
+            "seed": 8702,
+            "phrasing_idx": 0,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": true,
+            "parser_type": "STACK_ORDERED",
+            "used_template": true,
+            "trial_time_s": 11.06
+          },
+          {
+            "seed": 8703,
+            "phrasing_idx": 0,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": true,
+            "parser_type": "STACK_ORDERED",
+            "used_template": true,
+            "trial_time_s": 11.26
+          },
+          {
+            "seed": 8704,
+            "phrasing_idx": 0,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": true,
+            "parser_type": "STACK_ORDERED",
+            "used_template": true,
+            "trial_time_s": 9.82
+          },
+          {
+            "seed": 8705,
+            "phrasing_idx": 0,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": true,
+            "parser_type": "STACK_ORDERED",
+            "used_template": true,
+            "trial_time_s": 9.68
+          },
+          {
+            "seed": 8710,
+            "phrasing_idx": 1,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": true,
+            "parser_type": "STACK_ORDERED",
+            "used_template": true,
+            "trial_time_s": 8.64
+          },
+          {
+            "seed": 8711,
+            "phrasing_idx": 1,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": true,
+            "parser_type": "STACK_ORDERED",
+            "used_template": true,
+            "trial_time_s": 9.0
+          },
+          {
+            "seed": 8712,
+            "phrasing_idx": 1,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": true,
+            "parser_type": "STACK_ORDERED",
+            "used_template": true,
+            "trial_time_s": 6.84
+          },
+          {
+            "seed": 8713,
+            "phrasing_idx": 1,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": true,
+            "parser_type": "STACK_ORDERED",
+            "used_template": true,
+            "trial_time_s": 9.04
+          },
+          {
+            "seed": 8714,
+            "phrasing_idx": 1,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": true,
+            "parser_type": "STACK_ORDERED",
+            "used_template": true,
+            "trial_time_s": 8.23
+          },
+          {
+            "seed": 8715,
+            "phrasing_idx": 1,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": true,
+            "parser_type": "STACK_ORDERED",
+            "used_template": true,
+            "trial_time_s": 9.57
+          },
+          {
+            "seed": 8720,
+            "phrasing_idx": 2,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": true,
+            "parser_type": "STACK_ORDERED",
+            "used_template": true,
+            "trial_time_s": 8.5
+          },
+          {
+            "seed": 8721,
+            "phrasing_idx": 2,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": true,
+            "parser_type": "STACK_ORDERED",
+            "used_template": true,
+            "trial_time_s": 8.94
+          },
+          {
+            "seed": 8722,
+            "phrasing_idx": 2,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": true,
+            "parser_type": "STACK_ORDERED",
+            "used_template": true,
+            "trial_time_s": 8.0
+          },
+          {
+            "seed": 8723,
+            "phrasing_idx": 2,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": true,
+            "parser_type": "STACK_ORDERED",
+            "used_template": true,
+            "trial_time_s": 8.13
+          },
+          {
+            "seed": 8724,
+            "phrasing_idx": 2,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": true,
+            "parser_type": "STACK_ORDERED",
+            "used_template": true,
+            "trial_time_s": 8.48
+          },
+          {
+            "seed": 8725,
+            "phrasing_idx": 2,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": true,
+            "parser_type": "STACK_ORDERED",
+            "used_template": true,
+            "trial_time_s": 7.78
+          },
+          {
+            "seed": 8730,
+            "phrasing_idx": 3,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": true,
+            "parser_type": "STACK_ORDERED",
+            "used_template": true,
+            "trial_time_s": 8.47
+          },
+          {
+            "seed": 8731,
+            "phrasing_idx": 3,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": true,
+            "parser_type": "STACK_ORDERED",
+            "used_template": true,
+            "trial_time_s": 9.27
+          },
+          {
+            "seed": 8732,
+            "phrasing_idx": 3,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": true,
+            "parser_type": "STACK_ORDERED",
+            "used_template": true,
+            "trial_time_s": 6.88
+          },
+          {
+            "seed": 8733,
+            "phrasing_idx": 3,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": true,
+            "parser_type": "STACK_ORDERED",
+            "used_template": true,
+            "trial_time_s": 8.81
+          },
+          {
+            "seed": 8734,
+            "phrasing_idx": 3,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": true,
+            "parser_type": "STACK_ORDERED",
+            "used_template": true,
+            "trial_time_s": 8.82
+          },
+          {
+            "seed": 8735,
+            "phrasing_idx": 3,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": true,
+            "parser_type": "STACK_ORDERED",
+            "used_template": true,
+            "trial_time_s": 8.75
+          },
+          {
+            "seed": 8740,
+            "phrasing_idx": 4,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": true,
+            "parser_type": "STACK_ORDERED",
+            "used_template": true,
+            "trial_time_s": 6.94
+          },
+          {
+            "seed": 8741,
+            "phrasing_idx": 4,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": true,
+            "parser_type": "STACK_ORDERED",
+            "used_template": true,
+            "trial_time_s": 9.04
+          },
+          {
+            "seed": 8742,
+            "phrasing_idx": 4,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": true,
+            "parser_type": "STACK_ORDERED",
+            "used_template": true,
+            "trial_time_s": 8.46
+          },
+          {
+            "seed": 8743,
+            "phrasing_idx": 4,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": true,
+            "parser_type": "STACK_ORDERED",
+            "used_template": true,
+            "trial_time_s": 7.5
+          },
+          {
+            "seed": 8744,
+            "phrasing_idx": 4,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": true,
+            "parser_type": "STACK_ORDERED",
+            "used_template": true,
+            "trial_time_s": 8.12
+          },
+          {
+            "seed": 8745,
+            "phrasing_idx": 4,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": true,
+            "parser_type": "STACK_ORDERED",
+            "used_template": true,
+            "trial_time_s": 8.04
+          }
+        ],
+        "elapsed_s": 48.1
+      },
+      "T10_BOX_AND_STACK": {
+        "success": 17,
+        "trials": 30,
+        "ci95_pct": [
+          39.2,
+          72.62
+        ],
+        "records": [
+          {
+            "seed": 8800,
+            "phrasing_idx": 0,
+            "success": false,
+            "failure_code": "F_COLLISION",
+            "parser_matched": true,
+            "parser_type": "PLACE_INSIDE",
+            "used_template": true,
+            "trial_time_s": 7.78
+          },
+          {
+            "seed": 8801,
+            "phrasing_idx": 0,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": true,
+            "parser_type": "PLACE_INSIDE",
+            "used_template": true,
+            "trial_time_s": 11.21
+          },
+          {
+            "seed": 8802,
+            "phrasing_idx": 0,
+            "success": false,
+            "failure_code": "F_COLLISION",
+            "parser_matched": true,
+            "parser_type": "PLACE_INSIDE",
+            "used_template": true,
+            "trial_time_s": 5.99
+          },
+          {
+            "seed": 8803,
+            "phrasing_idx": 0,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": true,
+            "parser_type": "PLACE_INSIDE",
+            "used_template": true,
+            "trial_time_s": 12.11
+          },
+          {
+            "seed": 8804,
+            "phrasing_idx": 0,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": true,
+            "parser_type": "PLACE_INSIDE",
+            "used_template": true,
+            "trial_time_s": 12.58
+          },
+          {
+            "seed": 8805,
+            "phrasing_idx": 0,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": true,
+            "parser_type": "PLACE_INSIDE",
+            "used_template": true,
+            "trial_time_s": 11.06
+          },
+          {
+            "seed": 8810,
+            "phrasing_idx": 1,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": true,
+            "parser_type": "PLACE_INSIDE",
+            "used_template": true,
+            "trial_time_s": 11.86
+          },
+          {
+            "seed": 8811,
+            "phrasing_idx": 1,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": true,
+            "parser_type": "PLACE_INSIDE",
+            "used_template": true,
+            "trial_time_s": 12.42
+          },
+          {
+            "seed": 8812,
+            "phrasing_idx": 1,
+            "success": false,
+            "failure_code": "F_EXEC_SYNTAX",
+            "parser_matched": true,
+            "parser_type": "PLACE_INSIDE",
+            "used_template": true,
+            "trial_time_s": 5.65
+          },
+          {
+            "seed": 8813,
+            "phrasing_idx": 1,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": true,
+            "parser_type": "PLACE_INSIDE",
+            "used_template": true,
+            "trial_time_s": 12.62
+          },
+          {
+            "seed": 8814,
+            "phrasing_idx": 1,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": true,
+            "parser_type": "PLACE_INSIDE",
+            "used_template": true,
+            "trial_time_s": 13.21
+          },
+          {
+            "seed": 8815,
+            "phrasing_idx": 1,
+            "success": false,
+            "failure_code": "F_XY_ALIGN",
+            "parser_matched": true,
+            "parser_type": "PLACE_INSIDE",
+            "used_template": true,
+            "trial_time_s": 14.36
+          },
+          {
+            "seed": 8820,
+            "phrasing_idx": 2,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": true,
+            "parser_type": "PLACE_INSIDE",
+            "used_template": true,
+            "trial_time_s": 9.74
+          },
+          {
+            "seed": 8821,
+            "phrasing_idx": 2,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": true,
+            "parser_type": "PLACE_INSIDE",
+            "used_template": true,
+            "trial_time_s": 9.83
+          },
+          {
+            "seed": 8822,
+            "phrasing_idx": 2,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": true,
+            "parser_type": "PLACE_INSIDE",
+            "used_template": true,
+            "trial_time_s": 14.22
+          },
+          {
+            "seed": 8823,
+            "phrasing_idx": 2,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": true,
+            "parser_type": "PLACE_INSIDE",
+            "used_template": true,
+            "trial_time_s": 11.03
+          },
+          {
+            "seed": 8824,
+            "phrasing_idx": 2,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": true,
+            "parser_type": "PLACE_INSIDE",
+            "used_template": true,
+            "trial_time_s": 13.55
+          },
+          {
+            "seed": 8825,
+            "phrasing_idx": 2,
+            "success": false,
+            "failure_code": "F_COLLISION",
+            "parser_matched": true,
+            "parser_type": "PLACE_INSIDE",
+            "used_template": true,
+            "trial_time_s": 4.52
+          },
+          {
+            "seed": 8830,
+            "phrasing_idx": 3,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": true,
+            "parser_type": "PLACE_INSIDE",
+            "used_template": true,
+            "trial_time_s": 13.94
+          },
+          {
+            "seed": 8831,
+            "phrasing_idx": 3,
+            "success": false,
+            "failure_code": "F_CONTAINER_RIM",
+            "parser_matched": true,
+            "parser_type": "PLACE_INSIDE",
+            "used_template": true,
+            "trial_time_s": 18.52
+          },
+          {
+            "seed": 8832,
+            "phrasing_idx": 3,
+            "success": false,
+            "failure_code": "F_CONTAINER_RIM",
+            "parser_matched": true,
+            "parser_type": "PLACE_INSIDE",
+            "used_template": true,
+            "trial_time_s": 16.47
+          },
+          {
+            "seed": 8833,
+            "phrasing_idx": 3,
+            "success": false,
+            "failure_code": "F_CONTAINER_RIM",
+            "parser_matched": true,
+            "parser_type": "PLACE_INSIDE",
+            "used_template": true,
+            "trial_time_s": 13.21
+          },
+          {
+            "seed": 8834,
+            "phrasing_idx": 3,
+            "success": false,
+            "failure_code": "F_CONTAINER_RIM",
+            "parser_matched": true,
+            "parser_type": "PLACE_INSIDE",
+            "used_template": true,
+            "trial_time_s": 18.57
+          },
+          {
+            "seed": 8835,
+            "phrasing_idx": 3,
+            "success": false,
+            "failure_code": "F_CONTAINER_RIM",
+            "parser_matched": true,
+            "parser_type": "PLACE_INSIDE",
+            "used_template": true,
+            "trial_time_s": 14.32
+          },
+          {
+            "seed": 8840,
+            "phrasing_idx": 4,
+            "success": false,
+            "failure_code": "F_CONTAINER_RIM",
+            "parser_matched": true,
+            "parser_type": "PLACE_INSIDE",
+            "used_template": true,
+            "trial_time_s": 14.62
+          },
+          {
+            "seed": 8841,
+            "phrasing_idx": 4,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": true,
+            "parser_type": "PLACE_INSIDE",
+            "used_template": true,
+            "trial_time_s": 10.58
+          },
+          {
+            "seed": 8842,
+            "phrasing_idx": 4,
+            "success": false,
+            "failure_code": "F_COLLISION",
+            "parser_matched": true,
+            "parser_type": "PLACE_INSIDE",
+            "used_template": true,
+            "trial_time_s": 9.87
+          },
+          {
+            "seed": 8843,
+            "phrasing_idx": 4,
+            "success": false,
+            "failure_code": "F_CONTAINER_RIM",
+            "parser_matched": true,
+            "parser_type": "PLACE_INSIDE",
+            "used_template": true,
+            "trial_time_s": 22.22
+          },
+          {
+            "seed": 8844,
+            "phrasing_idx": 4,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": true,
+            "parser_type": "PLACE_INSIDE",
+            "used_template": true,
+            "trial_time_s": 11.99
+          },
+          {
+            "seed": 8845,
+            "phrasing_idx": 4,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": true,
+            "parser_type": "PLACE_INSIDE",
+            "used_template": true,
+            "trial_time_s": 13.32
+          }
+        ],
+        "elapsed_s": 72.5
+      },
+      "T11_TRIANGLE": {
+        "success": 22,
+        "trials": 30,
+        "ci95_pct": [
+          55.55,
+          85.82
+        ],
+        "records": [
+          {
+            "seed": 8900,
+            "phrasing_idx": 0,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 14.58
+          },
+          {
+            "seed": 8901,
+            "phrasing_idx": 0,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 13.71
+          },
+          {
+            "seed": 8902,
+            "phrasing_idx": 0,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 15.77
+          },
+          {
+            "seed": 8903,
+            "phrasing_idx": 0,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 15.52
+          },
+          {
+            "seed": 8904,
+            "phrasing_idx": 0,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 14.08
+          },
+          {
+            "seed": 8905,
+            "phrasing_idx": 0,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 14.91
+          },
+          {
+            "seed": 8910,
+            "phrasing_idx": 1,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 17.9
+          },
+          {
+            "seed": 8911,
+            "phrasing_idx": 1,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 12.57
+          },
+          {
+            "seed": 8912,
+            "phrasing_idx": 1,
+            "success": false,
+            "failure_code": "F_COLLISION",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 7.22
+          },
+          {
+            "seed": 8913,
+            "phrasing_idx": 1,
+            "success": false,
+            "failure_code": "F_XY_ALIGN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 15.12
+          },
+          {
+            "seed": 8914,
+            "phrasing_idx": 1,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 14.97
+          },
+          {
+            "seed": 8915,
+            "phrasing_idx": 1,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 11.39
+          },
+          {
+            "seed": 8920,
+            "phrasing_idx": 2,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 13.02
+          },
+          {
+            "seed": 8921,
+            "phrasing_idx": 2,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 15.97
+          },
+          {
+            "seed": 8922,
+            "phrasing_idx": 2,
+            "success": false,
+            "failure_code": "F_XY_ALIGN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 12.65
+          },
+          {
+            "seed": 8923,
+            "phrasing_idx": 2,
+            "success": false,
+            "failure_code": "F_XY_ALIGN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 13.89
+          },
+          {
+            "seed": 8924,
+            "phrasing_idx": 2,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 15.34
+          },
+          {
+            "seed": 8925,
+            "phrasing_idx": 2,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 12.56
+          },
+          {
+            "seed": 8930,
+            "phrasing_idx": 3,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 13.84
+          },
+          {
+            "seed": 8931,
+            "phrasing_idx": 3,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 17.44
+          },
+          {
+            "seed": 8932,
+            "phrasing_idx": 3,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 10.97
+          },
+          {
+            "seed": 8933,
+            "phrasing_idx": 3,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 12.62
+          },
+          {
+            "seed": 8934,
+            "phrasing_idx": 3,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 14.43
+          },
+          {
+            "seed": 8935,
+            "phrasing_idx": 3,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 13.41
+          },
+          {
+            "seed": 8940,
+            "phrasing_idx": 4,
+            "success": false,
+            "failure_code": "F_XY_ALIGN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 15.43
+          },
+          {
+            "seed": 8941,
+            "phrasing_idx": 4,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 13.58
+          },
+          {
+            "seed": 8942,
+            "phrasing_idx": 4,
+            "success": false,
+            "failure_code": "F_COLLISION",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 12.47
+          },
+          {
+            "seed": 8943,
+            "phrasing_idx": 4,
+            "success": false,
+            "failure_code": "F_XY_ALIGN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 12.78
+          },
+          {
+            "seed": 8944,
+            "phrasing_idx": 4,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 13.61
+          },
+          {
+            "seed": 8945,
+            "phrasing_idx": 4,
+            "success": false,
+            "failure_code": "F_XY_ALIGN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 14.18
+          }
+        ],
+        "elapsed_s": 76.2
+      }
+    },
+    "llm_no_parser": {
+      "T7_BETWEEN": {
+        "success": 25,
+        "trials": 30,
+        "ci95_pct": [
+          66.44,
+          92.66
+        ],
+        "records": [
+          {
+            "seed": 8500,
+            "phrasing_idx": 0,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 7.24
+          },
+          {
+            "seed": 8501,
+            "phrasing_idx": 0,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 5.94
+          },
+          {
+            "seed": 8502,
+            "phrasing_idx": 0,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 7.15
+          },
+          {
+            "seed": 8503,
+            "phrasing_idx": 0,
+            "success": false,
+            "failure_code": "F_XY_ALIGN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 8.71
+          },
+          {
+            "seed": 8504,
+            "phrasing_idx": 0,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 8.22
+          },
+          {
+            "seed": 8505,
+            "phrasing_idx": 0,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 8.31
+          },
+          {
+            "seed": 8510,
+            "phrasing_idx": 1,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 6.75
+          },
+          {
+            "seed": 8511,
+            "phrasing_idx": 1,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 5.06
+          },
+          {
+            "seed": 8512,
+            "phrasing_idx": 1,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 6.37
+          },
+          {
+            "seed": 8513,
+            "phrasing_idx": 1,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 6.86
+          },
+          {
+            "seed": 8514,
+            "phrasing_idx": 1,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 5.12
+          },
+          {
+            "seed": 8515,
+            "phrasing_idx": 1,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 5.39
+          },
+          {
+            "seed": 8520,
+            "phrasing_idx": 2,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 6.54
+          },
+          {
+            "seed": 8521,
+            "phrasing_idx": 2,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 5.13
+          },
+          {
+            "seed": 8522,
+            "phrasing_idx": 2,
+            "success": false,
+            "failure_code": "F_XY_ALIGN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 7.01
+          },
+          {
+            "seed": 8523,
+            "phrasing_idx": 2,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 6.16
+          },
+          {
+            "seed": 8524,
+            "phrasing_idx": 2,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 8.13
+          },
+          {
+            "seed": 8525,
+            "phrasing_idx": 2,
+            "success": false,
+            "failure_code": "F_XY_ALIGN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 7.67
+          },
+          {
+            "seed": 8530,
+            "phrasing_idx": 3,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 7.56
+          },
+          {
+            "seed": 8531,
+            "phrasing_idx": 3,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 6.68
+          },
+          {
+            "seed": 8532,
+            "phrasing_idx": 3,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 7.69
+          },
+          {
+            "seed": 8533,
+            "phrasing_idx": 3,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 7.29
+          },
+          {
+            "seed": 8534,
+            "phrasing_idx": 3,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 6.42
+          },
+          {
+            "seed": 8535,
+            "phrasing_idx": 3,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 6.79
+          },
+          {
+            "seed": 8540,
+            "phrasing_idx": 4,
+            "success": false,
+            "failure_code": "F_XY_ALIGN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 6.74
+          },
+          {
+            "seed": 8541,
+            "phrasing_idx": 4,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 6.11
+          },
+          {
+            "seed": 8542,
+            "phrasing_idx": 4,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 5.37
+          },
+          {
+            "seed": 8543,
+            "phrasing_idx": 4,
+            "success": false,
+            "failure_code": "F_XY_ALIGN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 6.39
+          },
+          {
+            "seed": 8544,
+            "phrasing_idx": 4,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 6.49
+          },
+          {
+            "seed": 8545,
+            "phrasing_idx": 4,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 6.05
+          }
+        ],
+        "elapsed_s": 36.7
+      },
+      "T8_DISTANCE": {
+        "success": 27,
+        "trials": 30,
+        "ci95_pct": [
+          74.38,
+          96.54
+        ],
+        "records": [
+          {
+            "seed": 8600,
+            "phrasing_idx": 0,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 7.12
+          },
+          {
+            "seed": 8601,
+            "phrasing_idx": 0,
+            "success": false,
+            "failure_code": "F_XY_ALIGN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 7.57
+          },
+          {
+            "seed": 8602,
+            "phrasing_idx": 0,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 5.9
+          },
+          {
+            "seed": 8603,
+            "phrasing_idx": 0,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 7.63
+          },
+          {
+            "seed": 8604,
+            "phrasing_idx": 0,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 6.62
+          },
+          {
+            "seed": 8605,
+            "phrasing_idx": 0,
+            "success": false,
+            "failure_code": "F_EXEC_SYNTAX",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 4.16
+          },
+          {
+            "seed": 8610,
+            "phrasing_idx": 1,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 5.12
+          },
+          {
+            "seed": 8611,
+            "phrasing_idx": 1,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 6.76
+          },
+          {
+            "seed": 8612,
+            "phrasing_idx": 1,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 9.59
+          },
+          {
+            "seed": 8613,
+            "phrasing_idx": 1,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 6.81
+          },
+          {
+            "seed": 8614,
+            "phrasing_idx": 1,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 6.27
+          },
+          {
+            "seed": 8615,
+            "phrasing_idx": 1,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 6.09
+          },
+          {
+            "seed": 8620,
+            "phrasing_idx": 2,
+            "success": false,
+            "failure_code": "F_XY_ALIGN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 6.6
+          },
+          {
+            "seed": 8621,
+            "phrasing_idx": 2,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 7.42
+          },
+          {
+            "seed": 8622,
+            "phrasing_idx": 2,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 6.54
+          },
+          {
+            "seed": 8623,
+            "phrasing_idx": 2,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 7.16
+          },
+          {
+            "seed": 8624,
+            "phrasing_idx": 2,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 5.71
+          },
+          {
+            "seed": 8625,
+            "phrasing_idx": 2,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 9.83
+          },
+          {
+            "seed": 8630,
+            "phrasing_idx": 3,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 5.75
+          },
+          {
+            "seed": 8631,
+            "phrasing_idx": 3,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 7.25
+          },
+          {
+            "seed": 8632,
+            "phrasing_idx": 3,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 5.9
+          },
+          {
+            "seed": 8633,
+            "phrasing_idx": 3,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 6.19
+          },
+          {
+            "seed": 8634,
+            "phrasing_idx": 3,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 6.28
+          },
+          {
+            "seed": 8635,
+            "phrasing_idx": 3,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 5.31
+          },
+          {
+            "seed": 8640,
+            "phrasing_idx": 4,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 6.6
+          },
+          {
+            "seed": 8641,
+            "phrasing_idx": 4,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 6.37
+          },
+          {
+            "seed": 8642,
+            "phrasing_idx": 4,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 6.57
+          },
+          {
+            "seed": 8643,
+            "phrasing_idx": 4,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 7.04
+          },
+          {
+            "seed": 8644,
+            "phrasing_idx": 4,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 6.68
+          },
+          {
+            "seed": 8645,
+            "phrasing_idx": 4,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 6.57
+          }
+        ],
+        "elapsed_s": 36.5
+      },
+      "T9_TWO_STACKS": {
+        "success": 30,
+        "trials": 30,
+        "ci95_pct": [
+          88.65,
+          100.0
+        ],
+        "records": [
+          {
+            "seed": 8700,
+            "phrasing_idx": 0,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": true,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 9.67
+          },
+          {
+            "seed": 8701,
+            "phrasing_idx": 0,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": true,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 9.85
+          },
+          {
+            "seed": 8702,
+            "phrasing_idx": 0,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": true,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 9.45
+          },
+          {
+            "seed": 8703,
+            "phrasing_idx": 0,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": true,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 9.29
+          },
+          {
+            "seed": 8704,
+            "phrasing_idx": 0,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": true,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 9.96
+          },
+          {
+            "seed": 8705,
+            "phrasing_idx": 0,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": true,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 10.31
+          },
+          {
+            "seed": 8710,
+            "phrasing_idx": 1,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": true,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 9.68
+          },
+          {
+            "seed": 8711,
+            "phrasing_idx": 1,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": true,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 10.98
+          },
+          {
+            "seed": 8712,
+            "phrasing_idx": 1,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": true,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 7.7
+          },
+          {
+            "seed": 8713,
+            "phrasing_idx": 1,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": true,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 9.17
+          },
+          {
+            "seed": 8714,
+            "phrasing_idx": 1,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": true,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 9.28
+          },
+          {
+            "seed": 8715,
+            "phrasing_idx": 1,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": true,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 9.36
+          },
+          {
+            "seed": 8720,
+            "phrasing_idx": 2,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": true,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 8.4
+          },
+          {
+            "seed": 8721,
+            "phrasing_idx": 2,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": true,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 9.09
+          },
+          {
+            "seed": 8722,
+            "phrasing_idx": 2,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": true,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 8.29
+          },
+          {
+            "seed": 8723,
+            "phrasing_idx": 2,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": true,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 7.55
+          },
+          {
+            "seed": 8724,
+            "phrasing_idx": 2,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": true,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 8.94
+          },
+          {
+            "seed": 8725,
+            "phrasing_idx": 2,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": true,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 8.82
+          },
+          {
+            "seed": 8730,
+            "phrasing_idx": 3,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": true,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 7.79
+          },
+          {
+            "seed": 8731,
+            "phrasing_idx": 3,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": true,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 7.41
+          },
+          {
+            "seed": 8732,
+            "phrasing_idx": 3,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": true,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 9.03
+          },
+          {
+            "seed": 8733,
+            "phrasing_idx": 3,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": true,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 9.44
+          },
+          {
+            "seed": 8734,
+            "phrasing_idx": 3,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": true,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 9.94
+          },
+          {
+            "seed": 8735,
+            "phrasing_idx": 3,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": true,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 7.93
+          },
+          {
+            "seed": 8740,
+            "phrasing_idx": 4,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": true,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 10.21
+          },
+          {
+            "seed": 8741,
+            "phrasing_idx": 4,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": true,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 10.16
+          },
+          {
+            "seed": 8742,
+            "phrasing_idx": 4,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": true,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 13.93
+          },
+          {
+            "seed": 8743,
+            "phrasing_idx": 4,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": true,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 12.68
+          },
+          {
+            "seed": 8744,
+            "phrasing_idx": 4,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": true,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 10.9
+          },
+          {
+            "seed": 8745,
+            "phrasing_idx": 4,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": true,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 10.93
+          }
+        ],
+        "elapsed_s": 50.2
+      },
+      "T10_BOX_AND_STACK": {
+        "success": 25,
+        "trials": 30,
+        "ci95_pct": [
+          66.44,
+          92.66
+        ],
+        "records": [
+          {
+            "seed": 8800,
+            "phrasing_idx": 0,
+            "success": false,
+            "failure_code": "F_CONTAINER_RIM",
+            "parser_matched": true,
+            "parser_type": "PLACE_INSIDE",
+            "used_template": false,
+            "trial_time_s": 10.25
+          },
+          {
+            "seed": 8801,
+            "phrasing_idx": 0,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": true,
+            "parser_type": "PLACE_INSIDE",
+            "used_template": false,
+            "trial_time_s": 13.21
+          },
+          {
+            "seed": 8802,
+            "phrasing_idx": 0,
+            "success": false,
+            "failure_code": "F_COLLISION",
+            "parser_matched": true,
+            "parser_type": "PLACE_INSIDE",
+            "used_template": false,
+            "trial_time_s": 5.06
+          },
+          {
+            "seed": 8803,
+            "phrasing_idx": 0,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": true,
+            "parser_type": "PLACE_INSIDE",
+            "used_template": false,
+            "trial_time_s": 14.73
+          },
+          {
+            "seed": 8804,
+            "phrasing_idx": 0,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": true,
+            "parser_type": "PLACE_INSIDE",
+            "used_template": false,
+            "trial_time_s": 14.35
+          },
+          {
+            "seed": 8805,
+            "phrasing_idx": 0,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": true,
+            "parser_type": "PLACE_INSIDE",
+            "used_template": false,
+            "trial_time_s": 14.99
+          },
+          {
+            "seed": 8810,
+            "phrasing_idx": 1,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": true,
+            "parser_type": "PLACE_INSIDE",
+            "used_template": false,
+            "trial_time_s": 9.66
+          },
+          {
+            "seed": 8811,
+            "phrasing_idx": 1,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": true,
+            "parser_type": "PLACE_INSIDE",
+            "used_template": false,
+            "trial_time_s": 16.45
+          },
+          {
+            "seed": 8812,
+            "phrasing_idx": 1,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": true,
+            "parser_type": "PLACE_INSIDE",
+            "used_template": false,
+            "trial_time_s": 15.23
+          },
+          {
+            "seed": 8813,
+            "phrasing_idx": 1,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": true,
+            "parser_type": "PLACE_INSIDE",
+            "used_template": false,
+            "trial_time_s": 17.4
+          },
+          {
+            "seed": 8814,
+            "phrasing_idx": 1,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": true,
+            "parser_type": "PLACE_INSIDE",
+            "used_template": false,
+            "trial_time_s": 10.68
+          },
+          {
+            "seed": 8815,
+            "phrasing_idx": 1,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": true,
+            "parser_type": "PLACE_INSIDE",
+            "used_template": false,
+            "trial_time_s": 10.55
+          },
+          {
+            "seed": 8820,
+            "phrasing_idx": 2,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": true,
+            "parser_type": "PLACE_INSIDE",
+            "used_template": false,
+            "trial_time_s": 10.73
+          },
+          {
+            "seed": 8821,
+            "phrasing_idx": 2,
+            "success": false,
+            "failure_code": "F_CONTAINER_RIM",
+            "parser_matched": true,
+            "parser_type": "PLACE_INSIDE",
+            "used_template": false,
+            "trial_time_s": 11.56
+          },
+          {
+            "seed": 8822,
+            "phrasing_idx": 2,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": true,
+            "parser_type": "PLACE_INSIDE",
+            "used_template": false,
+            "trial_time_s": 16.83
+          },
+          {
+            "seed": 8823,
+            "phrasing_idx": 2,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": true,
+            "parser_type": "PLACE_INSIDE",
+            "used_template": false,
+            "trial_time_s": 10.63
+          },
+          {
+            "seed": 8824,
+            "phrasing_idx": 2,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": true,
+            "parser_type": "PLACE_INSIDE",
+            "used_template": false,
+            "trial_time_s": 12.89
+          },
+          {
+            "seed": 8825,
+            "phrasing_idx": 2,
+            "success": false,
+            "failure_code": "F_COLLISION",
+            "parser_matched": true,
+            "parser_type": "PLACE_INSIDE",
+            "used_template": false,
+            "trial_time_s": 5.59
+          },
+          {
+            "seed": 8830,
+            "phrasing_idx": 3,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": true,
+            "parser_type": "PLACE_INSIDE",
+            "used_template": false,
+            "trial_time_s": 17.23
+          },
+          {
+            "seed": 8831,
+            "phrasing_idx": 3,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": true,
+            "parser_type": "PLACE_INSIDE",
+            "used_template": false,
+            "trial_time_s": 12.88
+          },
+          {
+            "seed": 8832,
+            "phrasing_idx": 3,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": true,
+            "parser_type": "PLACE_INSIDE",
+            "used_template": false,
+            "trial_time_s": 12.44
+          },
+          {
+            "seed": 8833,
+            "phrasing_idx": 3,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": true,
+            "parser_type": "PLACE_INSIDE",
+            "used_template": false,
+            "trial_time_s": 10.06
+          },
+          {
+            "seed": 8834,
+            "phrasing_idx": 3,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": true,
+            "parser_type": "PLACE_INSIDE",
+            "used_template": false,
+            "trial_time_s": 15.81
+          },
+          {
+            "seed": 8835,
+            "phrasing_idx": 3,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": true,
+            "parser_type": "PLACE_INSIDE",
+            "used_template": false,
+            "trial_time_s": 10.17
+          },
+          {
+            "seed": 8840,
+            "phrasing_idx": 4,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": true,
+            "parser_type": "PLACE_INSIDE",
+            "used_template": false,
+            "trial_time_s": 13.29
+          },
+          {
+            "seed": 8841,
+            "phrasing_idx": 4,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": true,
+            "parser_type": "PLACE_INSIDE",
+            "used_template": false,
+            "trial_time_s": 10.93
+          },
+          {
+            "seed": 8842,
+            "phrasing_idx": 4,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": true,
+            "parser_type": "PLACE_INSIDE",
+            "used_template": false,
+            "trial_time_s": 9.98
+          },
+          {
+            "seed": 8843,
+            "phrasing_idx": 4,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": true,
+            "parser_type": "PLACE_INSIDE",
+            "used_template": false,
+            "trial_time_s": 10.39
+          },
+          {
+            "seed": 8844,
+            "phrasing_idx": 4,
+            "success": false,
+            "failure_code": "F_COLLISION",
+            "parser_matched": true,
+            "parser_type": "PLACE_INSIDE",
+            "used_template": false,
+            "trial_time_s": 11.58
+          },
+          {
+            "seed": 8845,
+            "phrasing_idx": 4,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": true,
+            "parser_type": "PLACE_INSIDE",
+            "used_template": false,
+            "trial_time_s": 12.43
+          }
+        ],
+        "elapsed_s": 66.7
+      },
+      "T11_TRIANGLE": {
+        "success": 26,
+        "trials": 30,
+        "ci95_pct": [
+          70.32,
+          94.69
+        ],
+        "records": [
+          {
+            "seed": 8900,
+            "phrasing_idx": 0,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 12.1
+          },
+          {
+            "seed": 8901,
+            "phrasing_idx": 0,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 16.65
+          },
+          {
+            "seed": 8902,
+            "phrasing_idx": 0,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 15.68
+          },
+          {
+            "seed": 8903,
+            "phrasing_idx": 0,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 16.53
+          },
+          {
+            "seed": 8904,
+            "phrasing_idx": 0,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 9.42
+          },
+          {
+            "seed": 8905,
+            "phrasing_idx": 0,
+            "success": false,
+            "failure_code": "F_COLLISION",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 10.0
+          },
+          {
+            "seed": 8910,
+            "phrasing_idx": 1,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 13.77
+          },
+          {
+            "seed": 8911,
+            "phrasing_idx": 1,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 11.83
+          },
+          {
+            "seed": 8912,
+            "phrasing_idx": 1,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 13.61
+          },
+          {
+            "seed": 8913,
+            "phrasing_idx": 1,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 10.92
+          },
+          {
+            "seed": 8914,
+            "phrasing_idx": 1,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 13.56
+          },
+          {
+            "seed": 8915,
+            "phrasing_idx": 1,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 12.36
+          },
+          {
+            "seed": 8920,
+            "phrasing_idx": 2,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 10.3
+          },
+          {
+            "seed": 8921,
+            "phrasing_idx": 2,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 11.32
+          },
+          {
+            "seed": 8922,
+            "phrasing_idx": 2,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 13.02
+          },
+          {
+            "seed": 8923,
+            "phrasing_idx": 2,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 12.86
+          },
+          {
+            "seed": 8924,
+            "phrasing_idx": 2,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 14.8
+          },
+          {
+            "seed": 8925,
+            "phrasing_idx": 2,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 11.44
+          },
+          {
+            "seed": 8930,
+            "phrasing_idx": 3,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 10.06
+          },
+          {
+            "seed": 8931,
+            "phrasing_idx": 3,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 12.83
+          },
+          {
+            "seed": 8932,
+            "phrasing_idx": 3,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 11.12
+          },
+          {
+            "seed": 8933,
+            "phrasing_idx": 3,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 11.44
+          },
+          {
+            "seed": 8934,
+            "phrasing_idx": 3,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 9.05
+          },
+          {
+            "seed": 8935,
+            "phrasing_idx": 3,
+            "success": false,
+            "failure_code": "F_COLLISION",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 10.14
+          },
+          {
+            "seed": 8940,
+            "phrasing_idx": 4,
+            "success": false,
+            "failure_code": "F_XY_ALIGN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 14.1
+          },
+          {
+            "seed": 8941,
+            "phrasing_idx": 4,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 12.91
+          },
+          {
+            "seed": 8942,
+            "phrasing_idx": 4,
+            "success": false,
+            "failure_code": "F_XY_ALIGN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 12.47
+          },
+          {
+            "seed": 8943,
+            "phrasing_idx": 4,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 13.38
+          },
+          {
+            "seed": 8944,
+            "phrasing_idx": 4,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 12.09
+          },
+          {
+            "seed": 8945,
+            "phrasing_idx": 4,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 10.25
+          }
+        ],
+        "elapsed_s": 67.3
+      }
+    },
+    "hybrid_json_router": {
+      "T7_BETWEEN": {
+        "success": 27,
+        "trials": 30,
+        "ci95_pct": [
+          74.38,
+          96.54
+        ],
+        "records": [
+          {
+            "seed": 8500,
+            "phrasing_idx": 0,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 8.38
+          },
+          {
+            "seed": 8501,
+            "phrasing_idx": 0,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 6.33
+          },
+          {
+            "seed": 8502,
+            "phrasing_idx": 0,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 8.86
+          },
+          {
+            "seed": 8503,
+            "phrasing_idx": 0,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 9.22
+          },
+          {
+            "seed": 8504,
+            "phrasing_idx": 0,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 8.52
+          },
+          {
+            "seed": 8505,
+            "phrasing_idx": 0,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 8.09
+          },
+          {
+            "seed": 8510,
+            "phrasing_idx": 1,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 8.14
+          },
+          {
+            "seed": 8511,
+            "phrasing_idx": 1,
+            "success": false,
+            "failure_code": "F_XY_ALIGN",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 7.34
+          },
+          {
+            "seed": 8512,
+            "phrasing_idx": 1,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 10.68
+          },
+          {
+            "seed": 8513,
+            "phrasing_idx": 1,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 8.02
+          },
+          {
+            "seed": 8514,
+            "phrasing_idx": 1,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 9.45
+          },
+          {
+            "seed": 8515,
+            "phrasing_idx": 1,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 8.39
+          },
+          {
+            "seed": 8520,
+            "phrasing_idx": 2,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 7.18
+          },
+          {
+            "seed": 8521,
+            "phrasing_idx": 2,
+            "success": false,
+            "failure_code": "F_XY_ALIGN",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 8.06
+          },
+          {
+            "seed": 8522,
+            "phrasing_idx": 2,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 9.83
+          },
+          {
+            "seed": 8523,
+            "phrasing_idx": 2,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 8.76
+          },
+          {
+            "seed": 8524,
+            "phrasing_idx": 2,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 10.72
+          },
+          {
+            "seed": 8525,
+            "phrasing_idx": 2,
+            "success": false,
+            "failure_code": "F_XY_ALIGN",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 8.14
+          },
+          {
+            "seed": 8530,
+            "phrasing_idx": 3,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 7.44
+          },
+          {
+            "seed": 8531,
+            "phrasing_idx": 3,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 7.5
+          },
+          {
+            "seed": 8532,
+            "phrasing_idx": 3,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 7.97
+          },
+          {
+            "seed": 8533,
+            "phrasing_idx": 3,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 7.54
+          },
+          {
+            "seed": 8534,
+            "phrasing_idx": 3,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 6.91
+          },
+          {
+            "seed": 8535,
+            "phrasing_idx": 3,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 7.56
+          },
+          {
+            "seed": 8540,
+            "phrasing_idx": 4,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 8.02
+          },
+          {
+            "seed": 8541,
+            "phrasing_idx": 4,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 6.99
+          },
+          {
+            "seed": 8542,
+            "phrasing_idx": 4,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 6.38
+          },
+          {
+            "seed": 8543,
+            "phrasing_idx": 4,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 7.18
+          },
+          {
+            "seed": 8544,
+            "phrasing_idx": 4,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 6.23
+          },
+          {
+            "seed": 8545,
+            "phrasing_idx": 4,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 7.47
+          }
+        ],
+        "elapsed_s": 45.1
+      },
+      "T8_DISTANCE": {
+        "success": 28,
+        "trials": 30,
+        "ci95_pct": [
+          78.68,
+          98.15
+        ],
+        "records": [
+          {
+            "seed": 8600,
+            "phrasing_idx": 0,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 7.19
+          },
+          {
+            "seed": 8601,
+            "phrasing_idx": 0,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 8.74
+          },
+          {
+            "seed": 8602,
+            "phrasing_idx": 0,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 8.25
+          },
+          {
+            "seed": 8603,
+            "phrasing_idx": 0,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 11.8
+          },
+          {
+            "seed": 8604,
+            "phrasing_idx": 0,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 8.56
+          },
+          {
+            "seed": 8605,
+            "phrasing_idx": 0,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 9.54
+          },
+          {
+            "seed": 8610,
+            "phrasing_idx": 1,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 9.55
+          },
+          {
+            "seed": 8611,
+            "phrasing_idx": 1,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 8.74
+          },
+          {
+            "seed": 8612,
+            "phrasing_idx": 1,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 9.77
+          },
+          {
+            "seed": 8613,
+            "phrasing_idx": 1,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 8.26
+          },
+          {
+            "seed": 8614,
+            "phrasing_idx": 1,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 9.03
+          },
+          {
+            "seed": 8615,
+            "phrasing_idx": 1,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 9.59
+          },
+          {
+            "seed": 8620,
+            "phrasing_idx": 2,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 7.64
+          },
+          {
+            "seed": 8621,
+            "phrasing_idx": 2,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 8.33
+          },
+          {
+            "seed": 8622,
+            "phrasing_idx": 2,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 8.78
+          },
+          {
+            "seed": 8623,
+            "phrasing_idx": 2,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 7.94
+          },
+          {
+            "seed": 8624,
+            "phrasing_idx": 2,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 8.87
+          },
+          {
+            "seed": 8625,
+            "phrasing_idx": 2,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 10.34
+          },
+          {
+            "seed": 8630,
+            "phrasing_idx": 3,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 9.68
+          },
+          {
+            "seed": 8631,
+            "phrasing_idx": 3,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 8.42
+          },
+          {
+            "seed": 8632,
+            "phrasing_idx": 3,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 7.28
+          },
+          {
+            "seed": 8633,
+            "phrasing_idx": 3,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 6.54
+          },
+          {
+            "seed": 8634,
+            "phrasing_idx": 3,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 7.28
+          },
+          {
+            "seed": 8635,
+            "phrasing_idx": 3,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 7.27
+          },
+          {
+            "seed": 8640,
+            "phrasing_idx": 4,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 8.91
+          },
+          {
+            "seed": 8641,
+            "phrasing_idx": 4,
+            "success": false,
+            "failure_code": "F_XY_ALIGN",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 8.58
+          },
+          {
+            "seed": 8642,
+            "phrasing_idx": 4,
+            "success": false,
+            "failure_code": "F_EXEC_SYNTAX",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 6.58
+          },
+          {
+            "seed": 8643,
+            "phrasing_idx": 4,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 7.02
+          },
+          {
+            "seed": 8644,
+            "phrasing_idx": 4,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 8.17
+          },
+          {
+            "seed": 8645,
+            "phrasing_idx": 4,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 8.0
+          }
+        ],
+        "elapsed_s": 46.2
+      },
+      "T9_TWO_STACKS": {
+        "success": 29,
+        "trials": 30,
+        "ci95_pct": [
+          83.33,
+          99.41
+        ],
+        "records": [
+          {
+            "seed": 8700,
+            "phrasing_idx": 0,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 10.95
+          },
+          {
+            "seed": 8701,
+            "phrasing_idx": 0,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 10.54
+          },
+          {
+            "seed": 8702,
+            "phrasing_idx": 0,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 10.91
+          },
+          {
+            "seed": 8703,
+            "phrasing_idx": 0,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 10.82
+          },
+          {
+            "seed": 8704,
+            "phrasing_idx": 0,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 10.84
+          },
+          {
+            "seed": 8705,
+            "phrasing_idx": 0,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 11.33
+          },
+          {
+            "seed": 8710,
+            "phrasing_idx": 1,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 11.31
+          },
+          {
+            "seed": 8711,
+            "phrasing_idx": 1,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 13.79
+          },
+          {
+            "seed": 8712,
+            "phrasing_idx": 1,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 12.54
+          },
+          {
+            "seed": 8713,
+            "phrasing_idx": 1,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 12.76
+          },
+          {
+            "seed": 8714,
+            "phrasing_idx": 1,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 12.04
+          },
+          {
+            "seed": 8715,
+            "phrasing_idx": 1,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 11.3
+          },
+          {
+            "seed": 8720,
+            "phrasing_idx": 2,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 15.72
+          },
+          {
+            "seed": 8721,
+            "phrasing_idx": 2,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 12.97
+          },
+          {
+            "seed": 8722,
+            "phrasing_idx": 2,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 10.22
+          },
+          {
+            "seed": 8723,
+            "phrasing_idx": 2,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 10.22
+          },
+          {
+            "seed": 8724,
+            "phrasing_idx": 2,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 12.29
+          },
+          {
+            "seed": 8725,
+            "phrasing_idx": 2,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 10.52
+          },
+          {
+            "seed": 8730,
+            "phrasing_idx": 3,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 8.98
+          },
+          {
+            "seed": 8731,
+            "phrasing_idx": 3,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 10.08
+          },
+          {
+            "seed": 8732,
+            "phrasing_idx": 3,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 11.18
+          },
+          {
+            "seed": 8733,
+            "phrasing_idx": 3,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 9.85
+          },
+          {
+            "seed": 8734,
+            "phrasing_idx": 3,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 10.79
+          },
+          {
+            "seed": 8735,
+            "phrasing_idx": 3,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 8.36
+          },
+          {
+            "seed": 8740,
+            "phrasing_idx": 4,
+            "success": false,
+            "failure_code": "F_Z_DROP",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 10.61
+          },
+          {
+            "seed": 8741,
+            "phrasing_idx": 4,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 10.91
+          },
+          {
+            "seed": 8742,
+            "phrasing_idx": 4,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 10.94
+          },
+          {
+            "seed": 8743,
+            "phrasing_idx": 4,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 10.78
+          },
+          {
+            "seed": 8744,
+            "phrasing_idx": 4,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 10.19
+          },
+          {
+            "seed": 8745,
+            "phrasing_idx": 4,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 10.53
+          }
+        ],
+        "elapsed_s": 59.5
+      },
+      "T10_BOX_AND_STACK": {
+        "success": 23,
+        "trials": 30,
+        "ci95_pct": [
+          59.07,
+          88.21
+        ],
+        "records": [
+          {
+            "seed": 8800,
+            "phrasing_idx": 0,
+            "success": false,
+            "failure_code": "F_CONTAINER_RIM",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 15.45
+          },
+          {
+            "seed": 8801,
+            "phrasing_idx": 0,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 14.57
+          },
+          {
+            "seed": 8802,
+            "phrasing_idx": 0,
+            "success": false,
+            "failure_code": "F_COLLISION",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 11.5
+          },
+          {
+            "seed": 8803,
+            "phrasing_idx": 0,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 15.01
+          },
+          {
+            "seed": 8804,
+            "phrasing_idx": 0,
+            "success": false,
+            "failure_code": "F_CONTAINER_RIM",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 15.99
+          },
+          {
+            "seed": 8805,
+            "phrasing_idx": 0,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 13.57
+          },
+          {
+            "seed": 8810,
+            "phrasing_idx": 1,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 17.08
+          },
+          {
+            "seed": 8811,
+            "phrasing_idx": 1,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 14.13
+          },
+          {
+            "seed": 8812,
+            "phrasing_idx": 1,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 13.37
+          },
+          {
+            "seed": 8813,
+            "phrasing_idx": 1,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 14.55
+          },
+          {
+            "seed": 8814,
+            "phrasing_idx": 1,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 16.25
+          },
+          {
+            "seed": 8815,
+            "phrasing_idx": 1,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 15.01
+          },
+          {
+            "seed": 8820,
+            "phrasing_idx": 2,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 12.13
+          },
+          {
+            "seed": 8821,
+            "phrasing_idx": 2,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 12.07
+          },
+          {
+            "seed": 8822,
+            "phrasing_idx": 2,
+            "success": false,
+            "failure_code": "F_CONTAINER_RIM",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 11.23
+          },
+          {
+            "seed": 8823,
+            "phrasing_idx": 2,
+            "success": false,
+            "failure_code": "F_CONTAINER_RIM",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 9.77
+          },
+          {
+            "seed": 8824,
+            "phrasing_idx": 2,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 12.98
+          },
+          {
+            "seed": 8825,
+            "phrasing_idx": 2,
+            "success": false,
+            "failure_code": "F_COLLISION",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 7.52
+          },
+          {
+            "seed": 8830,
+            "phrasing_idx": 3,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 15.73
+          },
+          {
+            "seed": 8831,
+            "phrasing_idx": 3,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 13.28
+          },
+          {
+            "seed": 8832,
+            "phrasing_idx": 3,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 14.1
+          },
+          {
+            "seed": 8833,
+            "phrasing_idx": 3,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 9.83
+          },
+          {
+            "seed": 8834,
+            "phrasing_idx": 3,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 13.26
+          },
+          {
+            "seed": 8835,
+            "phrasing_idx": 3,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 13.19
+          },
+          {
+            "seed": 8840,
+            "phrasing_idx": 4,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 16.56
+          },
+          {
+            "seed": 8841,
+            "phrasing_idx": 4,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 15.17
+          },
+          {
+            "seed": 8842,
+            "phrasing_idx": 4,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 16.64
+          },
+          {
+            "seed": 8843,
+            "phrasing_idx": 4,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 15.59
+          },
+          {
+            "seed": 8844,
+            "phrasing_idx": 4,
+            "success": false,
+            "failure_code": "F_EXEC_SYNTAX",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 9.64
+          },
+          {
+            "seed": 8845,
+            "phrasing_idx": 4,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 16.25
+          }
+        ],
+        "elapsed_s": 78.1
+      },
+      "T11_TRIANGLE": {
+        "success": 26,
+        "trials": 30,
+        "ci95_pct": [
+          70.32,
+          94.69
+        ],
+        "records": [
+          {
+            "seed": 8900,
+            "phrasing_idx": 0,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 15.63
+          },
+          {
+            "seed": 8901,
+            "phrasing_idx": 0,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 16.82
+          },
+          {
+            "seed": 8902,
+            "phrasing_idx": 0,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 11.0
+          },
+          {
+            "seed": 8903,
+            "phrasing_idx": 0,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 14.61
+          },
+          {
+            "seed": 8904,
+            "phrasing_idx": 0,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 11.61
+          },
+          {
+            "seed": 8905,
+            "phrasing_idx": 0,
+            "success": false,
+            "failure_code": "F_XY_ALIGN",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 15.15
+          },
+          {
+            "seed": 8910,
+            "phrasing_idx": 1,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 16.73
+          },
+          {
+            "seed": 8911,
+            "phrasing_idx": 1,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 12.66
+          },
+          {
+            "seed": 8912,
+            "phrasing_idx": 1,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 17.43
+          },
+          {
+            "seed": 8913,
+            "phrasing_idx": 1,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 15.33
+          },
+          {
+            "seed": 8914,
+            "phrasing_idx": 1,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 16.98
+          },
+          {
+            "seed": 8915,
+            "phrasing_idx": 1,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 16.37
+          },
+          {
+            "seed": 8920,
+            "phrasing_idx": 2,
+            "success": false,
+            "failure_code": "F_XY_ALIGN",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 14.26
+          },
+          {
+            "seed": 8921,
+            "phrasing_idx": 2,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 16.57
+          },
+          {
+            "seed": 8922,
+            "phrasing_idx": 2,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 15.79
+          },
+          {
+            "seed": 8923,
+            "phrasing_idx": 2,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 14.58
+          },
+          {
+            "seed": 8924,
+            "phrasing_idx": 2,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 15.63
+          },
+          {
+            "seed": 8925,
+            "phrasing_idx": 2,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 12.18
+          },
+          {
+            "seed": 8930,
+            "phrasing_idx": 3,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 15.4
+          },
+          {
+            "seed": 8931,
+            "phrasing_idx": 3,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 14.87
+          },
+          {
+            "seed": 8932,
+            "phrasing_idx": 3,
+            "success": false,
+            "failure_code": "F_XY_ALIGN",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 15.3
+          },
+          {
+            "seed": 8933,
+            "phrasing_idx": 3,
+            "success": false,
+            "failure_code": "F_XY_ALIGN",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 15.51
+          },
+          {
+            "seed": 8934,
+            "phrasing_idx": 3,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 10.4
+          },
+          {
+            "seed": 8935,
+            "phrasing_idx": 3,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 14.95
+          },
+          {
+            "seed": 8940,
+            "phrasing_idx": 4,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 16.57
+          },
+          {
+            "seed": 8941,
+            "phrasing_idx": 4,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 15.89
+          },
+          {
+            "seed": 8942,
+            "phrasing_idx": 4,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 17.39
+          },
+          {
+            "seed": 8943,
+            "phrasing_idx": 4,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 16.4
+          },
+          {
+            "seed": 8944,
+            "phrasing_idx": 4,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 16.58
+          },
+          {
+            "seed": 8945,
+            "phrasing_idx": 4,
+            "success": true,
+            "failure_code": "None",
+            "parser_matched": false,
+            "parser_type": "UNKNOWN",
+            "used_template": false,
+            "trial_time_s": 18.11
+          }
+        ],
+        "elapsed_s": 79.7
+      }
+    },
+    "rule_planner": {
+      "T7_BETWEEN": {
+        "success": 0,
+        "trials": 30,
+        "ci95_pct": [
+          0.0,
+          11.35
+        ],
+        "records": [
+          {
+            "seed": 8500,
+            "phrasing_idx": 0,
+            "success": false,
+            "failure_code": "F_NO_PLAN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 0.58
+          },
+          {
+            "seed": 8501,
+            "phrasing_idx": 0,
+            "success": false,
+            "failure_code": "F_NO_PLAN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 0.39
+          },
+          {
+            "seed": 8502,
+            "phrasing_idx": 0,
+            "success": false,
+            "failure_code": "F_NO_PLAN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 0.58
+          },
+          {
+            "seed": 8503,
+            "phrasing_idx": 0,
+            "success": false,
+            "failure_code": "F_NO_PLAN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 0.67
+          },
+          {
+            "seed": 8504,
+            "phrasing_idx": 0,
+            "success": false,
+            "failure_code": "F_NO_PLAN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 0.66
+          },
+          {
+            "seed": 8505,
+            "phrasing_idx": 0,
+            "success": false,
+            "failure_code": "F_NO_PLAN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 0.72
+          },
+          {
+            "seed": 8510,
+            "phrasing_idx": 1,
+            "success": false,
+            "failure_code": "F_NO_PLAN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 0.55
+          },
+          {
+            "seed": 8511,
+            "phrasing_idx": 1,
+            "success": false,
+            "failure_code": "F_NO_PLAN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 0.47
+          },
+          {
+            "seed": 8512,
+            "phrasing_idx": 1,
+            "success": false,
+            "failure_code": "F_NO_PLAN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 0.63
+          },
+          {
+            "seed": 8513,
+            "phrasing_idx": 1,
+            "success": false,
+            "failure_code": "F_NO_PLAN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 0.63
+          },
+          {
+            "seed": 8514,
+            "phrasing_idx": 1,
+            "success": false,
+            "failure_code": "F_NO_PLAN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 0.73
+          },
+          {
+            "seed": 8515,
+            "phrasing_idx": 1,
+            "success": false,
+            "failure_code": "F_NO_PLAN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 0.54
+          },
+          {
+            "seed": 8520,
+            "phrasing_idx": 2,
+            "success": false,
+            "failure_code": "F_NO_PLAN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 0.64
+          },
+          {
+            "seed": 8521,
+            "phrasing_idx": 2,
+            "success": false,
+            "failure_code": "F_NO_PLAN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 0.6
+          },
+          {
+            "seed": 8522,
+            "phrasing_idx": 2,
+            "success": false,
+            "failure_code": "F_NO_PLAN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 0.55
+          },
+          {
+            "seed": 8523,
+            "phrasing_idx": 2,
+            "success": false,
+            "failure_code": "F_NO_PLAN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 0.7
+          },
+          {
+            "seed": 8524,
+            "phrasing_idx": 2,
+            "success": false,
+            "failure_code": "F_NO_PLAN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 0.73
+          },
+          {
+            "seed": 8525,
+            "phrasing_idx": 2,
+            "success": false,
+            "failure_code": "F_NO_PLAN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 0.65
+          },
+          {
+            "seed": 8530,
+            "phrasing_idx": 3,
+            "success": false,
+            "failure_code": "F_NO_PLAN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 0.57
+          },
+          {
+            "seed": 8531,
+            "phrasing_idx": 3,
+            "success": false,
+            "failure_code": "F_NO_PLAN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 0.62
+          },
+          {
+            "seed": 8532,
+            "phrasing_idx": 3,
+            "success": false,
+            "failure_code": "F_NO_PLAN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 0.66
+          },
+          {
+            "seed": 8533,
+            "phrasing_idx": 3,
+            "success": false,
+            "failure_code": "F_NO_PLAN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 0.56
+          },
+          {
+            "seed": 8534,
+            "phrasing_idx": 3,
+            "success": false,
+            "failure_code": "F_NO_PLAN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 0.4
+          },
+          {
+            "seed": 8535,
+            "phrasing_idx": 3,
+            "success": false,
+            "failure_code": "F_NO_PLAN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 0.74
+          },
+          {
+            "seed": 8540,
+            "phrasing_idx": 4,
+            "success": false,
+            "failure_code": "F_NO_PLAN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 0.57
+          },
+          {
+            "seed": 8541,
+            "phrasing_idx": 4,
+            "success": false,
+            "failure_code": "F_NO_PLAN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 0.4
+          },
+          {
+            "seed": 8542,
+            "phrasing_idx": 4,
+            "success": false,
+            "failure_code": "F_NO_PLAN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 0.43
+          },
+          {
+            "seed": 8543,
+            "phrasing_idx": 4,
+            "success": false,
+            "failure_code": "F_NO_PLAN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 0.36
+          },
+          {
+            "seed": 8544,
+            "phrasing_idx": 4,
+            "success": false,
+            "failure_code": "F_NO_PLAN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 0.54
+          },
+          {
+            "seed": 8545,
+            "phrasing_idx": 4,
+            "success": false,
+            "failure_code": "F_NO_PLAN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 0.42
+          }
+        ],
+        "elapsed_s": 4.4
+      },
+      "T8_DISTANCE": {
+        "success": 0,
+        "trials": 30,
+        "ci95_pct": [
+          0.0,
+          11.35
+        ],
+        "records": [
+          {
+            "seed": 8600,
+            "phrasing_idx": 0,
+            "success": false,
+            "failure_code": "F_NO_PLAN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 0.58
+          },
+          {
+            "seed": 8601,
+            "phrasing_idx": 0,
+            "success": false,
+            "failure_code": "F_NO_PLAN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 0.55
+          },
+          {
+            "seed": 8602,
+            "phrasing_idx": 0,
+            "success": false,
+            "failure_code": "F_NO_PLAN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 0.47
+          },
+          {
+            "seed": 8603,
+            "phrasing_idx": 0,
+            "success": false,
+            "failure_code": "F_NO_PLAN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 0.68
+          },
+          {
+            "seed": 8604,
+            "phrasing_idx": 0,
+            "success": false,
+            "failure_code": "F_NO_PLAN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 0.6
+          },
+          {
+            "seed": 8605,
+            "phrasing_idx": 0,
+            "success": false,
+            "failure_code": "F_NO_PLAN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 0.85
+          },
+          {
+            "seed": 8610,
+            "phrasing_idx": 1,
+            "success": false,
+            "failure_code": "F_NO_PLAN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 0.42
+          },
+          {
+            "seed": 8611,
+            "phrasing_idx": 1,
+            "success": false,
+            "failure_code": "F_NO_PLAN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 0.67
+          },
+          {
+            "seed": 8612,
+            "phrasing_idx": 1,
+            "success": false,
+            "failure_code": "F_NO_PLAN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 0.71
+          },
+          {
+            "seed": 8613,
+            "phrasing_idx": 1,
+            "success": false,
+            "failure_code": "F_NO_PLAN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 0.61
+          },
+          {
+            "seed": 8614,
+            "phrasing_idx": 1,
+            "success": false,
+            "failure_code": "F_NO_PLAN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 0.7
+          },
+          {
+            "seed": 8615,
+            "phrasing_idx": 1,
+            "success": false,
+            "failure_code": "F_NO_PLAN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 0.57
+          },
+          {
+            "seed": 8620,
+            "phrasing_idx": 2,
+            "success": false,
+            "failure_code": "F_NO_PLAN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 0.35
+          },
+          {
+            "seed": 8621,
+            "phrasing_idx": 2,
+            "success": false,
+            "failure_code": "F_NO_PLAN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 0.57
+          },
+          {
+            "seed": 8622,
+            "phrasing_idx": 2,
+            "success": false,
+            "failure_code": "F_NO_PLAN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 0.73
+          },
+          {
+            "seed": 8623,
+            "phrasing_idx": 2,
+            "success": false,
+            "failure_code": "F_NO_PLAN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 0.61
+          },
+          {
+            "seed": 8624,
+            "phrasing_idx": 2,
+            "success": false,
+            "failure_code": "F_NO_PLAN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 0.63
+          },
+          {
+            "seed": 8625,
+            "phrasing_idx": 2,
+            "success": false,
+            "failure_code": "F_NO_PLAN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 0.77
+          },
+          {
+            "seed": 8630,
+            "phrasing_idx": 3,
+            "success": false,
+            "failure_code": "F_NO_PLAN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 0.74
+          },
+          {
+            "seed": 8631,
+            "phrasing_idx": 3,
+            "success": false,
+            "failure_code": "F_NO_PLAN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 0.53
+          },
+          {
+            "seed": 8632,
+            "phrasing_idx": 3,
+            "success": false,
+            "failure_code": "F_NO_PLAN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 0.57
+          },
+          {
+            "seed": 8633,
+            "phrasing_idx": 3,
+            "success": false,
+            "failure_code": "F_NO_PLAN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 0.75
+          },
+          {
+            "seed": 8634,
+            "phrasing_idx": 3,
+            "success": false,
+            "failure_code": "F_NO_PLAN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 0.57
+          },
+          {
+            "seed": 8635,
+            "phrasing_idx": 3,
+            "success": false,
+            "failure_code": "F_NO_PLAN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 0.53
+          },
+          {
+            "seed": 8640,
+            "phrasing_idx": 4,
+            "success": false,
+            "failure_code": "F_NO_PLAN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 0.72
+          },
+          {
+            "seed": 8641,
+            "phrasing_idx": 4,
+            "success": false,
+            "failure_code": "F_NO_PLAN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 0.59
+          },
+          {
+            "seed": 8642,
+            "phrasing_idx": 4,
+            "success": false,
+            "failure_code": "F_NO_PLAN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 0.57
+          },
+          {
+            "seed": 8643,
+            "phrasing_idx": 4,
+            "success": false,
+            "failure_code": "F_NO_PLAN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 0.48
+          },
+          {
+            "seed": 8644,
+            "phrasing_idx": 4,
+            "success": false,
+            "failure_code": "F_NO_PLAN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 0.6
+          },
+          {
+            "seed": 8645,
+            "phrasing_idx": 4,
+            "success": false,
+            "failure_code": "F_NO_PLAN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 0.42
+          }
+        ],
+        "elapsed_s": 4.6
+      },
+      "T9_TWO_STACKS": {
+        "success": 0,
+        "trials": 30,
+        "ci95_pct": [
+          0.0,
+          11.35
+        ],
+        "records": [
+          {
+            "seed": 8700,
+            "phrasing_idx": 0,
+            "success": false,
+            "failure_code": "F_ORDER",
+            "parser_matched": true,
+            "parser_type": "STACK_ORDERED",
+            "used_template": true,
+            "trial_time_s": 9.54
+          },
+          {
+            "seed": 8701,
+            "phrasing_idx": 0,
+            "success": false,
+            "failure_code": "F_ORDER",
+            "parser_matched": true,
+            "parser_type": "STACK_ORDERED",
+            "used_template": true,
+            "trial_time_s": 7.77
+          },
+          {
+            "seed": 8702,
+            "phrasing_idx": 0,
+            "success": false,
+            "failure_code": "F_ORDER",
+            "parser_matched": true,
+            "parser_type": "STACK_ORDERED",
+            "used_template": true,
+            "trial_time_s": 7.83
+          },
+          {
+            "seed": 8703,
+            "phrasing_idx": 0,
+            "success": false,
+            "failure_code": "F_ORDER",
+            "parser_matched": true,
+            "parser_type": "STACK_ORDERED",
+            "used_template": true,
+            "trial_time_s": 9.27
+          },
+          {
+            "seed": 8704,
+            "phrasing_idx": 0,
+            "success": false,
+            "failure_code": "F_ORDER",
+            "parser_matched": true,
+            "parser_type": "STACK_ORDERED",
+            "used_template": true,
+            "trial_time_s": 9.45
+          },
+          {
+            "seed": 8705,
+            "phrasing_idx": 0,
+            "success": false,
+            "failure_code": "F_ORDER",
+            "parser_matched": true,
+            "parser_type": "STACK_ORDERED",
+            "used_template": true,
+            "trial_time_s": 9.0
+          },
+          {
+            "seed": 8710,
+            "phrasing_idx": 1,
+            "success": false,
+            "failure_code": "F_ORDER",
+            "parser_matched": true,
+            "parser_type": "STACK_ORDERED",
+            "used_template": true,
+            "trial_time_s": 8.58
+          },
+          {
+            "seed": 8711,
+            "phrasing_idx": 1,
+            "success": false,
+            "failure_code": "F_Z_DROP",
+            "parser_matched": true,
+            "parser_type": "STACK_ORDERED",
+            "used_template": true,
+            "trial_time_s": 6.17
+          },
+          {
+            "seed": 8712,
+            "phrasing_idx": 1,
+            "success": false,
+            "failure_code": "F_ORDER",
+            "parser_matched": true,
+            "parser_type": "STACK_ORDERED",
+            "used_template": true,
+            "trial_time_s": 7.0
+          },
+          {
+            "seed": 8713,
+            "phrasing_idx": 1,
+            "success": false,
+            "failure_code": "F_ORDER",
+            "parser_matched": true,
+            "parser_type": "STACK_ORDERED",
+            "used_template": true,
+            "trial_time_s": 11.38
+          },
+          {
+            "seed": 8714,
+            "phrasing_idx": 1,
+            "success": false,
+            "failure_code": "F_Z_DROP",
+            "parser_matched": true,
+            "parser_type": "STACK_ORDERED",
+            "used_template": true,
+            "trial_time_s": 8.16
+          },
+          {
+            "seed": 8715,
+            "phrasing_idx": 1,
+            "success": false,
+            "failure_code": "F_ORDER",
+            "parser_matched": true,
+            "parser_type": "STACK_ORDERED",
+            "used_template": true,
+            "trial_time_s": 9.06
+          },
+          {
+            "seed": 8720,
+            "phrasing_idx": 2,
+            "success": false,
+            "failure_code": "F_ORDER",
+            "parser_matched": true,
+            "parser_type": "STACK_ORDERED",
+            "used_template": true,
+            "trial_time_s": 9.94
+          },
+          {
+            "seed": 8721,
+            "phrasing_idx": 2,
+            "success": false,
+            "failure_code": "F_ORDER",
+            "parser_matched": true,
+            "parser_type": "STACK_ORDERED",
+            "used_template": true,
+            "trial_time_s": 9.61
+          },
+          {
+            "seed": 8722,
+            "phrasing_idx": 2,
+            "success": false,
+            "failure_code": "F_ORDER",
+            "parser_matched": true,
+            "parser_type": "STACK_ORDERED",
+            "used_template": true,
+            "trial_time_s": 10.64
+          },
+          {
+            "seed": 8723,
+            "phrasing_idx": 2,
+            "success": false,
+            "failure_code": "F_ORDER",
+            "parser_matched": true,
+            "parser_type": "STACK_ORDERED",
+            "used_template": true,
+            "trial_time_s": 7.28
+          },
+          {
+            "seed": 8724,
+            "phrasing_idx": 2,
+            "success": false,
+            "failure_code": "F_ORDER",
+            "parser_matched": true,
+            "parser_type": "STACK_ORDERED",
+            "used_template": true,
+            "trial_time_s": 7.64
+          },
+          {
+            "seed": 8725,
+            "phrasing_idx": 2,
+            "success": false,
+            "failure_code": "F_ORDER",
+            "parser_matched": true,
+            "parser_type": "STACK_ORDERED",
+            "used_template": true,
+            "trial_time_s": 12.15
+          },
+          {
+            "seed": 8730,
+            "phrasing_idx": 3,
+            "success": false,
+            "failure_code": "F_ORDER",
+            "parser_matched": true,
+            "parser_type": "STACK_ORDERED",
+            "used_template": true,
+            "trial_time_s": 9.63
+          },
+          {
+            "seed": 8731,
+            "phrasing_idx": 3,
+            "success": false,
+            "failure_code": "F_ORDER",
+            "parser_matched": true,
+            "parser_type": "STACK_ORDERED",
+            "used_template": true,
+            "trial_time_s": 7.57
+          },
+          {
+            "seed": 8732,
+            "phrasing_idx": 3,
+            "success": false,
+            "failure_code": "F_ORDER",
+            "parser_matched": true,
+            "parser_type": "STACK_ORDERED",
+            "used_template": true,
+            "trial_time_s": 5.6
+          },
+          {
+            "seed": 8733,
+            "phrasing_idx": 3,
+            "success": false,
+            "failure_code": "F_ORDER",
+            "parser_matched": true,
+            "parser_type": "STACK_ORDERED",
+            "used_template": true,
+            "trial_time_s": 10.07
+          },
+          {
+            "seed": 8734,
+            "phrasing_idx": 3,
+            "success": false,
+            "failure_code": "F_ORDER",
+            "parser_matched": true,
+            "parser_type": "STACK_ORDERED",
+            "used_template": true,
+            "trial_time_s": 9.89
+          },
+          {
+            "seed": 8735,
+            "phrasing_idx": 3,
+            "success": false,
+            "failure_code": "F_ORDER",
+            "parser_matched": true,
+            "parser_type": "STACK_ORDERED",
+            "used_template": true,
+            "trial_time_s": 10.18
+          },
+          {
+            "seed": 8740,
+            "phrasing_idx": 4,
+            "success": false,
+            "failure_code": "F_ORDER",
+            "parser_matched": true,
+            "parser_type": "STACK_ORDERED",
+            "used_template": true,
+            "trial_time_s": 9.54
+          },
+          {
+            "seed": 8741,
+            "phrasing_idx": 4,
+            "success": false,
+            "failure_code": "F_ORDER",
+            "parser_matched": true,
+            "parser_type": "STACK_ORDERED",
+            "used_template": true,
+            "trial_time_s": 11.04
+          },
+          {
+            "seed": 8742,
+            "phrasing_idx": 4,
+            "success": false,
+            "failure_code": "F_ORDER",
+            "parser_matched": true,
+            "parser_type": "STACK_ORDERED",
+            "used_template": true,
+            "trial_time_s": 10.18
+          },
+          {
+            "seed": 8743,
+            "phrasing_idx": 4,
+            "success": false,
+            "failure_code": "F_ORDER",
+            "parser_matched": true,
+            "parser_type": "STACK_ORDERED",
+            "used_template": true,
+            "trial_time_s": 7.22
+          },
+          {
+            "seed": 8744,
+            "phrasing_idx": 4,
+            "success": false,
+            "failure_code": "F_ORDER",
+            "parser_matched": true,
+            "parser_type": "STACK_ORDERED",
+            "used_template": true,
+            "trial_time_s": 9.64
+          },
+          {
+            "seed": 8745,
+            "phrasing_idx": 4,
+            "success": false,
+            "failure_code": "F_ORDER",
+            "parser_matched": true,
+            "parser_type": "STACK_ORDERED",
+            "used_template": true,
+            "trial_time_s": 5.83
+          }
+        ],
+        "elapsed_s": 48.3
+      },
+      "T10_BOX_AND_STACK": {
+        "success": 0,
+        "trials": 30,
+        "ci95_pct": [
+          0.0,
+          11.35
+        ],
+        "records": [
+          {
+            "seed": 8800,
+            "phrasing_idx": 0,
+            "success": false,
+            "failure_code": "F_XY_ALIGN",
+            "parser_matched": true,
+            "parser_type": "PLACE_INSIDE",
+            "used_template": true,
+            "trial_time_s": 8.57
+          },
+          {
+            "seed": 8801,
+            "phrasing_idx": 0,
+            "success": false,
+            "failure_code": "F_XY_ALIGN",
+            "parser_matched": true,
+            "parser_type": "PLACE_INSIDE",
+            "used_template": true,
+            "trial_time_s": 8.04
+          },
+          {
+            "seed": 8802,
+            "phrasing_idx": 0,
+            "success": false,
+            "failure_code": "F_COLLISION",
+            "parser_matched": true,
+            "parser_type": "PLACE_INSIDE",
+            "used_template": true,
+            "trial_time_s": 2.79
+          },
+          {
+            "seed": 8803,
+            "phrasing_idx": 0,
+            "success": false,
+            "failure_code": "F_XY_ALIGN",
+            "parser_matched": true,
+            "parser_type": "PLACE_INSIDE",
+            "used_template": true,
+            "trial_time_s": 8.93
+          },
+          {
+            "seed": 8804,
+            "phrasing_idx": 0,
+            "success": false,
+            "failure_code": "F_XY_ALIGN",
+            "parser_matched": true,
+            "parser_type": "PLACE_INSIDE",
+            "used_template": true,
+            "trial_time_s": 9.13
+          },
+          {
+            "seed": 8805,
+            "phrasing_idx": 0,
+            "success": false,
+            "failure_code": "F_XY_ALIGN",
+            "parser_matched": true,
+            "parser_type": "PLACE_INSIDE",
+            "used_template": true,
+            "trial_time_s": 7.85
+          },
+          {
+            "seed": 8810,
+            "phrasing_idx": 1,
+            "success": false,
+            "failure_code": "F_XY_ALIGN",
+            "parser_matched": true,
+            "parser_type": "PLACE_INSIDE",
+            "used_template": true,
+            "trial_time_s": 8.96
+          },
+          {
+            "seed": 8811,
+            "phrasing_idx": 1,
+            "success": false,
+            "failure_code": "F_XY_ALIGN",
+            "parser_matched": true,
+            "parser_type": "PLACE_INSIDE",
+            "used_template": true,
+            "trial_time_s": 8.22
+          },
+          {
+            "seed": 8812,
+            "phrasing_idx": 1,
+            "success": false,
+            "failure_code": "F_XY_ALIGN",
+            "parser_matched": true,
+            "parser_type": "PLACE_INSIDE",
+            "used_template": true,
+            "trial_time_s": 8.15
+          },
+          {
+            "seed": 8813,
+            "phrasing_idx": 1,
+            "success": false,
+            "failure_code": "F_XY_ALIGN",
+            "parser_matched": true,
+            "parser_type": "PLACE_INSIDE",
+            "used_template": true,
+            "trial_time_s": 8.2
+          },
+          {
+            "seed": 8814,
+            "phrasing_idx": 1,
+            "success": false,
+            "failure_code": "F_XY_ALIGN",
+            "parser_matched": true,
+            "parser_type": "PLACE_INSIDE",
+            "used_template": true,
+            "trial_time_s": 8.08
+          },
+          {
+            "seed": 8815,
+            "phrasing_idx": 1,
+            "success": false,
+            "failure_code": "F_XY_ALIGN",
+            "parser_matched": true,
+            "parser_type": "PLACE_INSIDE",
+            "used_template": true,
+            "trial_time_s": 9.04
+          },
+          {
+            "seed": 8820,
+            "phrasing_idx": 2,
+            "success": false,
+            "failure_code": "F_XY_ALIGN",
+            "parser_matched": true,
+            "parser_type": "PLACE_INSIDE",
+            "used_template": true,
+            "trial_time_s": 8.45
+          },
+          {
+            "seed": 8821,
+            "phrasing_idx": 2,
+            "success": false,
+            "failure_code": "F_XY_ALIGN",
+            "parser_matched": true,
+            "parser_type": "PLACE_INSIDE",
+            "used_template": true,
+            "trial_time_s": 7.96
+          },
+          {
+            "seed": 8822,
+            "phrasing_idx": 2,
+            "success": false,
+            "failure_code": "F_XY_ALIGN",
+            "parser_matched": true,
+            "parser_type": "PLACE_INSIDE",
+            "used_template": true,
+            "trial_time_s": 7.24
+          },
+          {
+            "seed": 8823,
+            "phrasing_idx": 2,
+            "success": false,
+            "failure_code": "F_XY_ALIGN",
+            "parser_matched": true,
+            "parser_type": "PLACE_INSIDE",
+            "used_template": true,
+            "trial_time_s": 6.77
+          },
+          {
+            "seed": 8824,
+            "phrasing_idx": 2,
+            "success": false,
+            "failure_code": "F_XY_ALIGN",
+            "parser_matched": true,
+            "parser_type": "PLACE_INSIDE",
+            "used_template": true,
+            "trial_time_s": 8.44
+          },
+          {
+            "seed": 8825,
+            "phrasing_idx": 2,
+            "success": false,
+            "failure_code": "F_COLLISION",
+            "parser_matched": true,
+            "parser_type": "PLACE_INSIDE",
+            "used_template": true,
+            "trial_time_s": 1.74
+          },
+          {
+            "seed": 8830,
+            "phrasing_idx": 3,
+            "success": false,
+            "failure_code": "F_XY_ALIGN",
+            "parser_matched": true,
+            "parser_type": "PLACE_INSIDE",
+            "used_template": true,
+            "trial_time_s": 9.78
+          },
+          {
+            "seed": 8831,
+            "phrasing_idx": 3,
+            "success": false,
+            "failure_code": "F_XY_ALIGN",
+            "parser_matched": true,
+            "parser_type": "PLACE_INSIDE",
+            "used_template": true,
+            "trial_time_s": 9.38
+          },
+          {
+            "seed": 8832,
+            "phrasing_idx": 3,
+            "success": false,
+            "failure_code": "F_XY_ALIGN",
+            "parser_matched": true,
+            "parser_type": "PLACE_INSIDE",
+            "used_template": true,
+            "trial_time_s": 9.31
+          },
+          {
+            "seed": 8833,
+            "phrasing_idx": 3,
+            "success": false,
+            "failure_code": "F_XY_ALIGN",
+            "parser_matched": true,
+            "parser_type": "PLACE_INSIDE",
+            "used_template": true,
+            "trial_time_s": 7.36
+          },
+          {
+            "seed": 8834,
+            "phrasing_idx": 3,
+            "success": false,
+            "failure_code": "F_XY_ALIGN",
+            "parser_matched": true,
+            "parser_type": "PLACE_INSIDE",
+            "used_template": true,
+            "trial_time_s": 9.25
+          },
+          {
+            "seed": 8835,
+            "phrasing_idx": 3,
+            "success": false,
+            "failure_code": "F_XY_ALIGN",
+            "parser_matched": true,
+            "parser_type": "PLACE_INSIDE",
+            "used_template": true,
+            "trial_time_s": 9.69
+          },
+          {
+            "seed": 8840,
+            "phrasing_idx": 4,
+            "success": false,
+            "failure_code": "F_XY_ALIGN",
+            "parser_matched": true,
+            "parser_type": "PLACE_INSIDE",
+            "used_template": true,
+            "trial_time_s": 6.01
+          },
+          {
+            "seed": 8841,
+            "phrasing_idx": 4,
+            "success": false,
+            "failure_code": "F_XY_ALIGN",
+            "parser_matched": true,
+            "parser_type": "PLACE_INSIDE",
+            "used_template": true,
+            "trial_time_s": 6.63
+          },
+          {
+            "seed": 8842,
+            "phrasing_idx": 4,
+            "success": false,
+            "failure_code": "F_XY_ALIGN",
+            "parser_matched": true,
+            "parser_type": "PLACE_INSIDE",
+            "used_template": true,
+            "trial_time_s": 8.68
+          },
+          {
+            "seed": 8843,
+            "phrasing_idx": 4,
+            "success": false,
+            "failure_code": "F_XY_ALIGN",
+            "parser_matched": true,
+            "parser_type": "PLACE_INSIDE",
+            "used_template": true,
+            "trial_time_s": 6.54
+          },
+          {
+            "seed": 8844,
+            "phrasing_idx": 4,
+            "success": false,
+            "failure_code": "F_XY_ALIGN",
+            "parser_matched": true,
+            "parser_type": "PLACE_INSIDE",
+            "used_template": true,
+            "trial_time_s": 5.63
+          },
+          {
+            "seed": 8845,
+            "phrasing_idx": 4,
+            "success": false,
+            "failure_code": "F_XY_ALIGN",
+            "parser_matched": true,
+            "parser_type": "PLACE_INSIDE",
+            "used_template": true,
+            "trial_time_s": 6.98
+          }
+        ],
+        "elapsed_s": 43.1
+      },
+      "T11_TRIANGLE": {
+        "success": 0,
+        "trials": 30,
+        "ci95_pct": [
+          0.0,
+          11.35
+        ],
+        "records": [
+          {
+            "seed": 8900,
+            "phrasing_idx": 0,
+            "success": false,
+            "failure_code": "F_NO_PLAN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 0.5
+          },
+          {
+            "seed": 8901,
+            "phrasing_idx": 0,
+            "success": false,
+            "failure_code": "F_NO_PLAN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 0.63
+          },
+          {
+            "seed": 8902,
+            "phrasing_idx": 0,
+            "success": false,
+            "failure_code": "F_NO_PLAN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 0.47
+          },
+          {
+            "seed": 8903,
+            "phrasing_idx": 0,
+            "success": false,
+            "failure_code": "F_NO_PLAN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 0.39
+          },
+          {
+            "seed": 8904,
+            "phrasing_idx": 0,
+            "success": false,
+            "failure_code": "F_NO_PLAN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 0.44
+          },
+          {
+            "seed": 8905,
+            "phrasing_idx": 0,
+            "success": false,
+            "failure_code": "F_NO_PLAN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 0.62
+          },
+          {
+            "seed": 8910,
+            "phrasing_idx": 1,
+            "success": false,
+            "failure_code": "F_NO_PLAN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 0.62
+          },
+          {
+            "seed": 8911,
+            "phrasing_idx": 1,
+            "success": false,
+            "failure_code": "F_NO_PLAN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 0.58
+          },
+          {
+            "seed": 8912,
+            "phrasing_idx": 1,
+            "success": false,
+            "failure_code": "F_NO_PLAN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 0.55
+          },
+          {
+            "seed": 8913,
+            "phrasing_idx": 1,
+            "success": false,
+            "failure_code": "F_NO_PLAN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 0.32
+          },
+          {
+            "seed": 8914,
+            "phrasing_idx": 1,
+            "success": false,
+            "failure_code": "F_NO_PLAN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 0.7
+          },
+          {
+            "seed": 8915,
+            "phrasing_idx": 1,
+            "success": false,
+            "failure_code": "F_NO_PLAN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 0.64
+          },
+          {
+            "seed": 8920,
+            "phrasing_idx": 2,
+            "success": false,
+            "failure_code": "F_NO_PLAN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 0.58
+          },
+          {
+            "seed": 8921,
+            "phrasing_idx": 2,
+            "success": false,
+            "failure_code": "F_NO_PLAN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 0.64
+          },
+          {
+            "seed": 8922,
+            "phrasing_idx": 2,
+            "success": false,
+            "failure_code": "F_NO_PLAN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 0.7
+          },
+          {
+            "seed": 8923,
+            "phrasing_idx": 2,
+            "success": false,
+            "failure_code": "F_NO_PLAN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 0.62
+          },
+          {
+            "seed": 8924,
+            "phrasing_idx": 2,
+            "success": false,
+            "failure_code": "F_NO_PLAN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 0.48
+          },
+          {
+            "seed": 8925,
+            "phrasing_idx": 2,
+            "success": false,
+            "failure_code": "F_NO_PLAN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 0.52
+          },
+          {
+            "seed": 8930,
+            "phrasing_idx": 3,
+            "success": false,
+            "failure_code": "F_NO_PLAN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 0.5
+          },
+          {
+            "seed": 8931,
+            "phrasing_idx": 3,
+            "success": false,
+            "failure_code": "F_NO_PLAN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 0.52
+          },
+          {
+            "seed": 8932,
+            "phrasing_idx": 3,
+            "success": false,
+            "failure_code": "F_NO_PLAN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 0.81
+          },
+          {
+            "seed": 8933,
+            "phrasing_idx": 3,
+            "success": false,
+            "failure_code": "F_NO_PLAN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 0.45
+          },
+          {
+            "seed": 8934,
+            "phrasing_idx": 3,
+            "success": false,
+            "failure_code": "F_NO_PLAN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 0.3
+          },
+          {
+            "seed": 8935,
+            "phrasing_idx": 3,
+            "success": false,
+            "failure_code": "F_NO_PLAN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 0.62
+          },
+          {
+            "seed": 8940,
+            "phrasing_idx": 4,
+            "success": false,
+            "failure_code": "F_NO_PLAN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 0.45
+          },
+          {
+            "seed": 8941,
+            "phrasing_idx": 4,
+            "success": false,
+            "failure_code": "F_NO_PLAN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 0.58
+          },
+          {
+            "seed": 8942,
+            "phrasing_idx": 4,
+            "success": false,
+            "failure_code": "F_NO_PLAN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 0.42
+          },
+          {
+            "seed": 8943,
+            "phrasing_idx": 4,
+            "success": false,
+            "failure_code": "F_NO_PLAN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 0.6
+          },
+          {
+            "seed": 8944,
+            "phrasing_idx": 4,
+            "success": false,
+            "failure_code": "F_NO_PLAN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 0.54
+          },
+          {
+            "seed": 8945,
+            "phrasing_idx": 4,
+            "success": false,
+            "failure_code": "F_NO_PLAN",
+            "parser_matched": false,
+            "parser_type": "STACK_ORDERED",
+            "used_template": false,
+            "trial_time_s": 0.54
+          }
+        ],
+        "elapsed_s": 4.0
+      }
+    }
+  }
+}

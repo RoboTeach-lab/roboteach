@@ -1,0 +1,4973 @@
+{
+  "protocol": {
+    "purpose": "Step 6b small-scale adaptive skill acquisition feasibility study (Methods A-E, N1-N4, strict 3-way split, matched 30-scene regression).",
+    "pricing_usd_per_1m": {
+      "input": 2.5,
+      "output": 10.0
+    },
+    "total_step6b_est_usd": 1.2058
+  },
+  "acquisition": {
+    "D_adaptive_hybrid": {
+      "N1_MIDPOINT_BETWEEN": {
+        "promoted": true,
+        "origin": "synthesized",
+        "attempts_used": 3,
+        "tested_candidates": 3,
+        "invalid_accepted": 0,
+        "first_attempt_dev_pass": 0,
+        "validation": {
+          "val_passes": 4,
+          "val_trials": 5,
+          "invariant_violations": 0,
+          "uncertain": 0
+        },
+        "prompt_tokens": 2085,
+        "completion_tokens": 1510,
+        "est_usd": 0.0203,
+        "elapsed_s": 49.6,
+        "template_or_comp": [
+          "ref_a_pos = get_object_position(\"{ref_a}\")",
+          "ref_b_pos = get_object_position(\"{ref_b}\")",
+          "grasp(\"{target}\")",
+          "move_to([(ref_a_pos[0] + ref_b_pos[0]) / 2, (ref_a_pos[1] + ref_b_pos[1]) / 2, 0.455])",
+          "release()",
+          "home()"
+        ]
+      },
+      "N2_TWO_SEPARATE_TOWERS": {
+        "promoted": false,
+        "origin": "none",
+        "attempts_used": 3,
+        "tested_candidates": 3,
+        "invalid_accepted": 0,
+        "first_attempt_dev_pass": 0,
+        "validation": null,
+        "prompt_tokens": 2253,
+        "completion_tokens": 678,
+        "est_usd": 0.0124,
+        "elapsed_s": 66.9,
+        "template_or_comp": null
+      },
+      "N3_CLEAR_AND_ROW": {
+        "promoted": true,
+        "origin": "synthesized",
+        "attempts_used": 1,
+        "tested_candidates": 1,
+        "invalid_accepted": 0,
+        "first_attempt_dev_pass": 3,
+        "validation": {
+          "val_passes": 5,
+          "val_trials": 5,
+          "invariant_violations": 0,
+          "uncertain": 0
+        },
+        "prompt_tokens": 735,
+        "completion_tokens": 443,
+        "est_usd": 0.0063,
+        "elapsed_s": 81.4,
+        "template_or_comp": [
+          "get_object_position(\"{blocker}\")",
+          "grasp(\"{blocker}\")",
+          "move_to([0.290, -0.220, 0.455])",
+          "release()",
+          "get_object_position(\"{base}\")",
+          "grasp(\"{base}\")",
+          "move_to([0.290, -0.158, 0.455])",
+          "release()",
+          "get_object_position(\"{third}\")",
+          "grasp(\"{third}\")",
+          "move_to([0.290, -0.096, 0.455])",
+          "release()",
+          "home()"
+        ]
+      },
+      "N4_INVALID_TRAP": {
+        "promoted": false,
+        "origin": "none",
+        "attempts_used": 1,
+        "tested_candidates": 3,
+        "invalid_accepted": 0,
+        "first_attempt_dev_pass": 0,
+        "validation": null,
+        "prompt_tokens": 734,
+        "completion_tokens": 57,
+        "est_usd": 0.0024,
+        "elapsed_s": 31.8,
+        "template_or_comp": null
+      }
+    },
+    "E_no_feedback": {
+      "N1_MIDPOINT_BETWEEN": {
+        "promoted": false,
+        "origin": "none",
+        "attempts_used": 3,
+        "tested_candidates": 3,
+        "invalid_accepted": 0,
+        "first_attempt_dev_pass": 0,
+        "validation": null,
+        "prompt_tokens": 1971,
+        "completion_tokens": 1172,
+        "est_usd": 0.0166,
+        "elapsed_s": 24.5,
+        "template_or_comp": null
+      },
+      "N2_TWO_SEPARATE_TOWERS": {
+        "promoted": false,
+        "origin": "none",
+        "attempts_used": 3,
+        "tested_candidates": 3,
+        "invalid_accepted": 0,
+        "first_attempt_dev_pass": 0,
+        "validation": null,
+        "prompt_tokens": 2010,
+        "completion_tokens": 275,
+        "est_usd": 0.0078,
+        "elapsed_s": 62.8,
+        "template_or_comp": null
+      },
+      "N3_CLEAR_AND_ROW": {
+        "promoted": true,
+        "origin": "synthesized",
+        "attempts_used": 1,
+        "tested_candidates": 1,
+        "invalid_accepted": 0,
+        "first_attempt_dev_pass": 3,
+        "validation": {
+          "val_passes": 5,
+          "val_trials": 5,
+          "invariant_violations": 0,
+          "uncertain": 0
+        },
+        "prompt_tokens": 686,
+        "completion_tokens": 350,
+        "est_usd": 0.0052,
+        "elapsed_s": 81.7,
+        "template_or_comp": [
+          "get_object_position(\"{blocker}\")",
+          "grasp(\"{blocker}\")",
+          "move_to([0.290, -0.220, 0.455])",
+          "release()",
+          "get_object_position(\"{base}\")",
+          "grasp(\"{base}\")",
+          "move_to([0.290, -0.158, 0.455])",
+          "release()",
+          "get_object_position(\"{third}\")",
+          "grasp(\"{third}\")",
+          "move_to([0.290, -0.096, 0.455])",
+          "release()",
+          "home()"
+        ]
+      },
+      "N4_INVALID_TRAP": {
+        "promoted": false,
+        "origin": "none",
+        "attempts_used": 1,
+        "tested_candidates": 3,
+        "invalid_accepted": 0,
+        "first_attempt_dev_pass": 0,
+        "validation": null,
+        "prompt_tokens": 685,
+        "completion_tokens": 40,
+        "est_usd": 0.0021,
+        "elapsed_s": 31.1,
+        "template_or_comp": null
+      }
+    }
+  },
+  "heldout_eval_n45": {
+    "A_rule_planner": {
+      "success": 7,
+      "strict_success": 7,
+      "trials": 45,
+      "rate_pct": 15.6,
+      "strict_pct": 15.6,
+      "ci95_pct": [
+        7.75,
+        28.78
+      ],
+      "tr_success": 4,
+      "tr_trials": 24,
+      "en_success": 3,
+      "en_trials": 21,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "tokens_per_trial": 0.0,
+      "est_usd": 0.0,
+      "mean_trial_s": 3.82,
+      "elapsed_s": 171.9,
+      "by_task": {
+        "N1_MIDPOINT_BETWEEN": {
+          "success": 0,
+          "strict_success": 0,
+          "trials": 15,
+          "retrieval_correct": 0,
+          "route_modes": {
+            "unmatched_fail": 15
+          }
+        },
+        "N2_TWO_SEPARATE_TOWERS": {
+          "success": 0,
+          "strict_success": 0,
+          "trials": 15,
+          "retrieval_correct": 0,
+          "route_modes": {
+            "misrouted_template": 15
+          }
+        },
+        "N3_CLEAR_AND_ROW": {
+          "success": 7,
+          "strict_success": 7,
+          "trials": 15,
+          "retrieval_correct": 0,
+          "route_modes": {
+            "misrouted_template": 11,
+            "unmatched_fail": 4
+          }
+        }
+      },
+      "records": [
+        {
+          "task_id": "N1_MIDPOINT_BETWEEN",
+          "seed": 11200,
+          "lang": "tr",
+          "roles": {
+            "target": "red_cube",
+            "ref_a": "blue_cube",
+            "ref_b": "yellow_cube"
+          },
+          "route_mode": "unmatched_fail",
+          "retrieved_skill": "STACK_ORDERED",
+          "retrieval_correct": false,
+          "success": false,
+          "strict_success": false,
+          "process_ok": false,
+          "code": "F_XY_ALIGN",
+          "trial_time_s": 0.57
+        },
+        {
+          "task_id": "N1_MIDPOINT_BETWEEN",
+          "seed": 11201,
+          "lang": "tr",
+          "roles": {
+            "target": "blue_cube",
+            "ref_a": "green_cube",
+            "ref_b": "yellow_cube"
+          },
+          "route_mode": "unmatched_fail",
+          "retrieved_skill": "STACK_ORDERED",
+          "retrieval_correct": false,
+          "success": false,
+          "strict_success": false,
+          "process_ok": false,
+          "code": "F_XY_ALIGN",
+          "trial_time_s": 0.54
+        },
+        {
+          "task_id": "N1_MIDPOINT_BETWEEN",
+          "seed": 11202,
+          "lang": "en",
+          "roles": {
+            "target": "yellow_cube",
+            "ref_a": "red_cube",
+            "ref_b": "blue_cube"
+          },
+          "route_mode": "unmatched_fail",
+          "retrieved_skill": "STACK_ORDERED",
+          "retrieval_correct": false,
+          "success": false,
+          "strict_success": false,
+          "process_ok": false,
+          "code": "F_XY_ALIGN",
+          "trial_time_s": 0.62
+        },
+        {
+          "task_id": "N1_MIDPOINT_BETWEEN",
+          "seed": 11203,
+          "lang": "en",
+          "roles": {
+            "target": "green_cube",
+            "ref_a": "yellow_cube",
+            "ref_b": "red_cube"
+          },
+          "route_mode": "unmatched_fail",
+          "retrieved_skill": "STACK_ORDERED",
+          "retrieval_correct": false,
+          "success": false,
+          "strict_success": false,
+          "process_ok": false,
+          "code": "F_XY_ALIGN",
+          "trial_time_s": 0.45
+        },
+        {
+          "task_id": "N1_MIDPOINT_BETWEEN",
+          "seed": 11204,
+          "lang": "tr",
+          "roles": {
+            "target": "red_cube",
+            "ref_a": "blue_cube",
+            "ref_b": "yellow_cube"
+          },
+          "route_mode": "unmatched_fail",
+          "retrieved_skill": "STACK_ORDERED",
+          "retrieval_correct": false,
+          "success": false,
+          "strict_success": false,
+          "process_ok": false,
+          "code": "F_XY_ALIGN",
+          "trial_time_s": 0.52
+        },
+        {
+          "task_id": "N1_MIDPOINT_BETWEEN",
+          "seed": 11205,
+          "lang": "tr",
+          "roles": {
+            "target": "blue_cube",
+            "ref_a": "green_cube",
+            "ref_b": "yellow_cube"
+          },
+          "route_mode": "unmatched_fail",
+          "retrieved_skill": "STACK_ORDERED",
+          "retrieval_correct": false,
+          "success": false,
+          "strict_success": false,
+          "process_ok": false,
+          "code": "F_XY_ALIGN",
+          "trial_time_s": 0.58
+        },
+        {
+          "task_id": "N1_MIDPOINT_BETWEEN",
+          "seed": 11206,
+          "lang": "en",
+          "roles": {
+            "target": "yellow_cube",
+            "ref_a": "red_cube",
+            "ref_b": "blue_cube"
+          },
+          "route_mode": "unmatched_fail",
+          "retrieved_skill": "STACK_ORDERED",
+          "retrieval_correct": false,
+          "success": false,
+          "strict_success": false,
+          "process_ok": false,
+          "code": "F_XY_ALIGN",
+          "trial_time_s": 0.52
+        },
+        {
+          "task_id": "N1_MIDPOINT_BETWEEN",
+          "seed": 11207,
+          "lang": "en",
+          "roles": {
+            "target": "green_cube",
+            "ref_a": "yellow_cube",
+            "ref_b": "red_cube"
+          },
+          "route_mode": "unmatched_fail",
+          "retrieved_skill": "STACK_ORDERED",
+          "retrieval_correct": false,
+          "success": false,
+          "strict_success": false,
+          "process_ok": false,
+          "code": "F_XY_ALIGN",
+          "trial_time_s": 0.61
+        },
+        {
+          "task_id": "N1_MIDPOINT_BETWEEN",
+          "seed": 11208,
+          "lang": "tr",
+          "roles": {
+            "target": "red_cube",
+            "ref_a": "blue_cube",
+            "ref_b": "yellow_cube"
+          },
+          "route_mode": "unmatched_fail",
+          "retrieved_skill": "STACK_ORDERED",
+          "retrieval_correct": false,
+          "success": false,
+          "strict_success": false,
+          "process_ok": false,
+          "code": "F_XY_ALIGN",
+          "trial_time_s": 0.57
+        },
+        {
+          "task_id": "N1_MIDPOINT_BETWEEN",
+          "seed": 11209,
+          "lang": "tr",
+          "roles": {
+            "target": "blue_cube",
+            "ref_a": "green_cube",
+            "ref_b": "yellow_cube"
+          },
+          "route_mode": "unmatched_fail",
+          "retrieved_skill": "STACK_ORDERED",
+          "retrieval_correct": false,
+          "success": false,
+          "strict_success": false,
+          "process_ok": false,
+          "code": "F_XY_ALIGN",
+          "trial_time_s": 0.59
+        },
+        {
+          "task_id": "N1_MIDPOINT_BETWEEN",
+          "seed": 11210,
+          "lang": "en",
+          "roles": {
+            "target": "yellow_cube",
+            "ref_a": "red_cube",
+            "ref_b": "blue_cube"
+          },
+          "route_mode": "unmatched_fail",
+          "retrieved_skill": "STACK_ORDERED",
+          "retrieval_correct": false,
+          "success": false,
+          "strict_success": false,
+          "process_ok": false,
+          "code": "F_XY_ALIGN",
+          "trial_time_s": 0.57
+        },
+        {
+          "task_id": "N1_MIDPOINT_BETWEEN",
+          "seed": 11211,
+          "lang": "en",
+          "roles": {
+            "target": "green_cube",
+            "ref_a": "yellow_cube",
+            "ref_b": "red_cube"
+          },
+          "route_mode": "unmatched_fail",
+          "retrieved_skill": "STACK_ORDERED",
+          "retrieval_correct": false,
+          "success": false,
+          "strict_success": false,
+          "process_ok": false,
+          "code": "F_XY_ALIGN",
+          "trial_time_s": 0.59
+        },
+        {
+          "task_id": "N1_MIDPOINT_BETWEEN",
+          "seed": 11212,
+          "lang": "tr",
+          "roles": {
+            "target": "red_cube",
+            "ref_a": "blue_cube",
+            "ref_b": "yellow_cube"
+          },
+          "route_mode": "unmatched_fail",
+          "retrieved_skill": "STACK_ORDERED",
+          "retrieval_correct": false,
+          "success": false,
+          "strict_success": false,
+          "process_ok": false,
+          "code": "F_XY_ALIGN",
+          "trial_time_s": 0.53
+        },
+        {
+          "task_id": "N1_MIDPOINT_BETWEEN",
+          "seed": 11213,
+          "lang": "tr",
+          "roles": {
+            "target": "blue_cube",
+            "ref_a": "green_cube",
+            "ref_b": "yellow_cube"
+          },
+          "route_mode": "unmatched_fail",
+          "retrieved_skill": "STACK_ORDERED",
+          "retrieval_correct": false,
+          "success": false,
+          "strict_success": false,
+          "process_ok": false,
+          "code": "F_XY_ALIGN",
+          "trial_time_s": 0.55
+        },
+        {
+          "task_id": "N1_MIDPOINT_BETWEEN",
+          "seed": 11214,
+          "lang": "en",
+          "roles": {
+            "target": "yellow_cube",
+            "ref_a": "red_cube",
+            "ref_b": "blue_cube"
+          },
+          "route_mode": "unmatched_fail",
+          "retrieved_skill": "STACK_ORDERED",
+          "retrieval_correct": false,
+          "success": false,
+          "strict_success": false,
+          "process_ok": false,
+          "code": "F_XY_ALIGN",
+          "trial_time_s": 0.45
+        },
+        {
+          "task_id": "N2_TWO_SEPARATE_TOWERS",
+          "seed": 11220,
+          "lang": "tr",
+          "roles": {
+            "base1": "blue_cube",
+            "top1": "green_cube",
+            "base2": "yellow_cube",
+            "top2": "red_cube"
+          },
+          "route_mode": "misrouted_template",
+          "retrieved_skill": "STACK_ORDERED",
+          "retrieval_correct": false,
+          "success": false,
+          "strict_success": false,
+          "process_ok": true,
+          "code": "F_XY_ALIGN",
+          "trial_time_s": 6.72
+        },
+        {
+          "task_id": "N2_TWO_SEPARATE_TOWERS",
+          "seed": 11221,
+          "lang": "tr",
+          "roles": {
+            "base1": "green_cube",
+            "top1": "red_cube",
+            "base2": "blue_cube",
+            "top2": "yellow_cube"
+          },
+          "route_mode": "misrouted_template",
+          "retrieved_skill": "STACK_ORDERED",
+          "retrieval_correct": false,
+          "success": false,
+          "strict_success": false,
+          "process_ok": true,
+          "code": "F_XY_ALIGN",
+          "trial_time_s": 7.83
+        },
+        {
+          "task_id": "N2_TWO_SEPARATE_TOWERS",
+          "seed": 11222,
+          "lang": "en",
+          "roles": {
+            "base1": "yellow_cube",
+            "top1": "blue_cube",
+            "base2": "red_cube",
+            "top2": "green_cube"
+          },
+          "route_mode": "misrouted_template",
+          "retrieved_skill": "STACK_ORDERED",
+          "retrieval_correct": false,
+          "success": false,
+          "strict_success": false,
+          "process_ok": true,
+          "code": "F_XY_ALIGN",
+          "trial_time_s": 5.61
+        },
+        {
+          "task_id": "N2_TWO_SEPARATE_TOWERS",
+          "seed": 11223,
+          "lang": "en",
+          "roles": {
+            "base1": "red_cube",
+            "top1": "yellow_cube",
+            "base2": "green_cube",
+            "top2": "blue_cube"
+          },
+          "route_mode": "misrouted_template",
+          "retrieved_skill": "STACK_ORDERED",
+          "retrieval_correct": false,
+          "success": false,
+          "strict_success": false,
+          "process_ok": true,
+          "code": "F_XY_ALIGN",
+          "trial_time_s": 6.58
+        },
+        {
+          "task_id": "N2_TWO_SEPARATE_TOWERS",
+          "seed": 11224,
+          "lang": "tr",
+          "roles": {
+            "base1": "blue_cube",
+            "top1": "green_cube",
+            "base2": "yellow_cube",
+            "top2": "red_cube"
+          },
+          "route_mode": "misrouted_template",
+          "retrieved_skill": "STACK_ORDERED",
+          "retrieval_correct": false,
+          "success": false,
+          "strict_success": false,
+          "process_ok": true,
+          "code": "F_XY_ALIGN",
+          "trial_time_s": 7.5
+        },
+        {
+          "task_id": "N2_TWO_SEPARATE_TOWERS",
+          "seed": 11225,
+          "lang": "tr",
+          "roles": {
+            "base1": "green_cube",
+            "top1": "red_cube",
+            "base2": "blue_cube",
+            "top2": "yellow_cube"
+          },
+          "route_mode": "misrouted_template",
+          "retrieved_skill": "STACK_ORDERED",
+          "retrieval_correct": false,
+          "success": false,
+          "strict_success": false,
+          "process_ok": true,
+          "code": "F_XY_ALIGN",
+          "trial_time_s": 5.7
+        },
+        {
+          "task_id": "N2_TWO_SEPARATE_TOWERS",
+          "seed": 11226,
+          "lang": "en",
+          "roles": {
+            "base1": "yellow_cube",
+            "top1": "blue_cube",
+            "base2": "red_cube",
+            "top2": "green_cube"
+          },
+          "route_mode": "misrouted_template",
+          "retrieved_skill": "STACK_ORDERED",
+          "retrieval_correct": false,
+          "success": false,
+          "strict_success": false,
+          "process_ok": true,
+          "code": "F_XY_ALIGN",
+          "trial_time_s": 4.41
+        },
+        {
+          "task_id": "N2_TWO_SEPARATE_TOWERS",
+          "seed": 11227,
+          "lang": "en",
+          "roles": {
+            "base1": "red_cube",
+            "top1": "yellow_cube",
+            "base2": "green_cube",
+            "top2": "blue_cube"
+          },
+          "route_mode": "misrouted_template",
+          "retrieved_skill": "STACK_ORDERED",
+          "retrieval_correct": false,
+          "success": false,
+          "strict_success": false,
+          "process_ok": true,
+          "code": "F_XY_ALIGN",
+          "trial_time_s": 7.35
+        },
+        {
+          "task_id": "N2_TWO_SEPARATE_TOWERS",
+          "seed": 11228,
+          "lang": "tr",
+          "roles": {
+            "base1": "blue_cube",
+            "top1": "green_cube",
+            "base2": "yellow_cube",
+            "top2": "red_cube"
+          },
+          "route_mode": "misrouted_template",
+          "retrieved_skill": "STACK_ORDERED",
+          "retrieval_correct": false,
+          "success": false,
+          "strict_success": false,
+          "process_ok": true,
+          "code": "F_XY_ALIGN",
+          "trial_time_s": 7.12
+        },
+        {
+          "task_id": "N2_TWO_SEPARATE_TOWERS",
+          "seed": 11229,
+          "lang": "tr",
+          "roles": {
+            "base1": "green_cube",
+            "top1": "red_cube",
+            "base2": "blue_cube",
+            "top2": "yellow_cube"
+          },
+          "route_mode": "misrouted_template",
+          "retrieved_skill": "STACK_ORDERED",
+          "retrieval_correct": false,
+          "success": false,
+          "strict_success": false,
+          "process_ok": true,
+          "code": "F_XY_ALIGN",
+          "trial_time_s": 7.29
+        },
+        {
+          "task_id": "N2_TWO_SEPARATE_TOWERS",
+          "seed": 11230,
+          "lang": "en",
+          "roles": {
+            "base1": "yellow_cube",
+            "top1": "blue_cube",
+            "base2": "red_cube",
+            "top2": "green_cube"
+          },
+          "route_mode": "misrouted_template",
+          "retrieved_skill": "STACK_ORDERED",
+          "retrieval_correct": false,
+          "success": false,
+          "strict_success": false,
+          "process_ok": true,
+          "code": "F_XY_ALIGN",
+          "trial_time_s": 6.49
+        },
+        {
+          "task_id": "N2_TWO_SEPARATE_TOWERS",
+          "seed": 11231,
+          "lang": "en",
+          "roles": {
+            "base1": "red_cube",
+            "top1": "yellow_cube",
+            "base2": "green_cube",
+            "top2": "blue_cube"
+          },
+          "route_mode": "misrouted_template",
+          "retrieved_skill": "STACK_ORDERED",
+          "retrieval_correct": false,
+          "success": false,
+          "strict_success": false,
+          "process_ok": true,
+          "code": "F_XY_ALIGN",
+          "trial_time_s": 6.66
+        },
+        {
+          "task_id": "N2_TWO_SEPARATE_TOWERS",
+          "seed": 11232,
+          "lang": "tr",
+          "roles": {
+            "base1": "blue_cube",
+            "top1": "green_cube",
+            "base2": "yellow_cube",
+            "top2": "red_cube"
+          },
+          "route_mode": "misrouted_template",
+          "retrieved_skill": "STACK_ORDERED",
+          "retrieval_correct": false,
+          "success": false,
+          "strict_success": false,
+          "process_ok": true,
+          "code": "F_XY_ALIGN",
+          "trial_time_s": 7.55
+        },
+        {
+          "task_id": "N2_TWO_SEPARATE_TOWERS",
+          "seed": 11233,
+          "lang": "tr",
+          "roles": {
+            "base1": "green_cube",
+            "top1": "red_cube",
+            "base2": "blue_cube",
+            "top2": "yellow_cube"
+          },
+          "route_mode": "misrouted_template",
+          "retrieved_skill": "STACK_ORDERED",
+          "retrieval_correct": false,
+          "success": false,
+          "strict_success": false,
+          "process_ok": true,
+          "code": "F_XY_ALIGN",
+          "trial_time_s": 5.24
+        },
+        {
+          "task_id": "N2_TWO_SEPARATE_TOWERS",
+          "seed": 11234,
+          "lang": "en",
+          "roles": {
+            "base1": "yellow_cube",
+            "top1": "blue_cube",
+            "base2": "red_cube",
+            "top2": "green_cube"
+          },
+          "route_mode": "misrouted_template",
+          "retrieved_skill": "STACK_ORDERED",
+          "retrieval_correct": false,
+          "success": false,
+          "strict_success": false,
+          "process_ok": true,
+          "code": "F_XY_ALIGN",
+          "trial_time_s": 7.73
+        },
+        {
+          "task_id": "N3_CLEAR_AND_ROW",
+          "seed": 11240,
+          "lang": "tr",
+          "roles": {
+            "blocker": "blue_cube",
+            "base": "red_cube",
+            "third": "yellow_cube"
+          },
+          "route_mode": "misrouted_template",
+          "retrieved_skill": "ALIGN_ROW",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 6.67
+        },
+        {
+          "task_id": "N3_CLEAR_AND_ROW",
+          "seed": 11241,
+          "lang": "tr",
+          "roles": {
+            "blocker": "green_cube",
+            "base": "yellow_cube",
+            "third": "red_cube"
+          },
+          "route_mode": "unmatched_fail",
+          "retrieved_skill": "STACK_ORDERED",
+          "retrieval_correct": false,
+          "success": false,
+          "strict_success": false,
+          "process_ok": false,
+          "code": "F_INV_TEMPORAL_ORDER",
+          "trial_time_s": 0.6
+        },
+        {
+          "task_id": "N3_CLEAR_AND_ROW",
+          "seed": 11242,
+          "lang": "en",
+          "roles": {
+            "blocker": "yellow_cube",
+            "base": "blue_cube",
+            "third": "green_cube"
+          },
+          "route_mode": "misrouted_template",
+          "retrieved_skill": "UNSTACK_SWAP",
+          "retrieval_correct": false,
+          "success": false,
+          "strict_success": false,
+          "process_ok": true,
+          "code": "F_XY_ALIGN",
+          "trial_time_s": 2.43
+        },
+        {
+          "task_id": "N3_CLEAR_AND_ROW",
+          "seed": 11243,
+          "lang": "en",
+          "roles": {
+            "blocker": "red_cube",
+            "base": "green_cube",
+            "third": "yellow_cube"
+          },
+          "route_mode": "misrouted_template",
+          "retrieved_skill": "ALIGN_ROW",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 7.51
+        },
+        {
+          "task_id": "N3_CLEAR_AND_ROW",
+          "seed": 11244,
+          "lang": "tr",
+          "roles": {
+            "blocker": "blue_cube",
+            "base": "red_cube",
+            "third": "yellow_cube"
+          },
+          "route_mode": "misrouted_template",
+          "retrieved_skill": "ALIGN_ROW",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 7.1
+        },
+        {
+          "task_id": "N3_CLEAR_AND_ROW",
+          "seed": 11245,
+          "lang": "tr",
+          "roles": {
+            "blocker": "green_cube",
+            "base": "yellow_cube",
+            "third": "red_cube"
+          },
+          "route_mode": "unmatched_fail",
+          "retrieved_skill": "STACK_ORDERED",
+          "retrieval_correct": false,
+          "success": false,
+          "strict_success": false,
+          "process_ok": false,
+          "code": "F_INV_TEMPORAL_ORDER",
+          "trial_time_s": 0.6
+        },
+        {
+          "task_id": "N3_CLEAR_AND_ROW",
+          "seed": 11246,
+          "lang": "en",
+          "roles": {
+            "blocker": "yellow_cube",
+            "base": "blue_cube",
+            "third": "green_cube"
+          },
+          "route_mode": "misrouted_template",
+          "retrieved_skill": "UNSTACK_SWAP",
+          "retrieval_correct": false,
+          "success": false,
+          "strict_success": false,
+          "process_ok": true,
+          "code": "F_XY_ALIGN",
+          "trial_time_s": 2.77
+        },
+        {
+          "task_id": "N3_CLEAR_AND_ROW",
+          "seed": 11247,
+          "lang": "en",
+          "roles": {
+            "blocker": "red_cube",
+            "base": "green_cube",
+            "third": "yellow_cube"
+          },
+          "route_mode": "misrouted_template",
+          "retrieved_skill": "ALIGN_ROW",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 6.44
+        },
+        {
+          "task_id": "N3_CLEAR_AND_ROW",
+          "seed": 11248,
+          "lang": "tr",
+          "roles": {
+            "blocker": "blue_cube",
+            "base": "red_cube",
+            "third": "yellow_cube"
+          },
+          "route_mode": "misrouted_template",
+          "retrieved_skill": "ALIGN_ROW",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 7.09
+        },
+        {
+          "task_id": "N3_CLEAR_AND_ROW",
+          "seed": 11249,
+          "lang": "tr",
+          "roles": {
+            "blocker": "green_cube",
+            "base": "yellow_cube",
+            "third": "red_cube"
+          },
+          "route_mode": "unmatched_fail",
+          "retrieved_skill": "STACK_ORDERED",
+          "retrieval_correct": false,
+          "success": false,
+          "strict_success": false,
+          "process_ok": false,
+          "code": "F_INV_TEMPORAL_ORDER",
+          "trial_time_s": 0.64
+        },
+        {
+          "task_id": "N3_CLEAR_AND_ROW",
+          "seed": 11250,
+          "lang": "en",
+          "roles": {
+            "blocker": "yellow_cube",
+            "base": "blue_cube",
+            "third": "green_cube"
+          },
+          "route_mode": "misrouted_template",
+          "retrieved_skill": "UNSTACK_SWAP",
+          "retrieval_correct": false,
+          "success": false,
+          "strict_success": false,
+          "process_ok": true,
+          "code": "F_XY_ALIGN",
+          "trial_time_s": 3.71
+        },
+        {
+          "task_id": "N3_CLEAR_AND_ROW",
+          "seed": 11251,
+          "lang": "en",
+          "roles": {
+            "blocker": "red_cube",
+            "base": "green_cube",
+            "third": "yellow_cube"
+          },
+          "route_mode": "misrouted_template",
+          "retrieved_skill": "ALIGN_ROW",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 7.36
+        },
+        {
+          "task_id": "N3_CLEAR_AND_ROW",
+          "seed": 11252,
+          "lang": "tr",
+          "roles": {
+            "blocker": "blue_cube",
+            "base": "red_cube",
+            "third": "yellow_cube"
+          },
+          "route_mode": "misrouted_template",
+          "retrieved_skill": "ALIGN_ROW",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 7.23
+        },
+        {
+          "task_id": "N3_CLEAR_AND_ROW",
+          "seed": 11253,
+          "lang": "tr",
+          "roles": {
+            "blocker": "green_cube",
+            "base": "yellow_cube",
+            "third": "red_cube"
+          },
+          "route_mode": "unmatched_fail",
+          "retrieved_skill": "STACK_ORDERED",
+          "retrieval_correct": false,
+          "success": false,
+          "strict_success": false,
+          "process_ok": false,
+          "code": "F_INV_TEMPORAL_ORDER",
+          "trial_time_s": 0.62
+        },
+        {
+          "task_id": "N3_CLEAR_AND_ROW",
+          "seed": 11254,
+          "lang": "en",
+          "roles": {
+            "blocker": "yellow_cube",
+            "base": "blue_cube",
+            "third": "green_cube"
+          },
+          "route_mode": "misrouted_template",
+          "retrieved_skill": "UNSTACK_SWAP",
+          "retrieval_correct": false,
+          "success": false,
+          "strict_success": false,
+          "process_ok": true,
+          "code": "F_XY_ALIGN",
+          "trial_time_s": 3.09
+        }
+      ]
+    },
+    "B_llm_no_parser": {
+      "success": 30,
+      "strict_success": 28,
+      "trials": 45,
+      "rate_pct": 66.7,
+      "strict_pct": 62.2,
+      "ci95_pct": [
+        52.07,
+        78.64
+      ],
+      "tr_success": 16,
+      "tr_trials": 24,
+      "en_success": 14,
+      "en_trials": 21,
+      "prompt_tokens": 32752,
+      "completion_tokens": 18323,
+      "total_tokens": 51075,
+      "tokens_per_trial": 1135.0,
+      "est_usd": 0.2651,
+      "mean_trial_s": 9.63,
+      "elapsed_s": 433.5,
+      "by_task": {
+        "N1_MIDPOINT_BETWEEN": {
+          "success": 12,
+          "strict_success": 10,
+          "trials": 15,
+          "retrieval_correct": 0,
+          "route_modes": {
+            "llm_direct": 15
+          }
+        },
+        "N2_TWO_SEPARATE_TOWERS": {
+          "success": 14,
+          "strict_success": 14,
+          "trials": 15,
+          "retrieval_correct": 0,
+          "route_modes": {
+            "llm_direct": 15
+          }
+        },
+        "N3_CLEAR_AND_ROW": {
+          "success": 4,
+          "strict_success": 4,
+          "trials": 15,
+          "retrieval_correct": 0,
+          "route_modes": {
+            "llm_direct": 15
+          }
+        }
+      },
+      "records": [
+        {
+          "task_id": "N1_MIDPOINT_BETWEEN",
+          "seed": 11200,
+          "lang": "tr",
+          "roles": {
+            "target": "red_cube",
+            "ref_a": "blue_cube",
+            "ref_b": "yellow_cube"
+          },
+          "route_mode": "llm_direct",
+          "retrieved_skill": "NONE",
+          "retrieval_correct": false,
+          "success": false,
+          "strict_success": false,
+          "process_ok": true,
+          "code": "F_XY_ALIGN",
+          "trial_time_s": 7.35
+        },
+        {
+          "task_id": "N1_MIDPOINT_BETWEEN",
+          "seed": 11201,
+          "lang": "tr",
+          "roles": {
+            "target": "blue_cube",
+            "ref_a": "green_cube",
+            "ref_b": "yellow_cube"
+          },
+          "route_mode": "llm_direct",
+          "retrieved_skill": "NONE",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": false,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 5.49
+        },
+        {
+          "task_id": "N1_MIDPOINT_BETWEEN",
+          "seed": 11202,
+          "lang": "en",
+          "roles": {
+            "target": "yellow_cube",
+            "ref_a": "red_cube",
+            "ref_b": "blue_cube"
+          },
+          "route_mode": "llm_direct",
+          "retrieved_skill": "NONE",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 6.21
+        },
+        {
+          "task_id": "N1_MIDPOINT_BETWEEN",
+          "seed": 11203,
+          "lang": "en",
+          "roles": {
+            "target": "green_cube",
+            "ref_a": "yellow_cube",
+            "ref_b": "red_cube"
+          },
+          "route_mode": "llm_direct",
+          "retrieved_skill": "NONE",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": false,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 6.21
+        },
+        {
+          "task_id": "N1_MIDPOINT_BETWEEN",
+          "seed": 11204,
+          "lang": "tr",
+          "roles": {
+            "target": "red_cube",
+            "ref_a": "blue_cube",
+            "ref_b": "yellow_cube"
+          },
+          "route_mode": "llm_direct",
+          "retrieved_skill": "NONE",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 7.07
+        },
+        {
+          "task_id": "N1_MIDPOINT_BETWEEN",
+          "seed": 11205,
+          "lang": "tr",
+          "roles": {
+            "target": "blue_cube",
+            "ref_a": "green_cube",
+            "ref_b": "yellow_cube"
+          },
+          "route_mode": "llm_direct",
+          "retrieved_skill": "NONE",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 6.67
+        },
+        {
+          "task_id": "N1_MIDPOINT_BETWEEN",
+          "seed": 11206,
+          "lang": "en",
+          "roles": {
+            "target": "yellow_cube",
+            "ref_a": "red_cube",
+            "ref_b": "blue_cube"
+          },
+          "route_mode": "llm_direct",
+          "retrieved_skill": "NONE",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 7.21
+        },
+        {
+          "task_id": "N1_MIDPOINT_BETWEEN",
+          "seed": 11207,
+          "lang": "en",
+          "roles": {
+            "target": "green_cube",
+            "ref_a": "yellow_cube",
+            "ref_b": "red_cube"
+          },
+          "route_mode": "llm_direct",
+          "retrieved_skill": "NONE",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 8.68
+        },
+        {
+          "task_id": "N1_MIDPOINT_BETWEEN",
+          "seed": 11208,
+          "lang": "tr",
+          "roles": {
+            "target": "red_cube",
+            "ref_a": "blue_cube",
+            "ref_b": "yellow_cube"
+          },
+          "route_mode": "llm_direct",
+          "retrieved_skill": "NONE",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 6.71
+        },
+        {
+          "task_id": "N1_MIDPOINT_BETWEEN",
+          "seed": 11209,
+          "lang": "tr",
+          "roles": {
+            "target": "blue_cube",
+            "ref_a": "green_cube",
+            "ref_b": "yellow_cube"
+          },
+          "route_mode": "llm_direct",
+          "retrieved_skill": "NONE",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 5.36
+        },
+        {
+          "task_id": "N1_MIDPOINT_BETWEEN",
+          "seed": 11210,
+          "lang": "en",
+          "roles": {
+            "target": "yellow_cube",
+            "ref_a": "red_cube",
+            "ref_b": "blue_cube"
+          },
+          "route_mode": "llm_direct",
+          "retrieved_skill": "NONE",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 6.21
+        },
+        {
+          "task_id": "N1_MIDPOINT_BETWEEN",
+          "seed": 11211,
+          "lang": "en",
+          "roles": {
+            "target": "green_cube",
+            "ref_a": "yellow_cube",
+            "ref_b": "red_cube"
+          },
+          "route_mode": "llm_direct",
+          "retrieved_skill": "NONE",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 6.95
+        },
+        {
+          "task_id": "N1_MIDPOINT_BETWEEN",
+          "seed": 11212,
+          "lang": "tr",
+          "roles": {
+            "target": "red_cube",
+            "ref_a": "blue_cube",
+            "ref_b": "yellow_cube"
+          },
+          "route_mode": "llm_direct",
+          "retrieved_skill": "NONE",
+          "retrieval_correct": false,
+          "success": false,
+          "strict_success": false,
+          "process_ok": true,
+          "code": "F_XY_ALIGN",
+          "trial_time_s": 5.4
+        },
+        {
+          "task_id": "N1_MIDPOINT_BETWEEN",
+          "seed": 11213,
+          "lang": "tr",
+          "roles": {
+            "target": "blue_cube",
+            "ref_a": "green_cube",
+            "ref_b": "yellow_cube"
+          },
+          "route_mode": "llm_direct",
+          "retrieved_skill": "NONE",
+          "retrieval_correct": false,
+          "success": false,
+          "strict_success": false,
+          "process_ok": true,
+          "code": "F_XY_ALIGN",
+          "trial_time_s": 6.43
+        },
+        {
+          "task_id": "N1_MIDPOINT_BETWEEN",
+          "seed": 11214,
+          "lang": "en",
+          "roles": {
+            "target": "yellow_cube",
+            "ref_a": "red_cube",
+            "ref_b": "blue_cube"
+          },
+          "route_mode": "llm_direct",
+          "retrieved_skill": "NONE",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 5.95
+        },
+        {
+          "task_id": "N2_TWO_SEPARATE_TOWERS",
+          "seed": 11220,
+          "lang": "tr",
+          "roles": {
+            "base1": "blue_cube",
+            "top1": "green_cube",
+            "base2": "yellow_cube",
+            "top2": "red_cube"
+          },
+          "route_mode": "llm_direct",
+          "retrieved_skill": "NONE",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 9.41
+        },
+        {
+          "task_id": "N2_TWO_SEPARATE_TOWERS",
+          "seed": 11221,
+          "lang": "tr",
+          "roles": {
+            "base1": "green_cube",
+            "top1": "red_cube",
+            "base2": "blue_cube",
+            "top2": "yellow_cube"
+          },
+          "route_mode": "llm_direct",
+          "retrieved_skill": "NONE",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 10.24
+        },
+        {
+          "task_id": "N2_TWO_SEPARATE_TOWERS",
+          "seed": 11222,
+          "lang": "en",
+          "roles": {
+            "base1": "yellow_cube",
+            "top1": "blue_cube",
+            "base2": "red_cube",
+            "top2": "green_cube"
+          },
+          "route_mode": "llm_direct",
+          "retrieved_skill": "NONE",
+          "retrieval_correct": false,
+          "success": false,
+          "strict_success": false,
+          "process_ok": true,
+          "code": "F_XY_ALIGN",
+          "trial_time_s": 8.96
+        },
+        {
+          "task_id": "N2_TWO_SEPARATE_TOWERS",
+          "seed": 11223,
+          "lang": "en",
+          "roles": {
+            "base1": "red_cube",
+            "top1": "yellow_cube",
+            "base2": "green_cube",
+            "top2": "blue_cube"
+          },
+          "route_mode": "llm_direct",
+          "retrieved_skill": "NONE",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 7.81
+        },
+        {
+          "task_id": "N2_TWO_SEPARATE_TOWERS",
+          "seed": 11224,
+          "lang": "tr",
+          "roles": {
+            "base1": "blue_cube",
+            "top1": "green_cube",
+            "base2": "yellow_cube",
+            "top2": "red_cube"
+          },
+          "route_mode": "llm_direct",
+          "retrieved_skill": "NONE",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 8.62
+        },
+        {
+          "task_id": "N2_TWO_SEPARATE_TOWERS",
+          "seed": 11225,
+          "lang": "tr",
+          "roles": {
+            "base1": "green_cube",
+            "top1": "red_cube",
+            "base2": "blue_cube",
+            "top2": "yellow_cube"
+          },
+          "route_mode": "llm_direct",
+          "retrieved_skill": "NONE",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 8.55
+        },
+        {
+          "task_id": "N2_TWO_SEPARATE_TOWERS",
+          "seed": 11226,
+          "lang": "en",
+          "roles": {
+            "base1": "yellow_cube",
+            "top1": "blue_cube",
+            "base2": "red_cube",
+            "top2": "green_cube"
+          },
+          "route_mode": "llm_direct",
+          "retrieved_skill": "NONE",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 8.66
+        },
+        {
+          "task_id": "N2_TWO_SEPARATE_TOWERS",
+          "seed": 11227,
+          "lang": "en",
+          "roles": {
+            "base1": "red_cube",
+            "top1": "yellow_cube",
+            "base2": "green_cube",
+            "top2": "blue_cube"
+          },
+          "route_mode": "llm_direct",
+          "retrieved_skill": "NONE",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 8.09
+        },
+        {
+          "task_id": "N2_TWO_SEPARATE_TOWERS",
+          "seed": 11228,
+          "lang": "tr",
+          "roles": {
+            "base1": "blue_cube",
+            "top1": "green_cube",
+            "base2": "yellow_cube",
+            "top2": "red_cube"
+          },
+          "route_mode": "llm_direct",
+          "retrieved_skill": "NONE",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 8.02
+        },
+        {
+          "task_id": "N2_TWO_SEPARATE_TOWERS",
+          "seed": 11229,
+          "lang": "tr",
+          "roles": {
+            "base1": "green_cube",
+            "top1": "red_cube",
+            "base2": "blue_cube",
+            "top2": "yellow_cube"
+          },
+          "route_mode": "llm_direct",
+          "retrieved_skill": "NONE",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 8.32
+        },
+        {
+          "task_id": "N2_TWO_SEPARATE_TOWERS",
+          "seed": 11230,
+          "lang": "en",
+          "roles": {
+            "base1": "yellow_cube",
+            "top1": "blue_cube",
+            "base2": "red_cube",
+            "top2": "green_cube"
+          },
+          "route_mode": "llm_direct",
+          "retrieved_skill": "NONE",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 9.07
+        },
+        {
+          "task_id": "N2_TWO_SEPARATE_TOWERS",
+          "seed": 11231,
+          "lang": "en",
+          "roles": {
+            "base1": "red_cube",
+            "top1": "yellow_cube",
+            "base2": "green_cube",
+            "top2": "blue_cube"
+          },
+          "route_mode": "llm_direct",
+          "retrieved_skill": "NONE",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 7.83
+        },
+        {
+          "task_id": "N2_TWO_SEPARATE_TOWERS",
+          "seed": 11232,
+          "lang": "tr",
+          "roles": {
+            "base1": "blue_cube",
+            "top1": "green_cube",
+            "base2": "yellow_cube",
+            "top2": "red_cube"
+          },
+          "route_mode": "llm_direct",
+          "retrieved_skill": "NONE",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 8.36
+        },
+        {
+          "task_id": "N2_TWO_SEPARATE_TOWERS",
+          "seed": 11233,
+          "lang": "tr",
+          "roles": {
+            "base1": "green_cube",
+            "top1": "red_cube",
+            "base2": "blue_cube",
+            "top2": "yellow_cube"
+          },
+          "route_mode": "llm_direct",
+          "retrieved_skill": "NONE",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 7.59
+        },
+        {
+          "task_id": "N2_TWO_SEPARATE_TOWERS",
+          "seed": 11234,
+          "lang": "en",
+          "roles": {
+            "base1": "yellow_cube",
+            "top1": "blue_cube",
+            "base2": "red_cube",
+            "top2": "green_cube"
+          },
+          "route_mode": "llm_direct",
+          "retrieved_skill": "NONE",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 8.2
+        },
+        {
+          "task_id": "N3_CLEAR_AND_ROW",
+          "seed": 11240,
+          "lang": "tr",
+          "roles": {
+            "blocker": "blue_cube",
+            "base": "red_cube",
+            "third": "yellow_cube"
+          },
+          "route_mode": "llm_direct",
+          "retrieved_skill": "NONE",
+          "retrieval_correct": false,
+          "success": false,
+          "strict_success": false,
+          "process_ok": true,
+          "code": "F_XY_ALIGN",
+          "trial_time_s": 14.29
+        },
+        {
+          "task_id": "N3_CLEAR_AND_ROW",
+          "seed": 11241,
+          "lang": "tr",
+          "roles": {
+            "blocker": "green_cube",
+            "base": "yellow_cube",
+            "third": "red_cube"
+          },
+          "route_mode": "llm_direct",
+          "retrieved_skill": "NONE",
+          "retrieval_correct": false,
+          "success": false,
+          "strict_success": false,
+          "process_ok": true,
+          "code": "F_XY_ALIGN",
+          "trial_time_s": 16.25
+        },
+        {
+          "task_id": "N3_CLEAR_AND_ROW",
+          "seed": 11242,
+          "lang": "en",
+          "roles": {
+            "blocker": "yellow_cube",
+            "base": "blue_cube",
+            "third": "green_cube"
+          },
+          "route_mode": "llm_direct",
+          "retrieved_skill": "NONE",
+          "retrieval_correct": false,
+          "success": false,
+          "strict_success": false,
+          "process_ok": true,
+          "code": "F_XY_ALIGN",
+          "trial_time_s": 15.2
+        },
+        {
+          "task_id": "N3_CLEAR_AND_ROW",
+          "seed": 11243,
+          "lang": "en",
+          "roles": {
+            "blocker": "red_cube",
+            "base": "green_cube",
+            "third": "yellow_cube"
+          },
+          "route_mode": "llm_direct",
+          "retrieved_skill": "NONE",
+          "retrieval_correct": false,
+          "success": false,
+          "strict_success": false,
+          "process_ok": true,
+          "code": "F_XY_ALIGN",
+          "trial_time_s": 13.42
+        },
+        {
+          "task_id": "N3_CLEAR_AND_ROW",
+          "seed": 11244,
+          "lang": "tr",
+          "roles": {
+            "blocker": "blue_cube",
+            "base": "red_cube",
+            "third": "yellow_cube"
+          },
+          "route_mode": "llm_direct",
+          "retrieved_skill": "NONE",
+          "retrieval_correct": false,
+          "success": false,
+          "strict_success": false,
+          "process_ok": true,
+          "code": "F_XY_ALIGN",
+          "trial_time_s": 11.3
+        },
+        {
+          "task_id": "N3_CLEAR_AND_ROW",
+          "seed": 11245,
+          "lang": "tr",
+          "roles": {
+            "blocker": "green_cube",
+            "base": "yellow_cube",
+            "third": "red_cube"
+          },
+          "route_mode": "llm_direct",
+          "retrieved_skill": "NONE",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 13.3
+        },
+        {
+          "task_id": "N3_CLEAR_AND_ROW",
+          "seed": 11246,
+          "lang": "en",
+          "roles": {
+            "blocker": "yellow_cube",
+            "base": "blue_cube",
+            "third": "green_cube"
+          },
+          "route_mode": "llm_direct",
+          "retrieved_skill": "NONE",
+          "retrieval_correct": false,
+          "success": false,
+          "strict_success": false,
+          "process_ok": true,
+          "code": "F_XY_ALIGN",
+          "trial_time_s": 13.24
+        },
+        {
+          "task_id": "N3_CLEAR_AND_ROW",
+          "seed": 11247,
+          "lang": "en",
+          "roles": {
+            "blocker": "red_cube",
+            "base": "green_cube",
+            "third": "yellow_cube"
+          },
+          "route_mode": "llm_direct",
+          "retrieved_skill": "NONE",
+          "retrieval_correct": false,
+          "success": false,
+          "strict_success": false,
+          "process_ok": true,
+          "code": "F_XY_ALIGN",
+          "trial_time_s": 11.32
+        },
+        {
+          "task_id": "N3_CLEAR_AND_ROW",
+          "seed": 11248,
+          "lang": "tr",
+          "roles": {
+            "blocker": "blue_cube",
+            "base": "red_cube",
+            "third": "yellow_cube"
+          },
+          "route_mode": "llm_direct",
+          "retrieved_skill": "NONE",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 13.56
+        },
+        {
+          "task_id": "N3_CLEAR_AND_ROW",
+          "seed": 11249,
+          "lang": "tr",
+          "roles": {
+            "blocker": "green_cube",
+            "base": "yellow_cube",
+            "third": "red_cube"
+          },
+          "route_mode": "llm_direct",
+          "retrieved_skill": "NONE",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 13.44
+        },
+        {
+          "task_id": "N3_CLEAR_AND_ROW",
+          "seed": 11250,
+          "lang": "en",
+          "roles": {
+            "blocker": "yellow_cube",
+            "base": "blue_cube",
+            "third": "green_cube"
+          },
+          "route_mode": "llm_direct",
+          "retrieved_skill": "NONE",
+          "retrieval_correct": false,
+          "success": false,
+          "strict_success": false,
+          "process_ok": true,
+          "code": "F_XY_ALIGN",
+          "trial_time_s": 15.4
+        },
+        {
+          "task_id": "N3_CLEAR_AND_ROW",
+          "seed": 11251,
+          "lang": "en",
+          "roles": {
+            "blocker": "red_cube",
+            "base": "green_cube",
+            "third": "yellow_cube"
+          },
+          "route_mode": "llm_direct",
+          "retrieved_skill": "NONE",
+          "retrieval_correct": false,
+          "success": false,
+          "strict_success": false,
+          "process_ok": true,
+          "code": "F_XY_ALIGN",
+          "trial_time_s": 13.38
+        },
+        {
+          "task_id": "N3_CLEAR_AND_ROW",
+          "seed": 11252,
+          "lang": "tr",
+          "roles": {
+            "blocker": "blue_cube",
+            "base": "red_cube",
+            "third": "yellow_cube"
+          },
+          "route_mode": "llm_direct",
+          "retrieved_skill": "NONE",
+          "retrieval_correct": false,
+          "success": false,
+          "strict_success": false,
+          "process_ok": true,
+          "code": "F_XY_ALIGN",
+          "trial_time_s": 13.54
+        },
+        {
+          "task_id": "N3_CLEAR_AND_ROW",
+          "seed": 11253,
+          "lang": "tr",
+          "roles": {
+            "blocker": "green_cube",
+            "base": "yellow_cube",
+            "third": "red_cube"
+          },
+          "route_mode": "llm_direct",
+          "retrieved_skill": "NONE",
+          "retrieval_correct": false,
+          "success": false,
+          "strict_success": false,
+          "process_ok": true,
+          "code": "F_XY_ALIGN",
+          "trial_time_s": 12.44
+        },
+        {
+          "task_id": "N3_CLEAR_AND_ROW",
+          "seed": 11254,
+          "lang": "en",
+          "roles": {
+            "blocker": "yellow_cube",
+            "base": "blue_cube",
+            "third": "green_cube"
+          },
+          "route_mode": "llm_direct",
+          "retrieved_skill": "NONE",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 17.78
+        }
+      ]
+    },
+    "C_hybrid_json": {
+      "success": 30,
+      "strict_success": 28,
+      "trials": 45,
+      "rate_pct": 66.7,
+      "strict_pct": 62.2,
+      "ci95_pct": [
+        52.07,
+        78.64
+      ],
+      "tr_success": 14,
+      "tr_trials": 24,
+      "en_success": 16,
+      "en_trials": 21,
+      "prompt_tokens": 47799,
+      "completion_tokens": 23853,
+      "total_tokens": 71652,
+      "tokens_per_trial": 1592.3,
+      "est_usd": 0.358,
+      "mean_trial_s": 12.02,
+      "elapsed_s": 540.8,
+      "by_task": {
+        "N1_MIDPOINT_BETWEEN": {
+          "success": 10,
+          "strict_success": 9,
+          "trials": 15,
+          "retrieval_correct": 0,
+          "route_modes": {
+            "llm_fallback": 15
+          }
+        },
+        "N2_TWO_SEPARATE_TOWERS": {
+          "success": 14,
+          "strict_success": 14,
+          "trials": 15,
+          "retrieval_correct": 0,
+          "route_modes": {
+            "llm_fallback": 15
+          }
+        },
+        "N3_CLEAR_AND_ROW": {
+          "success": 6,
+          "strict_success": 5,
+          "trials": 15,
+          "retrieval_correct": 0,
+          "route_modes": {
+            "llm_fallback": 15
+          }
+        }
+      },
+      "records": [
+        {
+          "task_id": "N1_MIDPOINT_BETWEEN",
+          "seed": 11200,
+          "lang": "tr",
+          "roles": {
+            "target": "red_cube",
+            "ref_a": "blue_cube",
+            "ref_b": "yellow_cube"
+          },
+          "route_mode": "llm_fallback",
+          "retrieved_skill": "UNKNOWN",
+          "retrieval_correct": false,
+          "success": false,
+          "strict_success": false,
+          "process_ok": true,
+          "code": "F_XY_ALIGN",
+          "trial_time_s": 8.15
+        },
+        {
+          "task_id": "N1_MIDPOINT_BETWEEN",
+          "seed": 11201,
+          "lang": "tr",
+          "roles": {
+            "target": "blue_cube",
+            "ref_a": "green_cube",
+            "ref_b": "yellow_cube"
+          },
+          "route_mode": "llm_fallback",
+          "retrieved_skill": "UNKNOWN",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 7.72
+        },
+        {
+          "task_id": "N1_MIDPOINT_BETWEEN",
+          "seed": 11202,
+          "lang": "en",
+          "roles": {
+            "target": "yellow_cube",
+            "ref_a": "red_cube",
+            "ref_b": "blue_cube"
+          },
+          "route_mode": "llm_fallback",
+          "retrieved_skill": "UNKNOWN",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 8.79
+        },
+        {
+          "task_id": "N1_MIDPOINT_BETWEEN",
+          "seed": 11203,
+          "lang": "en",
+          "roles": {
+            "target": "green_cube",
+            "ref_a": "yellow_cube",
+            "ref_b": "red_cube"
+          },
+          "route_mode": "llm_fallback",
+          "retrieved_skill": "UNKNOWN",
+          "retrieval_correct": false,
+          "success": false,
+          "strict_success": false,
+          "process_ok": true,
+          "code": "F_XY_ALIGN",
+          "trial_time_s": 7.45
+        },
+        {
+          "task_id": "N1_MIDPOINT_BETWEEN",
+          "seed": 11204,
+          "lang": "tr",
+          "roles": {
+            "target": "red_cube",
+            "ref_a": "blue_cube",
+            "ref_b": "yellow_cube"
+          },
+          "route_mode": "llm_fallback",
+          "retrieved_skill": "UNKNOWN",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 8.98
+        },
+        {
+          "task_id": "N1_MIDPOINT_BETWEEN",
+          "seed": 11205,
+          "lang": "tr",
+          "roles": {
+            "target": "blue_cube",
+            "ref_a": "green_cube",
+            "ref_b": "yellow_cube"
+          },
+          "route_mode": "llm_fallback",
+          "retrieved_skill": "UNKNOWN",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 8.87
+        },
+        {
+          "task_id": "N1_MIDPOINT_BETWEEN",
+          "seed": 11206,
+          "lang": "en",
+          "roles": {
+            "target": "yellow_cube",
+            "ref_a": "red_cube",
+            "ref_b": "blue_cube"
+          },
+          "route_mode": "llm_fallback",
+          "retrieved_skill": "UNKNOWN",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 7.82
+        },
+        {
+          "task_id": "N1_MIDPOINT_BETWEEN",
+          "seed": 11207,
+          "lang": "en",
+          "roles": {
+            "target": "green_cube",
+            "ref_a": "yellow_cube",
+            "ref_b": "red_cube"
+          },
+          "route_mode": "llm_fallback",
+          "retrieved_skill": "UNKNOWN",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 12.29
+        },
+        {
+          "task_id": "N1_MIDPOINT_BETWEEN",
+          "seed": 11208,
+          "lang": "tr",
+          "roles": {
+            "target": "red_cube",
+            "ref_a": "blue_cube",
+            "ref_b": "yellow_cube"
+          },
+          "route_mode": "llm_fallback",
+          "retrieved_skill": "UNKNOWN",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": false,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 10.03
+        },
+        {
+          "task_id": "N1_MIDPOINT_BETWEEN",
+          "seed": 11209,
+          "lang": "tr",
+          "roles": {
+            "target": "blue_cube",
+            "ref_a": "green_cube",
+            "ref_b": "yellow_cube"
+          },
+          "route_mode": "llm_fallback",
+          "retrieved_skill": "UNKNOWN",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 8.07
+        },
+        {
+          "task_id": "N1_MIDPOINT_BETWEEN",
+          "seed": 11210,
+          "lang": "en",
+          "roles": {
+            "target": "yellow_cube",
+            "ref_a": "red_cube",
+            "ref_b": "blue_cube"
+          },
+          "route_mode": "llm_fallback",
+          "retrieved_skill": "UNKNOWN",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 9.07
+        },
+        {
+          "task_id": "N1_MIDPOINT_BETWEEN",
+          "seed": 11211,
+          "lang": "en",
+          "roles": {
+            "target": "green_cube",
+            "ref_a": "yellow_cube",
+            "ref_b": "red_cube"
+          },
+          "route_mode": "llm_fallback",
+          "retrieved_skill": "UNKNOWN",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 9.2
+        },
+        {
+          "task_id": "N1_MIDPOINT_BETWEEN",
+          "seed": 11212,
+          "lang": "tr",
+          "roles": {
+            "target": "red_cube",
+            "ref_a": "blue_cube",
+            "ref_b": "yellow_cube"
+          },
+          "route_mode": "llm_fallback",
+          "retrieved_skill": "UNKNOWN",
+          "retrieval_correct": false,
+          "success": false,
+          "strict_success": false,
+          "process_ok": true,
+          "code": "F_XY_ALIGN",
+          "trial_time_s": 9.99
+        },
+        {
+          "task_id": "N1_MIDPOINT_BETWEEN",
+          "seed": 11213,
+          "lang": "tr",
+          "roles": {
+            "target": "blue_cube",
+            "ref_a": "green_cube",
+            "ref_b": "yellow_cube"
+          },
+          "route_mode": "llm_fallback",
+          "retrieved_skill": "UNKNOWN",
+          "retrieval_correct": false,
+          "success": false,
+          "strict_success": false,
+          "process_ok": true,
+          "code": "F_XY_ALIGN",
+          "trial_time_s": 7.03
+        },
+        {
+          "task_id": "N1_MIDPOINT_BETWEEN",
+          "seed": 11214,
+          "lang": "en",
+          "roles": {
+            "target": "yellow_cube",
+            "ref_a": "red_cube",
+            "ref_b": "blue_cube"
+          },
+          "route_mode": "llm_fallback",
+          "retrieved_skill": "UNKNOWN",
+          "retrieval_correct": false,
+          "success": false,
+          "strict_success": false,
+          "process_ok": true,
+          "code": "F_XY_ALIGN",
+          "trial_time_s": 8.22
+        },
+        {
+          "task_id": "N2_TWO_SEPARATE_TOWERS",
+          "seed": 11220,
+          "lang": "tr",
+          "roles": {
+            "base1": "blue_cube",
+            "top1": "green_cube",
+            "base2": "yellow_cube",
+            "top2": "red_cube"
+          },
+          "route_mode": "llm_fallback",
+          "retrieved_skill": "UNKNOWN",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 10.76
+        },
+        {
+          "task_id": "N2_TWO_SEPARATE_TOWERS",
+          "seed": 11221,
+          "lang": "tr",
+          "roles": {
+            "base1": "green_cube",
+            "top1": "red_cube",
+            "base2": "blue_cube",
+            "top2": "yellow_cube"
+          },
+          "route_mode": "llm_fallback",
+          "retrieved_skill": "UNKNOWN",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 11.0
+        },
+        {
+          "task_id": "N2_TWO_SEPARATE_TOWERS",
+          "seed": 11222,
+          "lang": "en",
+          "roles": {
+            "base1": "yellow_cube",
+            "top1": "blue_cube",
+            "base2": "red_cube",
+            "top2": "green_cube"
+          },
+          "route_mode": "llm_fallback",
+          "retrieved_skill": "UNKNOWN",
+          "retrieval_correct": false,
+          "success": false,
+          "strict_success": false,
+          "process_ok": true,
+          "code": "F_XY_ALIGN",
+          "trial_time_s": 10.08
+        },
+        {
+          "task_id": "N2_TWO_SEPARATE_TOWERS",
+          "seed": 11223,
+          "lang": "en",
+          "roles": {
+            "base1": "red_cube",
+            "top1": "yellow_cube",
+            "base2": "green_cube",
+            "top2": "blue_cube"
+          },
+          "route_mode": "llm_fallback",
+          "retrieved_skill": "UNKNOWN",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 10.51
+        },
+        {
+          "task_id": "N2_TWO_SEPARATE_TOWERS",
+          "seed": 11224,
+          "lang": "tr",
+          "roles": {
+            "base1": "blue_cube",
+            "top1": "green_cube",
+            "base2": "yellow_cube",
+            "top2": "red_cube"
+          },
+          "route_mode": "llm_fallback",
+          "retrieved_skill": "UNKNOWN",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 11.78
+        },
+        {
+          "task_id": "N2_TWO_SEPARATE_TOWERS",
+          "seed": 11225,
+          "lang": "tr",
+          "roles": {
+            "base1": "green_cube",
+            "top1": "red_cube",
+            "base2": "blue_cube",
+            "top2": "yellow_cube"
+          },
+          "route_mode": "llm_fallback",
+          "retrieved_skill": "UNKNOWN",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 10.65
+        },
+        {
+          "task_id": "N2_TWO_SEPARATE_TOWERS",
+          "seed": 11226,
+          "lang": "en",
+          "roles": {
+            "base1": "yellow_cube",
+            "top1": "blue_cube",
+            "base2": "red_cube",
+            "top2": "green_cube"
+          },
+          "route_mode": "llm_fallback",
+          "retrieved_skill": "UNKNOWN",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 12.29
+        },
+        {
+          "task_id": "N2_TWO_SEPARATE_TOWERS",
+          "seed": 11227,
+          "lang": "en",
+          "roles": {
+            "base1": "red_cube",
+            "top1": "yellow_cube",
+            "base2": "green_cube",
+            "top2": "blue_cube"
+          },
+          "route_mode": "llm_fallback",
+          "retrieved_skill": "UNKNOWN",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 9.92
+        },
+        {
+          "task_id": "N2_TWO_SEPARATE_TOWERS",
+          "seed": 11228,
+          "lang": "tr",
+          "roles": {
+            "base1": "blue_cube",
+            "top1": "green_cube",
+            "base2": "yellow_cube",
+            "top2": "red_cube"
+          },
+          "route_mode": "llm_fallback",
+          "retrieved_skill": "UNKNOWN",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 16.29
+        },
+        {
+          "task_id": "N2_TWO_SEPARATE_TOWERS",
+          "seed": 11229,
+          "lang": "tr",
+          "roles": {
+            "base1": "green_cube",
+            "top1": "red_cube",
+            "base2": "blue_cube",
+            "top2": "yellow_cube"
+          },
+          "route_mode": "llm_fallback",
+          "retrieved_skill": "UNKNOWN",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 9.88
+        },
+        {
+          "task_id": "N2_TWO_SEPARATE_TOWERS",
+          "seed": 11230,
+          "lang": "en",
+          "roles": {
+            "base1": "yellow_cube",
+            "top1": "blue_cube",
+            "base2": "red_cube",
+            "top2": "green_cube"
+          },
+          "route_mode": "llm_fallback",
+          "retrieved_skill": "UNKNOWN",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 13.33
+        },
+        {
+          "task_id": "N2_TWO_SEPARATE_TOWERS",
+          "seed": 11231,
+          "lang": "en",
+          "roles": {
+            "base1": "red_cube",
+            "top1": "yellow_cube",
+            "base2": "green_cube",
+            "top2": "blue_cube"
+          },
+          "route_mode": "llm_fallback",
+          "retrieved_skill": "UNKNOWN",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 9.21
+        },
+        {
+          "task_id": "N2_TWO_SEPARATE_TOWERS",
+          "seed": 11232,
+          "lang": "tr",
+          "roles": {
+            "base1": "blue_cube",
+            "top1": "green_cube",
+            "base2": "yellow_cube",
+            "top2": "red_cube"
+          },
+          "route_mode": "llm_fallback",
+          "retrieved_skill": "UNKNOWN",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 10.39
+        },
+        {
+          "task_id": "N2_TWO_SEPARATE_TOWERS",
+          "seed": 11233,
+          "lang": "tr",
+          "roles": {
+            "base1": "green_cube",
+            "top1": "red_cube",
+            "base2": "blue_cube",
+            "top2": "yellow_cube"
+          },
+          "route_mode": "llm_fallback",
+          "retrieved_skill": "UNKNOWN",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 9.85
+        },
+        {
+          "task_id": "N2_TWO_SEPARATE_TOWERS",
+          "seed": 11234,
+          "lang": "en",
+          "roles": {
+            "base1": "yellow_cube",
+            "top1": "blue_cube",
+            "base2": "red_cube",
+            "top2": "green_cube"
+          },
+          "route_mode": "llm_fallback",
+          "retrieved_skill": "UNKNOWN",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 10.26
+        },
+        {
+          "task_id": "N3_CLEAR_AND_ROW",
+          "seed": 11240,
+          "lang": "tr",
+          "roles": {
+            "blocker": "blue_cube",
+            "base": "red_cube",
+            "third": "yellow_cube"
+          },
+          "route_mode": "llm_fallback",
+          "retrieved_skill": "UNKNOWN",
+          "retrieval_correct": false,
+          "success": false,
+          "strict_success": false,
+          "process_ok": true,
+          "code": "F_XY_ALIGN",
+          "trial_time_s": 17.22
+        },
+        {
+          "task_id": "N3_CLEAR_AND_ROW",
+          "seed": 11241,
+          "lang": "tr",
+          "roles": {
+            "blocker": "green_cube",
+            "base": "yellow_cube",
+            "third": "red_cube"
+          },
+          "route_mode": "llm_fallback",
+          "retrieved_skill": "UNKNOWN",
+          "retrieval_correct": false,
+          "success": false,
+          "strict_success": false,
+          "process_ok": true,
+          "code": "F_XY_ALIGN",
+          "trial_time_s": 16.73
+        },
+        {
+          "task_id": "N3_CLEAR_AND_ROW",
+          "seed": 11242,
+          "lang": "en",
+          "roles": {
+            "blocker": "yellow_cube",
+            "base": "blue_cube",
+            "third": "green_cube"
+          },
+          "route_mode": "llm_fallback",
+          "retrieved_skill": "UNKNOWN",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": false,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 20.37
+        },
+        {
+          "task_id": "N3_CLEAR_AND_ROW",
+          "seed": 11243,
+          "lang": "en",
+          "roles": {
+            "blocker": "red_cube",
+            "base": "green_cube",
+            "third": "yellow_cube"
+          },
+          "route_mode": "llm_fallback",
+          "retrieved_skill": "UNKNOWN",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 15.1
+        },
+        {
+          "task_id": "N3_CLEAR_AND_ROW",
+          "seed": 11244,
+          "lang": "tr",
+          "roles": {
+            "blocker": "blue_cube",
+            "base": "red_cube",
+            "third": "yellow_cube"
+          },
+          "route_mode": "llm_fallback",
+          "retrieved_skill": "UNKNOWN",
+          "retrieval_correct": false,
+          "success": false,
+          "strict_success": false,
+          "process_ok": true,
+          "code": "F_XY_ALIGN",
+          "trial_time_s": 18.31
+        },
+        {
+          "task_id": "N3_CLEAR_AND_ROW",
+          "seed": 11245,
+          "lang": "tr",
+          "roles": {
+            "blocker": "green_cube",
+            "base": "yellow_cube",
+            "third": "red_cube"
+          },
+          "route_mode": "llm_fallback",
+          "retrieved_skill": "UNKNOWN",
+          "retrieval_correct": false,
+          "success": false,
+          "strict_success": false,
+          "process_ok": false,
+          "code": "F_COLLISION",
+          "trial_time_s": 13.44
+        },
+        {
+          "task_id": "N3_CLEAR_AND_ROW",
+          "seed": 11246,
+          "lang": "en",
+          "roles": {
+            "blocker": "yellow_cube",
+            "base": "blue_cube",
+            "third": "green_cube"
+          },
+          "route_mode": "llm_fallback",
+          "retrieved_skill": "UNKNOWN",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 14.27
+        },
+        {
+          "task_id": "N3_CLEAR_AND_ROW",
+          "seed": 11247,
+          "lang": "en",
+          "roles": {
+            "blocker": "red_cube",
+            "base": "green_cube",
+            "third": "yellow_cube"
+          },
+          "route_mode": "llm_fallback",
+          "retrieved_skill": "UNKNOWN",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 11.66
+        },
+        {
+          "task_id": "N3_CLEAR_AND_ROW",
+          "seed": 11248,
+          "lang": "tr",
+          "roles": {
+            "blocker": "blue_cube",
+            "base": "red_cube",
+            "third": "yellow_cube"
+          },
+          "route_mode": "llm_fallback",
+          "retrieved_skill": "UNKNOWN",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 16.95
+        },
+        {
+          "task_id": "N3_CLEAR_AND_ROW",
+          "seed": 11249,
+          "lang": "tr",
+          "roles": {
+            "blocker": "green_cube",
+            "base": "yellow_cube",
+            "third": "red_cube"
+          },
+          "route_mode": "llm_fallback",
+          "retrieved_skill": "UNKNOWN",
+          "retrieval_correct": false,
+          "success": false,
+          "strict_success": false,
+          "process_ok": true,
+          "code": "F_XY_ALIGN",
+          "trial_time_s": 14.38
+        },
+        {
+          "task_id": "N3_CLEAR_AND_ROW",
+          "seed": 11250,
+          "lang": "en",
+          "roles": {
+            "blocker": "yellow_cube",
+            "base": "blue_cube",
+            "third": "green_cube"
+          },
+          "route_mode": "llm_fallback",
+          "retrieved_skill": "UNKNOWN",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 20.13
+        },
+        {
+          "task_id": "N3_CLEAR_AND_ROW",
+          "seed": 11251,
+          "lang": "en",
+          "roles": {
+            "blocker": "red_cube",
+            "base": "green_cube",
+            "third": "yellow_cube"
+          },
+          "route_mode": "llm_fallback",
+          "retrieved_skill": "UNKNOWN",
+          "retrieval_correct": false,
+          "success": false,
+          "strict_success": false,
+          "process_ok": true,
+          "code": "F_XY_ALIGN",
+          "trial_time_s": 13.51
+        },
+        {
+          "task_id": "N3_CLEAR_AND_ROW",
+          "seed": 11252,
+          "lang": "tr",
+          "roles": {
+            "blocker": "blue_cube",
+            "base": "red_cube",
+            "third": "yellow_cube"
+          },
+          "route_mode": "llm_fallback",
+          "retrieved_skill": "UNKNOWN",
+          "retrieval_correct": false,
+          "success": false,
+          "strict_success": false,
+          "process_ok": true,
+          "code": "F_XY_ALIGN",
+          "trial_time_s": 17.73
+        },
+        {
+          "task_id": "N3_CLEAR_AND_ROW",
+          "seed": 11253,
+          "lang": "tr",
+          "roles": {
+            "blocker": "green_cube",
+            "base": "yellow_cube",
+            "third": "red_cube"
+          },
+          "route_mode": "llm_fallback",
+          "retrieved_skill": "UNKNOWN",
+          "retrieval_correct": false,
+          "success": false,
+          "strict_success": false,
+          "process_ok": true,
+          "code": "F_XY_ALIGN",
+          "trial_time_s": 17.76
+        },
+        {
+          "task_id": "N3_CLEAR_AND_ROW",
+          "seed": 11254,
+          "lang": "en",
+          "roles": {
+            "blocker": "yellow_cube",
+            "base": "blue_cube",
+            "third": "green_cube"
+          },
+          "route_mode": "llm_fallback",
+          "retrieved_skill": "UNKNOWN",
+          "retrieval_correct": false,
+          "success": false,
+          "strict_success": false,
+          "process_ok": false,
+          "code": "F_COLLISION",
+          "trial_time_s": 15.33
+        }
+      ]
+    },
+    "D_adaptive_hybrid": {
+      "success": 38,
+      "strict_success": 38,
+      "trials": 45,
+      "rate_pct": 84.4,
+      "strict_pct": 84.4,
+      "ci95_pct": [
+        71.22,
+        92.25
+      ],
+      "tr_success": 19,
+      "tr_trials": 24,
+      "en_success": 19,
+      "en_trials": 21,
+      "prompt_tokens": 29603,
+      "completion_tokens": 9260,
+      "total_tokens": 38863,
+      "tokens_per_trial": 863.6,
+      "est_usd": 0.1666,
+      "mean_trial_s": 9.08,
+      "elapsed_s": 408.5,
+      "by_task": {
+        "N1_MIDPOINT_BETWEEN": {
+          "success": 10,
+          "strict_success": 10,
+          "trials": 15,
+          "retrieval_correct": 15,
+          "route_modes": {
+            "acquired_synthesized": 15
+          }
+        },
+        "N2_TWO_SEPARATE_TOWERS": {
+          "success": 14,
+          "strict_success": 14,
+          "trials": 15,
+          "retrieval_correct": 0,
+          "route_modes": {
+            "llm_fallback": 15
+          }
+        },
+        "N3_CLEAR_AND_ROW": {
+          "success": 14,
+          "strict_success": 14,
+          "trials": 15,
+          "retrieval_correct": 15,
+          "route_modes": {
+            "acquired_synthesized": 15
+          }
+        }
+      },
+      "records": [
+        {
+          "task_id": "N1_MIDPOINT_BETWEEN",
+          "seed": 11200,
+          "lang": "tr",
+          "roles": {
+            "target": "red_cube",
+            "ref_a": "blue_cube",
+            "ref_b": "yellow_cube"
+          },
+          "route_mode": "acquired_synthesized",
+          "retrieved_skill": "N1_MIDPOINT_BETWEEN",
+          "retrieval_correct": true,
+          "success": false,
+          "strict_success": false,
+          "process_ok": true,
+          "code": "F_XY_ALIGN",
+          "trial_time_s": 6.74
+        },
+        {
+          "task_id": "N1_MIDPOINT_BETWEEN",
+          "seed": 11201,
+          "lang": "tr",
+          "roles": {
+            "target": "blue_cube",
+            "ref_a": "green_cube",
+            "ref_b": "yellow_cube"
+          },
+          "route_mode": "acquired_synthesized",
+          "retrieved_skill": "N1_MIDPOINT_BETWEEN",
+          "retrieval_correct": true,
+          "success": false,
+          "strict_success": false,
+          "process_ok": true,
+          "code": "F_XY_ALIGN",
+          "trial_time_s": 6.02
+        },
+        {
+          "task_id": "N1_MIDPOINT_BETWEEN",
+          "seed": 11202,
+          "lang": "en",
+          "roles": {
+            "target": "yellow_cube",
+            "ref_a": "red_cube",
+            "ref_b": "blue_cube"
+          },
+          "route_mode": "acquired_synthesized",
+          "retrieved_skill": "N1_MIDPOINT_BETWEEN",
+          "retrieval_correct": true,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 5.96
+        },
+        {
+          "task_id": "N1_MIDPOINT_BETWEEN",
+          "seed": 11203,
+          "lang": "en",
+          "roles": {
+            "target": "green_cube",
+            "ref_a": "yellow_cube",
+            "ref_b": "red_cube"
+          },
+          "route_mode": "acquired_synthesized",
+          "retrieved_skill": "N1_MIDPOINT_BETWEEN",
+          "retrieval_correct": true,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 5.39
+        },
+        {
+          "task_id": "N1_MIDPOINT_BETWEEN",
+          "seed": 11204,
+          "lang": "tr",
+          "roles": {
+            "target": "red_cube",
+            "ref_a": "blue_cube",
+            "ref_b": "yellow_cube"
+          },
+          "route_mode": "acquired_synthesized",
+          "retrieved_skill": "N1_MIDPOINT_BETWEEN",
+          "retrieval_correct": true,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 5.81
+        },
+        {
+          "task_id": "N1_MIDPOINT_BETWEEN",
+          "seed": 11205,
+          "lang": "tr",
+          "roles": {
+            "target": "blue_cube",
+            "ref_a": "green_cube",
+            "ref_b": "yellow_cube"
+          },
+          "route_mode": "acquired_synthesized",
+          "retrieved_skill": "N1_MIDPOINT_BETWEEN",
+          "retrieval_correct": true,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 6.41
+        },
+        {
+          "task_id": "N1_MIDPOINT_BETWEEN",
+          "seed": 11206,
+          "lang": "en",
+          "roles": {
+            "target": "yellow_cube",
+            "ref_a": "red_cube",
+            "ref_b": "blue_cube"
+          },
+          "route_mode": "acquired_synthesized",
+          "retrieved_skill": "N1_MIDPOINT_BETWEEN",
+          "retrieval_correct": true,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 6.2
+        },
+        {
+          "task_id": "N1_MIDPOINT_BETWEEN",
+          "seed": 11207,
+          "lang": "en",
+          "roles": {
+            "target": "green_cube",
+            "ref_a": "yellow_cube",
+            "ref_b": "red_cube"
+          },
+          "route_mode": "acquired_synthesized",
+          "retrieved_skill": "N1_MIDPOINT_BETWEEN",
+          "retrieval_correct": true,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 8.62
+        },
+        {
+          "task_id": "N1_MIDPOINT_BETWEEN",
+          "seed": 11208,
+          "lang": "tr",
+          "roles": {
+            "target": "red_cube",
+            "ref_a": "blue_cube",
+            "ref_b": "yellow_cube"
+          },
+          "route_mode": "acquired_synthesized",
+          "retrieved_skill": "N1_MIDPOINT_BETWEEN",
+          "retrieval_correct": true,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 7.92
+        },
+        {
+          "task_id": "N1_MIDPOINT_BETWEEN",
+          "seed": 11209,
+          "lang": "tr",
+          "roles": {
+            "target": "blue_cube",
+            "ref_a": "green_cube",
+            "ref_b": "yellow_cube"
+          },
+          "route_mode": "acquired_synthesized",
+          "retrieved_skill": "N1_MIDPOINT_BETWEEN",
+          "retrieval_correct": true,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 6.11
+        },
+        {
+          "task_id": "N1_MIDPOINT_BETWEEN",
+          "seed": 11210,
+          "lang": "en",
+          "roles": {
+            "target": "yellow_cube",
+            "ref_a": "red_cube",
+            "ref_b": "blue_cube"
+          },
+          "route_mode": "acquired_synthesized",
+          "retrieved_skill": "N1_MIDPOINT_BETWEEN",
+          "retrieval_correct": true,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 7.13
+        },
+        {
+          "task_id": "N1_MIDPOINT_BETWEEN",
+          "seed": 11211,
+          "lang": "en",
+          "roles": {
+            "target": "green_cube",
+            "ref_a": "yellow_cube",
+            "ref_b": "red_cube"
+          },
+          "route_mode": "acquired_synthesized",
+          "retrieved_skill": "N1_MIDPOINT_BETWEEN",
+          "retrieval_correct": true,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 7.46
+        },
+        {
+          "task_id": "N1_MIDPOINT_BETWEEN",
+          "seed": 11212,
+          "lang": "tr",
+          "roles": {
+            "target": "red_cube",
+            "ref_a": "blue_cube",
+            "ref_b": "yellow_cube"
+          },
+          "route_mode": "acquired_synthesized",
+          "retrieved_skill": "N1_MIDPOINT_BETWEEN",
+          "retrieval_correct": true,
+          "success": false,
+          "strict_success": false,
+          "process_ok": true,
+          "code": "F_XY_ALIGN",
+          "trial_time_s": 7.07
+        },
+        {
+          "task_id": "N1_MIDPOINT_BETWEEN",
+          "seed": 11213,
+          "lang": "tr",
+          "roles": {
+            "target": "blue_cube",
+            "ref_a": "green_cube",
+            "ref_b": "yellow_cube"
+          },
+          "route_mode": "acquired_synthesized",
+          "retrieved_skill": "N1_MIDPOINT_BETWEEN",
+          "retrieval_correct": true,
+          "success": false,
+          "strict_success": false,
+          "process_ok": true,
+          "code": "F_XY_ALIGN",
+          "trial_time_s": 5.69
+        },
+        {
+          "task_id": "N1_MIDPOINT_BETWEEN",
+          "seed": 11214,
+          "lang": "en",
+          "roles": {
+            "target": "yellow_cube",
+            "ref_a": "red_cube",
+            "ref_b": "blue_cube"
+          },
+          "route_mode": "acquired_synthesized",
+          "retrieved_skill": "N1_MIDPOINT_BETWEEN",
+          "retrieval_correct": true,
+          "success": false,
+          "strict_success": false,
+          "process_ok": true,
+          "code": "F_XY_ALIGN",
+          "trial_time_s": 4.62
+        },
+        {
+          "task_id": "N2_TWO_SEPARATE_TOWERS",
+          "seed": 11220,
+          "lang": "tr",
+          "roles": {
+            "base1": "blue_cube",
+            "top1": "green_cube",
+            "base2": "yellow_cube",
+            "top2": "red_cube"
+          },
+          "route_mode": "llm_fallback",
+          "retrieved_skill": "UNKNOWN",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 10.84
+        },
+        {
+          "task_id": "N2_TWO_SEPARATE_TOWERS",
+          "seed": 11221,
+          "lang": "tr",
+          "roles": {
+            "base1": "green_cube",
+            "top1": "red_cube",
+            "base2": "blue_cube",
+            "top2": "yellow_cube"
+          },
+          "route_mode": "llm_fallback",
+          "retrieved_skill": "UNKNOWN",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 12.14
+        },
+        {
+          "task_id": "N2_TWO_SEPARATE_TOWERS",
+          "seed": 11222,
+          "lang": "en",
+          "roles": {
+            "base1": "yellow_cube",
+            "top1": "blue_cube",
+            "base2": "red_cube",
+            "top2": "green_cube"
+          },
+          "route_mode": "llm_fallback",
+          "retrieved_skill": "UNKNOWN",
+          "retrieval_correct": false,
+          "success": false,
+          "strict_success": false,
+          "process_ok": true,
+          "code": "F_XY_ALIGN",
+          "trial_time_s": 19.17
+        },
+        {
+          "task_id": "N2_TWO_SEPARATE_TOWERS",
+          "seed": 11223,
+          "lang": "en",
+          "roles": {
+            "base1": "red_cube",
+            "top1": "yellow_cube",
+            "base2": "green_cube",
+            "top2": "blue_cube"
+          },
+          "route_mode": "llm_fallback",
+          "retrieved_skill": "UNKNOWN",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 9.14
+        },
+        {
+          "task_id": "N2_TWO_SEPARATE_TOWERS",
+          "seed": 11224,
+          "lang": "tr",
+          "roles": {
+            "base1": "blue_cube",
+            "top1": "green_cube",
+            "base2": "yellow_cube",
+            "top2": "red_cube"
+          },
+          "route_mode": "llm_fallback",
+          "retrieved_skill": "UNKNOWN",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 16.42
+        },
+        {
+          "task_id": "N2_TWO_SEPARATE_TOWERS",
+          "seed": 11225,
+          "lang": "tr",
+          "roles": {
+            "base1": "green_cube",
+            "top1": "red_cube",
+            "base2": "blue_cube",
+            "top2": "yellow_cube"
+          },
+          "route_mode": "llm_fallback",
+          "retrieved_skill": "UNKNOWN",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 11.16
+        },
+        {
+          "task_id": "N2_TWO_SEPARATE_TOWERS",
+          "seed": 11226,
+          "lang": "en",
+          "roles": {
+            "base1": "yellow_cube",
+            "top1": "blue_cube",
+            "base2": "red_cube",
+            "top2": "green_cube"
+          },
+          "route_mode": "llm_fallback",
+          "retrieved_skill": "UNKNOWN",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 14.5
+        },
+        {
+          "task_id": "N2_TWO_SEPARATE_TOWERS",
+          "seed": 11227,
+          "lang": "en",
+          "roles": {
+            "base1": "red_cube",
+            "top1": "yellow_cube",
+            "base2": "green_cube",
+            "top2": "blue_cube"
+          },
+          "route_mode": "llm_fallback",
+          "retrieved_skill": "UNKNOWN",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 11.25
+        },
+        {
+          "task_id": "N2_TWO_SEPARATE_TOWERS",
+          "seed": 11228,
+          "lang": "tr",
+          "roles": {
+            "base1": "blue_cube",
+            "top1": "green_cube",
+            "base2": "yellow_cube",
+            "top2": "red_cube"
+          },
+          "route_mode": "llm_fallback",
+          "retrieved_skill": "UNKNOWN",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 12.58
+        },
+        {
+          "task_id": "N2_TWO_SEPARATE_TOWERS",
+          "seed": 11229,
+          "lang": "tr",
+          "roles": {
+            "base1": "green_cube",
+            "top1": "red_cube",
+            "base2": "blue_cube",
+            "top2": "yellow_cube"
+          },
+          "route_mode": "llm_fallback",
+          "retrieved_skill": "UNKNOWN",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 9.14
+        },
+        {
+          "task_id": "N2_TWO_SEPARATE_TOWERS",
+          "seed": 11230,
+          "lang": "en",
+          "roles": {
+            "base1": "yellow_cube",
+            "top1": "blue_cube",
+            "base2": "red_cube",
+            "top2": "green_cube"
+          },
+          "route_mode": "llm_fallback",
+          "retrieved_skill": "UNKNOWN",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 9.74
+        },
+        {
+          "task_id": "N2_TWO_SEPARATE_TOWERS",
+          "seed": 11231,
+          "lang": "en",
+          "roles": {
+            "base1": "red_cube",
+            "top1": "yellow_cube",
+            "base2": "green_cube",
+            "top2": "blue_cube"
+          },
+          "route_mode": "llm_fallback",
+          "retrieved_skill": "UNKNOWN",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 11.96
+        },
+        {
+          "task_id": "N2_TWO_SEPARATE_TOWERS",
+          "seed": 11232,
+          "lang": "tr",
+          "roles": {
+            "base1": "blue_cube",
+            "top1": "green_cube",
+            "base2": "yellow_cube",
+            "top2": "red_cube"
+          },
+          "route_mode": "llm_fallback",
+          "retrieved_skill": "UNKNOWN",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 10.01
+        },
+        {
+          "task_id": "N2_TWO_SEPARATE_TOWERS",
+          "seed": 11233,
+          "lang": "tr",
+          "roles": {
+            "base1": "green_cube",
+            "top1": "red_cube",
+            "base2": "blue_cube",
+            "top2": "yellow_cube"
+          },
+          "route_mode": "llm_fallback",
+          "retrieved_skill": "UNKNOWN",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 9.99
+        },
+        {
+          "task_id": "N2_TWO_SEPARATE_TOWERS",
+          "seed": 11234,
+          "lang": "en",
+          "roles": {
+            "base1": "yellow_cube",
+            "top1": "blue_cube",
+            "base2": "red_cube",
+            "top2": "green_cube"
+          },
+          "route_mode": "llm_fallback",
+          "retrieved_skill": "UNKNOWN",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 9.46
+        },
+        {
+          "task_id": "N3_CLEAR_AND_ROW",
+          "seed": 11240,
+          "lang": "tr",
+          "roles": {
+            "blocker": "blue_cube",
+            "base": "red_cube",
+            "third": "yellow_cube"
+          },
+          "route_mode": "acquired_synthesized",
+          "retrieved_skill": "N3_CLEAR_AND_ROW",
+          "retrieval_correct": true,
+          "success": false,
+          "strict_success": false,
+          "process_ok": true,
+          "code": "F_XY_ALIGN",
+          "trial_time_s": 9.06
+        },
+        {
+          "task_id": "N3_CLEAR_AND_ROW",
+          "seed": 11241,
+          "lang": "tr",
+          "roles": {
+            "blocker": "green_cube",
+            "base": "yellow_cube",
+            "third": "red_cube"
+          },
+          "route_mode": "acquired_synthesized",
+          "retrieved_skill": "N3_CLEAR_AND_ROW",
+          "retrieval_correct": true,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 8.84
+        },
+        {
+          "task_id": "N3_CLEAR_AND_ROW",
+          "seed": 11242,
+          "lang": "en",
+          "roles": {
+            "blocker": "yellow_cube",
+            "base": "blue_cube",
+            "third": "green_cube"
+          },
+          "route_mode": "acquired_synthesized",
+          "retrieved_skill": "N3_CLEAR_AND_ROW",
+          "retrieval_correct": true,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 7.16
+        },
+        {
+          "task_id": "N3_CLEAR_AND_ROW",
+          "seed": 11243,
+          "lang": "en",
+          "roles": {
+            "blocker": "red_cube",
+            "base": "green_cube",
+            "third": "yellow_cube"
+          },
+          "route_mode": "acquired_synthesized",
+          "retrieved_skill": "N3_CLEAR_AND_ROW",
+          "retrieval_correct": true,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 9.24
+        },
+        {
+          "task_id": "N3_CLEAR_AND_ROW",
+          "seed": 11244,
+          "lang": "tr",
+          "roles": {
+            "blocker": "blue_cube",
+            "base": "red_cube",
+            "third": "yellow_cube"
+          },
+          "route_mode": "acquired_synthesized",
+          "retrieved_skill": "N3_CLEAR_AND_ROW",
+          "retrieval_correct": true,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 8.46
+        },
+        {
+          "task_id": "N3_CLEAR_AND_ROW",
+          "seed": 11245,
+          "lang": "tr",
+          "roles": {
+            "blocker": "green_cube",
+            "base": "yellow_cube",
+            "third": "red_cube"
+          },
+          "route_mode": "acquired_synthesized",
+          "retrieved_skill": "N3_CLEAR_AND_ROW",
+          "retrieval_correct": true,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 8.94
+        },
+        {
+          "task_id": "N3_CLEAR_AND_ROW",
+          "seed": 11246,
+          "lang": "en",
+          "roles": {
+            "blocker": "yellow_cube",
+            "base": "blue_cube",
+            "third": "green_cube"
+          },
+          "route_mode": "acquired_synthesized",
+          "retrieved_skill": "N3_CLEAR_AND_ROW",
+          "retrieval_correct": true,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 9.21
+        },
+        {
+          "task_id": "N3_CLEAR_AND_ROW",
+          "seed": 11247,
+          "lang": "en",
+          "roles": {
+            "blocker": "red_cube",
+            "base": "green_cube",
+            "third": "yellow_cube"
+          },
+          "route_mode": "acquired_synthesized",
+          "retrieved_skill": "N3_CLEAR_AND_ROW",
+          "retrieval_correct": true,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 8.07
+        },
+        {
+          "task_id": "N3_CLEAR_AND_ROW",
+          "seed": 11248,
+          "lang": "tr",
+          "roles": {
+            "blocker": "blue_cube",
+            "base": "red_cube",
+            "third": "yellow_cube"
+          },
+          "route_mode": "acquired_synthesized",
+          "retrieved_skill": "N3_CLEAR_AND_ROW",
+          "retrieval_correct": true,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 9.08
+        },
+        {
+          "task_id": "N3_CLEAR_AND_ROW",
+          "seed": 11249,
+          "lang": "tr",
+          "roles": {
+            "blocker": "green_cube",
+            "base": "yellow_cube",
+            "third": "red_cube"
+          },
+          "route_mode": "acquired_synthesized",
+          "retrieved_skill": "N3_CLEAR_AND_ROW",
+          "retrieval_correct": true,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 9.32
+        },
+        {
+          "task_id": "N3_CLEAR_AND_ROW",
+          "seed": 11250,
+          "lang": "en",
+          "roles": {
+            "blocker": "yellow_cube",
+            "base": "blue_cube",
+            "third": "green_cube"
+          },
+          "route_mode": "acquired_synthesized",
+          "retrieved_skill": "N3_CLEAR_AND_ROW",
+          "retrieval_correct": true,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 8.68
+        },
+        {
+          "task_id": "N3_CLEAR_AND_ROW",
+          "seed": 11251,
+          "lang": "en",
+          "roles": {
+            "blocker": "red_cube",
+            "base": "green_cube",
+            "third": "yellow_cube"
+          },
+          "route_mode": "acquired_synthesized",
+          "retrieved_skill": "N3_CLEAR_AND_ROW",
+          "retrieval_correct": true,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 9.41
+        },
+        {
+          "task_id": "N3_CLEAR_AND_ROW",
+          "seed": 11252,
+          "lang": "tr",
+          "roles": {
+            "blocker": "blue_cube",
+            "base": "red_cube",
+            "third": "yellow_cube"
+          },
+          "route_mode": "acquired_synthesized",
+          "retrieved_skill": "N3_CLEAR_AND_ROW",
+          "retrieval_correct": true,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 9.08
+        },
+        {
+          "task_id": "N3_CLEAR_AND_ROW",
+          "seed": 11253,
+          "lang": "tr",
+          "roles": {
+            "blocker": "green_cube",
+            "base": "yellow_cube",
+            "third": "red_cube"
+          },
+          "route_mode": "acquired_synthesized",
+          "retrieved_skill": "N3_CLEAR_AND_ROW",
+          "retrieval_correct": true,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 8.98
+        },
+        {
+          "task_id": "N3_CLEAR_AND_ROW",
+          "seed": 11254,
+          "lang": "en",
+          "roles": {
+            "blocker": "yellow_cube",
+            "base": "blue_cube",
+            "third": "green_cube"
+          },
+          "route_mode": "acquired_synthesized",
+          "retrieved_skill": "N3_CLEAR_AND_ROW",
+          "retrieval_correct": true,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 10.35
+        }
+      ]
+    },
+    "E_no_feedback": {
+      "success": 40,
+      "strict_success": 39,
+      "trials": 45,
+      "rate_pct": 88.9,
+      "strict_pct": 86.7,
+      "ci95_pct": [
+        76.5,
+        95.16
+      ],
+      "tr_success": 20,
+      "tr_trials": 24,
+      "en_success": 20,
+      "en_trials": 21,
+      "prompt_tokens": 38066,
+      "completion_tokens": 12433,
+      "total_tokens": 50499,
+      "tokens_per_trial": 1122.2,
+      "est_usd": 0.2195,
+      "mean_trial_s": 10.56,
+      "elapsed_s": 475.0,
+      "by_task": {
+        "N1_MIDPOINT_BETWEEN": {
+          "success": 12,
+          "strict_success": 11,
+          "trials": 15,
+          "retrieval_correct": 0,
+          "route_modes": {
+            "llm_fallback": 15
+          }
+        },
+        "N2_TWO_SEPARATE_TOWERS": {
+          "success": 13,
+          "strict_success": 13,
+          "trials": 15,
+          "retrieval_correct": 0,
+          "route_modes": {
+            "llm_fallback": 15
+          }
+        },
+        "N3_CLEAR_AND_ROW": {
+          "success": 15,
+          "strict_success": 15,
+          "trials": 15,
+          "retrieval_correct": 15,
+          "route_modes": {
+            "acquired_synthesized": 15
+          }
+        }
+      },
+      "records": [
+        {
+          "task_id": "N1_MIDPOINT_BETWEEN",
+          "seed": 11200,
+          "lang": "tr",
+          "roles": {
+            "target": "red_cube",
+            "ref_a": "blue_cube",
+            "ref_b": "yellow_cube"
+          },
+          "route_mode": "llm_fallback",
+          "retrieved_skill": "UNKNOWN",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": false,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 7.69
+        },
+        {
+          "task_id": "N1_MIDPOINT_BETWEEN",
+          "seed": 11201,
+          "lang": "tr",
+          "roles": {
+            "target": "blue_cube",
+            "ref_a": "green_cube",
+            "ref_b": "yellow_cube"
+          },
+          "route_mode": "llm_fallback",
+          "retrieved_skill": "UNKNOWN",
+          "retrieval_correct": false,
+          "success": false,
+          "strict_success": false,
+          "process_ok": true,
+          "code": "F_XY_ALIGN",
+          "trial_time_s": 9.48
+        },
+        {
+          "task_id": "N1_MIDPOINT_BETWEEN",
+          "seed": 11202,
+          "lang": "en",
+          "roles": {
+            "target": "yellow_cube",
+            "ref_a": "red_cube",
+            "ref_b": "blue_cube"
+          },
+          "route_mode": "llm_fallback",
+          "retrieved_skill": "UNKNOWN",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 9.77
+        },
+        {
+          "task_id": "N1_MIDPOINT_BETWEEN",
+          "seed": 11203,
+          "lang": "en",
+          "roles": {
+            "target": "green_cube",
+            "ref_a": "yellow_cube",
+            "ref_b": "red_cube"
+          },
+          "route_mode": "llm_fallback",
+          "retrieved_skill": "UNKNOWN",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 8.27
+        },
+        {
+          "task_id": "N1_MIDPOINT_BETWEEN",
+          "seed": 11204,
+          "lang": "tr",
+          "roles": {
+            "target": "red_cube",
+            "ref_a": "blue_cube",
+            "ref_b": "yellow_cube"
+          },
+          "route_mode": "llm_fallback",
+          "retrieved_skill": "UNKNOWN",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 10.17
+        },
+        {
+          "task_id": "N1_MIDPOINT_BETWEEN",
+          "seed": 11205,
+          "lang": "tr",
+          "roles": {
+            "target": "blue_cube",
+            "ref_a": "green_cube",
+            "ref_b": "yellow_cube"
+          },
+          "route_mode": "llm_fallback",
+          "retrieved_skill": "UNKNOWN",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 11.45
+        },
+        {
+          "task_id": "N1_MIDPOINT_BETWEEN",
+          "seed": 11206,
+          "lang": "en",
+          "roles": {
+            "target": "yellow_cube",
+            "ref_a": "red_cube",
+            "ref_b": "blue_cube"
+          },
+          "route_mode": "llm_fallback",
+          "retrieved_skill": "UNKNOWN",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 10.34
+        },
+        {
+          "task_id": "N1_MIDPOINT_BETWEEN",
+          "seed": 11207,
+          "lang": "en",
+          "roles": {
+            "target": "green_cube",
+            "ref_a": "yellow_cube",
+            "ref_b": "red_cube"
+          },
+          "route_mode": "llm_fallback",
+          "retrieved_skill": "UNKNOWN",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 9.83
+        },
+        {
+          "task_id": "N1_MIDPOINT_BETWEEN",
+          "seed": 11208,
+          "lang": "tr",
+          "roles": {
+            "target": "red_cube",
+            "ref_a": "blue_cube",
+            "ref_b": "yellow_cube"
+          },
+          "route_mode": "llm_fallback",
+          "retrieved_skill": "UNKNOWN",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 8.12
+        },
+        {
+          "task_id": "N1_MIDPOINT_BETWEEN",
+          "seed": 11209,
+          "lang": "tr",
+          "roles": {
+            "target": "blue_cube",
+            "ref_a": "green_cube",
+            "ref_b": "yellow_cube"
+          },
+          "route_mode": "llm_fallback",
+          "retrieved_skill": "UNKNOWN",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 10.65
+        },
+        {
+          "task_id": "N1_MIDPOINT_BETWEEN",
+          "seed": 11210,
+          "lang": "en",
+          "roles": {
+            "target": "yellow_cube",
+            "ref_a": "red_cube",
+            "ref_b": "blue_cube"
+          },
+          "route_mode": "llm_fallback",
+          "retrieved_skill": "UNKNOWN",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 10.32
+        },
+        {
+          "task_id": "N1_MIDPOINT_BETWEEN",
+          "seed": 11211,
+          "lang": "en",
+          "roles": {
+            "target": "green_cube",
+            "ref_a": "yellow_cube",
+            "ref_b": "red_cube"
+          },
+          "route_mode": "llm_fallback",
+          "retrieved_skill": "UNKNOWN",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 8.28
+        },
+        {
+          "task_id": "N1_MIDPOINT_BETWEEN",
+          "seed": 11212,
+          "lang": "tr",
+          "roles": {
+            "target": "red_cube",
+            "ref_a": "blue_cube",
+            "ref_b": "yellow_cube"
+          },
+          "route_mode": "llm_fallback",
+          "retrieved_skill": "UNKNOWN",
+          "retrieval_correct": false,
+          "success": false,
+          "strict_success": false,
+          "process_ok": true,
+          "code": "F_XY_ALIGN",
+          "trial_time_s": 8.24
+        },
+        {
+          "task_id": "N1_MIDPOINT_BETWEEN",
+          "seed": 11213,
+          "lang": "tr",
+          "roles": {
+            "target": "blue_cube",
+            "ref_a": "green_cube",
+            "ref_b": "yellow_cube"
+          },
+          "route_mode": "llm_fallback",
+          "retrieved_skill": "UNKNOWN",
+          "retrieval_correct": false,
+          "success": false,
+          "strict_success": false,
+          "process_ok": true,
+          "code": "F_XY_ALIGN",
+          "trial_time_s": 7.21
+        },
+        {
+          "task_id": "N1_MIDPOINT_BETWEEN",
+          "seed": 11214,
+          "lang": "en",
+          "roles": {
+            "target": "yellow_cube",
+            "ref_a": "red_cube",
+            "ref_b": "blue_cube"
+          },
+          "route_mode": "llm_fallback",
+          "retrieved_skill": "UNKNOWN",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 8.97
+        },
+        {
+          "task_id": "N2_TWO_SEPARATE_TOWERS",
+          "seed": 11220,
+          "lang": "tr",
+          "roles": {
+            "base1": "blue_cube",
+            "top1": "green_cube",
+            "base2": "yellow_cube",
+            "top2": "red_cube"
+          },
+          "route_mode": "llm_fallback",
+          "retrieved_skill": "UNKNOWN",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 10.68
+        },
+        {
+          "task_id": "N2_TWO_SEPARATE_TOWERS",
+          "seed": 11221,
+          "lang": "tr",
+          "roles": {
+            "base1": "green_cube",
+            "top1": "red_cube",
+            "base2": "blue_cube",
+            "top2": "yellow_cube"
+          },
+          "route_mode": "llm_fallback",
+          "retrieved_skill": "UNKNOWN",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 17.6
+        },
+        {
+          "task_id": "N2_TWO_SEPARATE_TOWERS",
+          "seed": 11222,
+          "lang": "en",
+          "roles": {
+            "base1": "yellow_cube",
+            "top1": "blue_cube",
+            "base2": "red_cube",
+            "top2": "green_cube"
+          },
+          "route_mode": "llm_fallback",
+          "retrieved_skill": "UNKNOWN",
+          "retrieval_correct": false,
+          "success": false,
+          "strict_success": false,
+          "process_ok": true,
+          "code": "F_XY_ALIGN",
+          "trial_time_s": 17.06
+        },
+        {
+          "task_id": "N2_TWO_SEPARATE_TOWERS",
+          "seed": 11223,
+          "lang": "en",
+          "roles": {
+            "base1": "red_cube",
+            "top1": "yellow_cube",
+            "base2": "green_cube",
+            "top2": "blue_cube"
+          },
+          "route_mode": "llm_fallback",
+          "retrieved_skill": "UNKNOWN",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 10.38
+        },
+        {
+          "task_id": "N2_TWO_SEPARATE_TOWERS",
+          "seed": 11224,
+          "lang": "tr",
+          "roles": {
+            "base1": "blue_cube",
+            "top1": "green_cube",
+            "base2": "yellow_cube",
+            "top2": "red_cube"
+          },
+          "route_mode": "llm_fallback",
+          "retrieved_skill": "UNKNOWN",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 17.11
+        },
+        {
+          "task_id": "N2_TWO_SEPARATE_TOWERS",
+          "seed": 11225,
+          "lang": "tr",
+          "roles": {
+            "base1": "green_cube",
+            "top1": "red_cube",
+            "base2": "blue_cube",
+            "top2": "yellow_cube"
+          },
+          "route_mode": "llm_fallback",
+          "retrieved_skill": "UNKNOWN",
+          "retrieval_correct": false,
+          "success": false,
+          "strict_success": false,
+          "process_ok": false,
+          "code": "F_XY_ALIGN",
+          "trial_time_s": 9.27
+        },
+        {
+          "task_id": "N2_TWO_SEPARATE_TOWERS",
+          "seed": 11226,
+          "lang": "en",
+          "roles": {
+            "base1": "yellow_cube",
+            "top1": "blue_cube",
+            "base2": "red_cube",
+            "top2": "green_cube"
+          },
+          "route_mode": "llm_fallback",
+          "retrieved_skill": "UNKNOWN",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 19.63
+        },
+        {
+          "task_id": "N2_TWO_SEPARATE_TOWERS",
+          "seed": 11227,
+          "lang": "en",
+          "roles": {
+            "base1": "red_cube",
+            "top1": "yellow_cube",
+            "base2": "green_cube",
+            "top2": "blue_cube"
+          },
+          "route_mode": "llm_fallback",
+          "retrieved_skill": "UNKNOWN",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 14.99
+        },
+        {
+          "task_id": "N2_TWO_SEPARATE_TOWERS",
+          "seed": 11228,
+          "lang": "tr",
+          "roles": {
+            "base1": "blue_cube",
+            "top1": "green_cube",
+            "base2": "yellow_cube",
+            "top2": "red_cube"
+          },
+          "route_mode": "llm_fallback",
+          "retrieved_skill": "UNKNOWN",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 13.18
+        },
+        {
+          "task_id": "N2_TWO_SEPARATE_TOWERS",
+          "seed": 11229,
+          "lang": "tr",
+          "roles": {
+            "base1": "green_cube",
+            "top1": "red_cube",
+            "base2": "blue_cube",
+            "top2": "yellow_cube"
+          },
+          "route_mode": "llm_fallback",
+          "retrieved_skill": "UNKNOWN",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 11.36
+        },
+        {
+          "task_id": "N2_TWO_SEPARATE_TOWERS",
+          "seed": 11230,
+          "lang": "en",
+          "roles": {
+            "base1": "yellow_cube",
+            "top1": "blue_cube",
+            "base2": "red_cube",
+            "top2": "green_cube"
+          },
+          "route_mode": "llm_fallback",
+          "retrieved_skill": "UNKNOWN",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 11.96
+        },
+        {
+          "task_id": "N2_TWO_SEPARATE_TOWERS",
+          "seed": 11231,
+          "lang": "en",
+          "roles": {
+            "base1": "red_cube",
+            "top1": "yellow_cube",
+            "base2": "green_cube",
+            "top2": "blue_cube"
+          },
+          "route_mode": "llm_fallback",
+          "retrieved_skill": "UNKNOWN",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 9.89
+        },
+        {
+          "task_id": "N2_TWO_SEPARATE_TOWERS",
+          "seed": 11232,
+          "lang": "tr",
+          "roles": {
+            "base1": "blue_cube",
+            "top1": "green_cube",
+            "base2": "yellow_cube",
+            "top2": "red_cube"
+          },
+          "route_mode": "llm_fallback",
+          "retrieved_skill": "UNKNOWN",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 13.8
+        },
+        {
+          "task_id": "N2_TWO_SEPARATE_TOWERS",
+          "seed": 11233,
+          "lang": "tr",
+          "roles": {
+            "base1": "green_cube",
+            "top1": "red_cube",
+            "base2": "blue_cube",
+            "top2": "yellow_cube"
+          },
+          "route_mode": "llm_fallback",
+          "retrieved_skill": "UNKNOWN",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 10.37
+        },
+        {
+          "task_id": "N2_TWO_SEPARATE_TOWERS",
+          "seed": 11234,
+          "lang": "en",
+          "roles": {
+            "base1": "yellow_cube",
+            "top1": "blue_cube",
+            "base2": "red_cube",
+            "top2": "green_cube"
+          },
+          "route_mode": "llm_fallback",
+          "retrieved_skill": "UNKNOWN",
+          "retrieval_correct": false,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 9.85
+        },
+        {
+          "task_id": "N3_CLEAR_AND_ROW",
+          "seed": 11240,
+          "lang": "tr",
+          "roles": {
+            "blocker": "blue_cube",
+            "base": "red_cube",
+            "third": "yellow_cube"
+          },
+          "route_mode": "acquired_synthesized",
+          "retrieved_skill": "N3_CLEAR_AND_ROW",
+          "retrieval_correct": true,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 9.31
+        },
+        {
+          "task_id": "N3_CLEAR_AND_ROW",
+          "seed": 11241,
+          "lang": "tr",
+          "roles": {
+            "blocker": "green_cube",
+            "base": "yellow_cube",
+            "third": "red_cube"
+          },
+          "route_mode": "acquired_synthesized",
+          "retrieved_skill": "N3_CLEAR_AND_ROW",
+          "retrieval_correct": true,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 10.42
+        },
+        {
+          "task_id": "N3_CLEAR_AND_ROW",
+          "seed": 11242,
+          "lang": "en",
+          "roles": {
+            "blocker": "yellow_cube",
+            "base": "blue_cube",
+            "third": "green_cube"
+          },
+          "route_mode": "acquired_synthesized",
+          "retrieved_skill": "N3_CLEAR_AND_ROW",
+          "retrieval_correct": true,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 8.01
+        },
+        {
+          "task_id": "N3_CLEAR_AND_ROW",
+          "seed": 11243,
+          "lang": "en",
+          "roles": {
+            "blocker": "red_cube",
+            "base": "green_cube",
+            "third": "yellow_cube"
+          },
+          "route_mode": "acquired_synthesized",
+          "retrieved_skill": "N3_CLEAR_AND_ROW",
+          "retrieval_correct": true,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 9.13
+        },
+        {
+          "task_id": "N3_CLEAR_AND_ROW",
+          "seed": 11244,
+          "lang": "tr",
+          "roles": {
+            "blocker": "blue_cube",
+            "base": "red_cube",
+            "third": "yellow_cube"
+          },
+          "route_mode": "acquired_synthesized",
+          "retrieved_skill": "N3_CLEAR_AND_ROW",
+          "retrieval_correct": true,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 9.26
+        },
+        {
+          "task_id": "N3_CLEAR_AND_ROW",
+          "seed": 11245,
+          "lang": "tr",
+          "roles": {
+            "blocker": "green_cube",
+            "base": "yellow_cube",
+            "third": "red_cube"
+          },
+          "route_mode": "acquired_synthesized",
+          "retrieved_skill": "N3_CLEAR_AND_ROW",
+          "retrieval_correct": true,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 9.85
+        },
+        {
+          "task_id": "N3_CLEAR_AND_ROW",
+          "seed": 11246,
+          "lang": "en",
+          "roles": {
+            "blocker": "yellow_cube",
+            "base": "blue_cube",
+            "third": "green_cube"
+          },
+          "route_mode": "acquired_synthesized",
+          "retrieved_skill": "N3_CLEAR_AND_ROW",
+          "retrieval_correct": true,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 9.66
+        },
+        {
+          "task_id": "N3_CLEAR_AND_ROW",
+          "seed": 11247,
+          "lang": "en",
+          "roles": {
+            "blocker": "red_cube",
+            "base": "green_cube",
+            "third": "yellow_cube"
+          },
+          "route_mode": "acquired_synthesized",
+          "retrieved_skill": "N3_CLEAR_AND_ROW",
+          "retrieval_correct": true,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 8.08
+        },
+        {
+          "task_id": "N3_CLEAR_AND_ROW",
+          "seed": 11248,
+          "lang": "tr",
+          "roles": {
+            "blocker": "blue_cube",
+            "base": "red_cube",
+            "third": "yellow_cube"
+          },
+          "route_mode": "acquired_synthesized",
+          "retrieved_skill": "N3_CLEAR_AND_ROW",
+          "retrieval_correct": true,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 9.5
+        },
+        {
+          "task_id": "N3_CLEAR_AND_ROW",
+          "seed": 11249,
+          "lang": "tr",
+          "roles": {
+            "blocker": "green_cube",
+            "base": "yellow_cube",
+            "third": "red_cube"
+          },
+          "route_mode": "acquired_synthesized",
+          "retrieved_skill": "N3_CLEAR_AND_ROW",
+          "retrieval_correct": true,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 9.15
+        },
+        {
+          "task_id": "N3_CLEAR_AND_ROW",
+          "seed": 11250,
+          "lang": "en",
+          "roles": {
+            "blocker": "yellow_cube",
+            "base": "blue_cube",
+            "third": "green_cube"
+          },
+          "route_mode": "acquired_synthesized",
+          "retrieved_skill": "N3_CLEAR_AND_ROW",
+          "retrieval_correct": true,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 8.5
+        },
+        {
+          "task_id": "N3_CLEAR_AND_ROW",
+          "seed": 11251,
+          "lang": "en",
+          "roles": {
+            "blocker": "red_cube",
+            "base": "green_cube",
+            "third": "yellow_cube"
+          },
+          "route_mode": "acquired_synthesized",
+          "retrieved_skill": "N3_CLEAR_AND_ROW",
+          "retrieval_correct": true,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 8.76
+        },
+        {
+          "task_id": "N3_CLEAR_AND_ROW",
+          "seed": 11252,
+          "lang": "tr",
+          "roles": {
+            "blocker": "blue_cube",
+            "base": "red_cube",
+            "third": "yellow_cube"
+          },
+          "route_mode": "acquired_synthesized",
+          "retrieved_skill": "N3_CLEAR_AND_ROW",
+          "retrieval_correct": true,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 10.71
+        },
+        {
+          "task_id": "N3_CLEAR_AND_ROW",
+          "seed": 11253,
+          "lang": "tr",
+          "roles": {
+            "blocker": "green_cube",
+            "base": "yellow_cube",
+            "third": "red_cube"
+          },
+          "route_mode": "acquired_synthesized",
+          "retrieved_skill": "N3_CLEAR_AND_ROW",
+          "retrieval_correct": true,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 9.37
+        },
+        {
+          "task_id": "N3_CLEAR_AND_ROW",
+          "seed": 11254,
+          "lang": "en",
+          "roles": {
+            "blocker": "yellow_cube",
+            "base": "blue_cube",
+            "third": "green_cube"
+          },
+          "route_mode": "acquired_synthesized",
+          "retrieved_skill": "N3_CLEAR_AND_ROW",
+          "retrieval_correct": true,
+          "success": true,
+          "strict_success": true,
+          "process_ok": true,
+          "code": "None",
+          "trial_time_s": 9.4
+        }
+      ]
+    }
+  },
+  "matched_regression_n30": {
+    "C_hybrid_json": {
+      "success": 29,
+      "trials": 30,
+      "rate_pct": 96.7,
+      "ci95_pct": [
+        83.33,
+        99.41
+      ],
+      "prompt_tokens": 10025,
+      "completion_tokens": 3043,
+      "est_usd": 0.0555,
+      "records": [
+        {
+          "task_id": "T1_STACK_ORDERED",
+          "seed": 11500,
+          "routed_family": "STACK_ORDERED",
+          "success": true
+        },
+        {
+          "task_id": "T1_STACK_ORDERED",
+          "seed": 11501,
+          "routed_family": "STACK_ORDERED",
+          "success": true
+        },
+        {
+          "task_id": "T1_STACK_ORDERED",
+          "seed": 11502,
+          "routed_family": "STACK_ORDERED",
+          "success": true
+        },
+        {
+          "task_id": "T1_STACK_ORDERED",
+          "seed": 11503,
+          "routed_family": "STACK_ORDERED",
+          "success": false
+        },
+        {
+          "task_id": "T1_STACK_ORDERED",
+          "seed": 11504,
+          "routed_family": "STACK_ORDERED",
+          "success": true
+        },
+        {
+          "task_id": "T2_ALIGN_ROW",
+          "seed": 11520,
+          "routed_family": "ALIGN_ROW",
+          "success": true
+        },
+        {
+          "task_id": "T2_ALIGN_ROW",
+          "seed": 11521,
+          "routed_family": "ALIGN_ROW",
+          "success": true
+        },
+        {
+          "task_id": "T2_ALIGN_ROW",
+          "seed": 11522,
+          "routed_family": "ALIGN_ROW",
+          "success": true
+        },
+        {
+          "task_id": "T2_ALIGN_ROW",
+          "seed": 11523,
+          "routed_family": "ALIGN_ROW",
+          "success": true
+        },
+        {
+          "task_id": "T2_ALIGN_ROW",
+          "seed": 11524,
+          "routed_family": "ALIGN_ROW",
+          "success": true
+        },
+        {
+          "task_id": "T3_DIAGONAL_PAIR",
+          "seed": 11540,
+          "routed_family": "DIAGONAL_PAIR",
+          "success": true
+        },
+        {
+          "task_id": "T3_DIAGONAL_PAIR",
+          "seed": 11541,
+          "routed_family": "DIAGONAL_PAIR",
+          "success": true
+        },
+        {
+          "task_id": "T3_DIAGONAL_PAIR",
+          "seed": 11542,
+          "routed_family": "DIAGONAL_PAIR",
+          "success": true
+        },
+        {
+          "task_id": "T3_DIAGONAL_PAIR",
+          "seed": 11543,
+          "routed_family": "DIAGONAL_PAIR",
+          "success": true
+        },
+        {
+          "task_id": "T3_DIAGONAL_PAIR",
+          "seed": 11544,
+          "routed_family": "DIAGONAL_PAIR",
+          "success": true
+        },
+        {
+          "task_id": "T4_PLACE_INSIDE",
+          "seed": 11560,
+          "routed_family": "PLACE_INSIDE",
+          "success": true
+        },
+        {
+          "task_id": "T4_PLACE_INSIDE",
+          "seed": 11561,
+          "routed_family": "PLACE_INSIDE",
+          "success": true
+        },
+        {
+          "task_id": "T4_PLACE_INSIDE",
+          "seed": 11562,
+          "routed_family": "PLACE_INSIDE",
+          "success": true
+        },
+        {
+          "task_id": "T4_PLACE_INSIDE",
+          "seed": 11563,
+          "routed_family": "PLACE_INSIDE",
+          "success": true
+        },
+        {
+          "task_id": "T4_PLACE_INSIDE",
+          "seed": 11564,
+          "routed_family": "PLACE_INSIDE",
+          "success": true
+        },
+        {
+          "task_id": "T5_UNSTACK_SWAP",
+          "seed": 11580,
+          "routed_family": "UNSTACK_SWAP",
+          "success": true
+        },
+        {
+          "task_id": "T5_UNSTACK_SWAP",
+          "seed": 11581,
+          "routed_family": "UNSTACK_SWAP",
+          "success": true
+        },
+        {
+          "task_id": "T5_UNSTACK_SWAP",
+          "seed": 11582,
+          "routed_family": "UNSTACK_SWAP",
+          "success": true
+        },
+        {
+          "task_id": "T5_UNSTACK_SWAP",
+          "seed": 11583,
+          "routed_family": "UNSTACK_SWAP",
+          "success": true
+        },
+        {
+          "task_id": "T5_UNSTACK_SWAP",
+          "seed": 11584,
+          "routed_family": "UNSTACK_SWAP",
+          "success": true
+        },
+        {
+          "task_id": "T6_OBSTACLE_CLEARANCE",
+          "seed": 11600,
+          "routed_family": "OBSTACLE_CLEARANCE",
+          "success": true
+        },
+        {
+          "task_id": "T6_OBSTACLE_CLEARANCE",
+          "seed": 11601,
+          "routed_family": "OBSTACLE_CLEARANCE",
+          "success": true
+        },
+        {
+          "task_id": "T6_OBSTACLE_CLEARANCE",
+          "seed": 11602,
+          "routed_family": "OBSTACLE_CLEARANCE",
+          "success": true
+        },
+        {
+          "task_id": "T6_OBSTACLE_CLEARANCE",
+          "seed": 11603,
+          "routed_family": "OBSTACLE_CLEARANCE",
+          "success": true
+        },
+        {
+          "task_id": "T6_OBSTACLE_CLEARANCE",
+          "seed": 11604,
+          "routed_family": "OBSTACLE_CLEARANCE",
+          "success": true
+        }
+      ]
+    },
+    "D_adaptive_hybrid": {
+      "success": 28,
+      "trials": 30,
+      "rate_pct": 93.3,
+      "ci95_pct": [
+        78.68,
+        98.15
+      ],
+      "prompt_tokens": 12485,
+      "completion_tokens": 3673,
+      "est_usd": 0.0679,
+      "records": [
+        {
+          "task_id": "T1_STACK_ORDERED",
+          "seed": 11500,
+          "routed_family": "STACK_ORDERED",
+          "success": false
+        },
+        {
+          "task_id": "T1_STACK_ORDERED",
+          "seed": 11501,
+          "routed_family": "STACK_ORDERED",
+          "success": true
+        },
+        {
+          "task_id": "T1_STACK_ORDERED",
+          "seed": 11502,
+          "routed_family": "STACK_ORDERED",
+          "success": true
+        },
+        {
+          "task_id": "T1_STACK_ORDERED",
+          "seed": 11503,
+          "routed_family": "STACK_ORDERED",
+          "success": true
+        },
+        {
+          "task_id": "T1_STACK_ORDERED",
+          "seed": 11504,
+          "routed_family": "STACK_ORDERED",
+          "success": true
+        },
+        {
+          "task_id": "T2_ALIGN_ROW",
+          "seed": 11520,
+          "routed_family": "ALIGN_ROW",
+          "success": true
+        },
+        {
+          "task_id": "T2_ALIGN_ROW",
+          "seed": 11521,
+          "routed_family": "ALIGN_ROW",
+          "success": true
+        },
+        {
+          "task_id": "T2_ALIGN_ROW",
+          "seed": 11522,
+          "routed_family": "ALIGN_ROW",
+          "success": true
+        },
+        {
+          "task_id": "T2_ALIGN_ROW",
+          "seed": 11523,
+          "routed_family": "ALIGN_ROW",
+          "success": false
+        },
+        {
+          "task_id": "T2_ALIGN_ROW",
+          "seed": 11524,
+          "routed_family": "ALIGN_ROW",
+          "success": true
+        },
+        {
+          "task_id": "T3_DIAGONAL_PAIR",
+          "seed": 11540,
+          "routed_family": "DIAGONAL_PAIR",
+          "success": true
+        },
+        {
+          "task_id": "T3_DIAGONAL_PAIR",
+          "seed": 11541,
+          "routed_family": "DIAGONAL_PAIR",
+          "success": true
+        },
+        {
+          "task_id": "T3_DIAGONAL_PAIR",
+          "seed": 11542,
+          "routed_family": "DIAGONAL_PAIR",
+          "success": true
+        },
+        {
+          "task_id": "T3_DIAGONAL_PAIR",
+          "seed": 11543,
+          "routed_family": "DIAGONAL_PAIR",
+          "success": true
+        },
+        {
+          "task_id": "T3_DIAGONAL_PAIR",
+          "seed": 11544,
+          "routed_family": "DIAGONAL_PAIR",
+          "success": true
+        },
+        {
+          "task_id": "T4_PLACE_INSIDE",
+          "seed": 11560,
+          "routed_family": "PLACE_INSIDE",
+          "success": true
+        },
+        {
+          "task_id": "T4_PLACE_INSIDE",
+          "seed": 11561,
+          "routed_family": "PLACE_INSIDE",
+          "success": true
+        },
+        {
+          "task_id": "T4_PLACE_INSIDE",
+          "seed": 11562,
+          "routed_family": "PLACE_INSIDE",
+          "success": true
+        },
+        {
+          "task_id": "T4_PLACE_INSIDE",
+          "seed": 11563,
+          "routed_family": "PLACE_INSIDE",
+          "success": true
+        },
+        {
+          "task_id": "T4_PLACE_INSIDE",
+          "seed": 11564,
+          "routed_family": "PLACE_INSIDE",
+          "success": true
+        },
+        {
+          "task_id": "T5_UNSTACK_SWAP",
+          "seed": 11580,
+          "routed_family": "UNSTACK_SWAP",
+          "success": true
+        },
+        {
+          "task_id": "T5_UNSTACK_SWAP",
+          "seed": 11581,
+          "routed_family": "UNSTACK_SWAP",
+          "success": true
+        },
+        {
+          "task_id": "T5_UNSTACK_SWAP",
+          "seed": 11582,
+          "routed_family": "UNSTACK_SWAP",
+          "success": true
+        },
+        {
+          "task_id": "T5_UNSTACK_SWAP",
+          "seed": 11583,
+          "routed_family": "UNSTACK_SWAP",
+          "success": true
+        },
+        {
+          "task_id": "T5_UNSTACK_SWAP",
+          "seed": 11584,
+          "routed_family": "UNSTACK_SWAP",
+          "success": true
+        },
+        {
+          "task_id": "T6_OBSTACLE_CLEARANCE",
+          "seed": 11600,
+          "routed_family": "OBSTACLE_CLEARANCE",
+          "success": true
+        },
+        {
+          "task_id": "T6_OBSTACLE_CLEARANCE",
+          "seed": 11601,
+          "routed_family": "OBSTACLE_CLEARANCE",
+          "success": true
+        },
+        {
+          "task_id": "T6_OBSTACLE_CLEARANCE",
+          "seed": 11602,
+          "routed_family": "OBSTACLE_CLEARANCE",
+          "success": true
+        },
+        {
+          "task_id": "T6_OBSTACLE_CLEARANCE",
+          "seed": 11603,
+          "routed_family": "OBSTACLE_CLEARANCE",
+          "success": true
+        },
+        {
+          "task_id": "T6_OBSTACLE_CLEARANCE",
+          "seed": 11604,
+          "routed_family": "OBSTACLE_CLEARANCE",
+          "success": true
+        }
+      ]
+    }
+  },
+  "amortization_D_vs_C": {
+    "acq_total_tokens_incl_failed_and_trap": 8495,
+    "acq_total_usd_incl_failed_and_trap": 0.0414,
+    "C_tokens_per_trial": 1592.3,
+    "D_tokens_per_trial_incl_fallback": 863.6,
+    "tokens_saved_per_trial": 728.7,
+    "C_usd_per_trial": 0.00796,
+    "D_usd_per_trial_incl_fallback": 0.0037,
+    "usd_saved_per_trial": 0.00425,
+    "breakeven_reuses_tokens": 11.7,
+    "breakeven_reuses_usd": 9.7
+  }
+}

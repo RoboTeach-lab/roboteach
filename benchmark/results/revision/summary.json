@@ -1,5 +1,652 @@
 {
   "by_experiment": {
+    "e1_repetitions": {
+      "single_camera": {
+        "reps": {
+          "rep1": {
+            "success": 71,
+            "trials": 180,
+            "ci95_pct": [
+              32.6,
+              46.73
+            ],
+            "success_wall_strict": 70,
+            "per_task": {
+              "Tower": 5,
+              "Row": 8,
+              "Diagonal": 15,
+              "Box": 10,
+              "Swap": 5,
+              "Obstacle": 28
+            },
+            "obstacle_wall_contacts": 3,
+            "ast_rejected": 2,
+            "empty_plans": 5,
+            "runtime_errors": 43,
+            "plans": 180,
+            "mean_trial_time_s": 8.73,
+            "llm_calls": 180,
+            "completion_tokens": 91031
+          },
+          "rep2": {
+            "success": 71,
+            "trials": 180,
+            "ci95_pct": [
+              32.6,
+              46.73
+            ],
+            "success_wall_strict": 69,
+            "per_task": {
+              "Tower": 2,
+              "Row": 6,
+              "Diagonal": 19,
+              "Box": 8,
+              "Swap": 7,
+              "Obstacle": 29
+            },
+            "obstacle_wall_contacts": 2,
+            "ast_rejected": 0,
+            "empty_plans": 3,
+            "runtime_errors": 47,
+            "plans": 180,
+            "mean_trial_time_s": 9.45,
+            "llm_calls": 180,
+            "completion_tokens": 88521
+          },
+          "rep3": {
+            "success": 64,
+            "trials": 180,
+            "ci95_pct": [
+              28.93,
+              42.78
+            ],
+            "success_wall_strict": 64,
+            "per_task": {
+              "Tower": 8,
+              "Row": 7,
+              "Diagonal": 13,
+              "Box": 4,
+              "Swap": 5,
+              "Obstacle": 27
+            },
+            "obstacle_wall_contacts": 1,
+            "ast_rejected": 0,
+            "empty_plans": 5,
+            "runtime_errors": 52,
+            "plans": 180,
+            "mean_trial_time_s": 11.27,
+            "llm_calls": 180,
+            "completion_tokens": 91108
+          }
+        },
+        "stacking_thresholds": {
+          "trials": 150,
+          "paper (32 mm, 0.35 rad)": 76,
+          "strict (20 mm, 0.20 rad)": 65,
+          "very strict (10 mm, 0.10 rad)": 52
+        },
+        "mean": 68.67,
+        "sd": 4.04,
+        "mean_strict": 67.67,
+        "sd_strict": 3.21,
+        "pooled_pct": 38.15,
+        "pooled_ci95_pct": [
+          34.15,
+          42.32
+        ],
+        "pooled_strict_pct": 37.59,
+        "pooled_strict_ci95_pct": [
+          33.61,
+          41.75
+        ]
+      },
+      "four_cameras": {
+        "reps": {
+          "rep1": {
+            "success": 95,
+            "trials": 180,
+            "ci95_pct": [
+              45.5,
+              59.94
+            ],
+            "success_wall_strict": 93,
+            "per_task": {
+              "Tower": 5,
+              "Row": 9,
+              "Diagonal": 22,
+              "Box": 7,
+              "Swap": 22,
+              "Obstacle": 30
+            },
+            "obstacle_wall_contacts": 2,
+            "ast_rejected": 0,
+            "empty_plans": 0,
+            "runtime_errors": 9,
+            "plans": 180,
+            "mean_trial_time_s": 9.54,
+            "llm_calls": 180,
+            "completion_tokens": 91245
+          },
+          "rep2": {
+            "success": 86,
+            "trials": 180,
+            "ci95_pct": [
+              40.6,
+              55.04
+            ],
+            "success_wall_strict": 85,
+            "per_task": {
+              "Tower": 0,
+              "Row": 5,
+              "Diagonal": 18,
+              "Box": 9,
+              "Swap": 25,
+              "Obstacle": 29
+            },
+            "obstacle_wall_contacts": 2,
+            "ast_rejected": 2,
+            "empty_plans": 1,
+            "runtime_errors": 12,
+            "plans": 180,
+            "mean_trial_time_s": 10.38,
+            "llm_calls": 180,
+            "completion_tokens": 89262
+          },
+          "rep3": {
+            "success": 99,
+            "trials": 180,
+            "ci95_pct": [
+              47.7,
+              62.09
+            ],
+            "success_wall_strict": 96,
+            "per_task": {
+              "Tower": 5,
+              "Row": 9,
+              "Diagonal": 23,
+              "Box": 12,
+              "Swap": 21,
+              "Obstacle": 29
+            },
+            "obstacle_wall_contacts": 4,
+            "ast_rejected": 0,
+            "empty_plans": 0,
+            "runtime_errors": 8,
+            "plans": 180,
+            "mean_trial_time_s": 13.74,
+            "llm_calls": 180,
+            "completion_tokens": 91593
+          }
+        },
+        "stacking_thresholds": {
+          "trials": 150,
+          "paper (32 mm, 0.35 rad)": 109,
+          "strict (20 mm, 0.20 rad)": 99,
+          "very strict (10 mm, 0.10 rad)": 87
+        },
+        "mean": 93.33,
+        "sd": 6.66,
+        "mean_strict": 91.33,
+        "sd_strict": 5.69,
+        "pooled_pct": 51.85,
+        "pooled_ci95_pct": [
+          47.64,
+          56.04
+        ],
+        "pooled_strict_pct": 50.74,
+        "pooled_strict_ci95_pct": [
+          46.53,
+          54.94
+        ]
+      },
+      "roboteach": {
+        "reps": {
+          "rep1": {
+            "success": 151,
+            "trials": 180,
+            "ci95_pct": [
+              77.82,
+              88.54
+            ],
+            "success_wall_strict": 151,
+            "per_task": {
+              "Tower": 18,
+              "Row": 28,
+              "Diagonal": 26,
+              "Box": 20,
+              "Swap": 30,
+              "Obstacle": 29
+            },
+            "obstacle_wall_contacts": 0,
+            "ast_rejected": 0,
+            "empty_plans": 0,
+            "runtime_errors": 7,
+            "plans": 210,
+            "mean_trial_time_s": 12.06,
+            "llm_calls": 211,
+            "completion_tokens": 65998
+          },
+          "rep2": {
+            "success": 154,
+            "trials": 180,
+            "ci95_pct": [
+              79.68,
+              89.95
+            ],
+            "success_wall_strict": 154,
+            "per_task": {
+              "Tower": 18,
+              "Row": 28,
+              "Diagonal": 23,
+              "Box": 27,
+              "Swap": 29,
+              "Obstacle": 29
+            },
+            "obstacle_wall_contacts": 0,
+            "ast_rejected": 0,
+            "empty_plans": 0,
+            "runtime_errors": 7,
+            "plans": 210,
+            "mean_trial_time_s": 13.51,
+            "llm_calls": 210,
+            "completion_tokens": 63948
+          },
+          "rep3": {
+            "success": 152,
+            "trials": 180,
+            "ci95_pct": [
+              78.44,
+              89.01
+            ],
+            "success_wall_strict": 152,
+            "per_task": {
+              "Tower": 18,
+              "Row": 28,
+              "Diagonal": 24,
+              "Box": 23,
+              "Swap": 30,
+              "Obstacle": 29
+            },
+            "obstacle_wall_contacts": 0,
+            "ast_rejected": 0,
+            "empty_plans": 0,
+            "runtime_errors": 6,
+            "plans": 210,
+            "mean_trial_time_s": 17.27,
+            "llm_calls": 210,
+            "completion_tokens": 63481
+          }
+        },
+        "stacking_thresholds": {
+          "trials": 150,
+          "paper (32 mm, 0.35 rad)": 135,
+          "strict (20 mm, 0.20 rad)": 120,
+          "very strict (10 mm, 0.10 rad)": 85
+        },
+        "mean": 152.33,
+        "sd": 1.53,
+        "mean_strict": 152.33,
+        "sd_strict": 1.53,
+        "pooled_pct": 84.63,
+        "pooled_ci95_pct": [
+          81.34,
+          87.43
+        ],
+        "pooled_strict_pct": 84.63,
+        "pooled_strict_ci95_pct": [
+          81.34,
+          87.43
+        ]
+      },
+      "roboteach_default": {
+        "reps": {
+          "rep1": {
+            "success": 148,
+            "trials": 180,
+            "ci95_pct": [
+              75.98,
+              87.12
+            ],
+            "success_wall_strict": 148,
+            "per_task": {
+              "Tower": 18,
+              "Row": 28,
+              "Diagonal": 23,
+              "Box": 22,
+              "Swap": 29,
+              "Obstacle": 28
+            },
+            "obstacle_wall_contacts": 1,
+            "ast_rejected": 0,
+            "empty_plans": 0,
+            "runtime_errors": 8,
+            "plans": 210,
+            "mean_trial_time_s": 11.47,
+            "llm_calls": 210,
+            "completion_tokens": 63776
+          },
+          "rep2": {
+            "success": 154,
+            "trials": 180,
+            "ci95_pct": [
+              79.68,
+              89.95
+            ],
+            "success_wall_strict": 154,
+            "per_task": {
+              "Tower": 18,
+              "Row": 28,
+              "Diagonal": 27,
+              "Box": 23,
+              "Swap": 29,
+              "Obstacle": 29
+            },
+            "obstacle_wall_contacts": 0,
+            "ast_rejected": 1,
+            "empty_plans": 0,
+            "runtime_errors": 6,
+            "plans": 210,
+            "mean_trial_time_s": 13.22,
+            "llm_calls": 210,
+            "completion_tokens": 64234
+          },
+          "rep3": {
+            "success": 152,
+            "trials": 180,
+            "ci95_pct": [
+              78.44,
+              89.01
+            ],
+            "success_wall_strict": 152,
+            "per_task": {
+              "Tower": 18,
+              "Row": 28,
+              "Diagonal": 26,
+              "Box": 22,
+              "Swap": 30,
+              "Obstacle": 28
+            },
+            "obstacle_wall_contacts": 0,
+            "ast_rejected": 0,
+            "empty_plans": 0,
+            "runtime_errors": 6,
+            "plans": 210,
+            "mean_trial_time_s": 16.46,
+            "llm_calls": 211,
+            "completion_tokens": 65668
+          }
+        },
+        "stacking_thresholds": {
+          "trials": 150,
+          "paper (32 mm, 0.35 rad)": 134,
+          "strict (20 mm, 0.20 rad)": 124,
+          "very strict (10 mm, 0.10 rad)": 80
+        },
+        "mean": 151.33,
+        "sd": 3.06,
+        "mean_strict": 151.33,
+        "sd_strict": 3.06,
+        "pooled_pct": 84.07,
+        "pooled_ci95_pct": [
+          80.75,
+          86.92
+        ],
+        "pooled_strict_pct": 84.07,
+        "pooled_strict_ci95_pct": [
+          80.75,
+          86.92
+        ]
+      }
+    },
+    "e2_w2_decomposition": {
+      "a_paraphrase": {
+        "reps": {
+          "rep1": {
+            "success": 102,
+            "trials": 180,
+            "ci95_pct": [
+              49.36,
+              63.69
+            ],
+            "success_wall_strict": 101,
+            "per_task": {
+              "Tower": 3,
+              "Row": 9,
+              "Diagonal": 25,
+              "Box": 8,
+              "Swap": 27,
+              "Obstacle": 30
+            },
+            "obstacle_wall_contacts": 1,
+            "ast_rejected": 2,
+            "empty_plans": 0,
+            "runtime_errors": 7,
+            "plans": 180,
+            "mean_trial_time_s": 13.58,
+            "llm_calls": 180,
+            "completion_tokens": 89700
+          }
+        },
+        "stacking_thresholds": {
+          "trials": 90,
+          "paper (32 mm, 0.35 rad)": 60,
+          "strict (20 mm, 0.20 rad)": 54,
+          "very strict (10 mm, 0.10 rad)": 44
+        },
+        "mean": 102,
+        "sd": 0.0,
+        "mean_strict": 101,
+        "sd_strict": 0.0,
+        "pooled_pct": 56.67,
+        "pooled_ci95_pct": [
+          49.36,
+          63.69
+        ],
+        "pooled_strict_pct": 56.11,
+        "pooled_strict_ci95_pct": [
+          48.81,
+          63.16
+        ]
+      },
+      "b_paraphrase_lift_priors": {
+        "reps": {
+          "rep1": {
+            "success": 101,
+            "trials": 180,
+            "ci95_pct": [
+              48.81,
+              63.16
+            ],
+            "success_wall_strict": 100,
+            "per_task": {
+              "Tower": 9,
+              "Row": 4,
+              "Diagonal": 25,
+              "Box": 11,
+              "Swap": 22,
+              "Obstacle": 30
+            },
+            "obstacle_wall_contacts": 1,
+            "ast_rejected": 0,
+            "empty_plans": 0,
+            "runtime_errors": 14,
+            "plans": 180,
+            "mean_trial_time_s": 17.68,
+            "llm_calls": 180,
+            "completion_tokens": 92197
+          }
+        },
+        "stacking_thresholds": {
+          "trials": 90,
+          "paper (32 mm, 0.35 rad)": 61,
+          "strict (20 mm, 0.20 rad)": 49,
+          "very strict (10 mm, 0.10 rad)": 34
+        },
+        "mean": 101,
+        "sd": 0.0,
+        "mean_strict": 100,
+        "sd_strict": 0.0,
+        "pooled_pct": 56.11,
+        "pooled_ci95_pct": [
+          48.81,
+          63.16
+        ],
+        "pooled_strict_pct": 55.56,
+        "pooled_strict_ci95_pct": [
+          48.26,
+          62.62
+        ]
+      },
+      "c_plus_learned_rules": {
+        "reps": {
+          "rep1": {
+            "success": 81,
+            "trials": 180,
+            "ci95_pct": [
+              37.91,
+              52.3
+            ],
+            "success_wall_strict": 81,
+            "per_task": {
+              "Tower": 7,
+              "Row": 7,
+              "Diagonal": 23,
+              "Box": 9,
+              "Swap": 6,
+              "Obstacle": 29
+            },
+            "obstacle_wall_contacts": 1,
+            "ast_rejected": 1,
+            "empty_plans": 22,
+            "runtime_errors": 9,
+            "plans": 180,
+            "mean_trial_time_s": 16.16,
+            "llm_calls": 179,
+            "completion_tokens": 86687
+          }
+        },
+        "stacking_thresholds": {
+          "trials": 90,
+          "paper (32 mm, 0.35 rad)": 42,
+          "strict (20 mm, 0.20 rad)": 33,
+          "very strict (10 mm, 0.10 rad)": 22
+        },
+        "mean": 81,
+        "sd": 0.0,
+        "mean_strict": 81,
+        "sd_strict": 0.0,
+        "pooled_pct": 45.0,
+        "pooled_ci95_pct": [
+          37.91,
+          52.3
+        ],
+        "pooled_strict_pct": 45.0,
+        "pooled_strict_ci95_pct": [
+          37.91,
+          52.3
+        ]
+      }
+    },
+    "e3_fair_baseline": {
+      "four_cameras_conditions": {
+        "reps": {
+          "rep1": {
+            "success": 116,
+            "trials": 180,
+            "ci95_pct": [
+              57.22,
+              71.07
+            ],
+            "success_wall_strict": 115,
+            "per_task": {
+              "Tower": 3,
+              "Row": 11,
+              "Diagonal": 26,
+              "Box": 22,
+              "Swap": 26,
+              "Obstacle": 28
+            },
+            "obstacle_wall_contacts": 3,
+            "ast_rejected": 3,
+            "empty_plans": 0,
+            "runtime_errors": 7,
+            "plans": 180,
+            "mean_trial_time_s": 9.85,
+            "llm_calls": 180,
+            "completion_tokens": 84540
+          }
+        },
+        "stacking_thresholds": {
+          "trials": 90,
+          "paper (32 mm, 0.35 rad)": 57,
+          "strict (20 mm, 0.20 rad)": 53,
+          "very strict (10 mm, 0.10 rad)": 44
+        },
+        "mean": 116,
+        "sd": 0.0,
+        "mean_strict": 115,
+        "sd_strict": 0.0,
+        "pooled_pct": 64.44,
+        "pooled_ci95_pct": [
+          57.22,
+          71.07
+        ],
+        "pooled_strict_pct": 63.89,
+        "pooled_strict_ci95_pct": [
+          56.65,
+          70.55
+        ]
+      },
+      "four_cameras_conditions_lift": {
+        "reps": {
+          "rep1": {
+            "success": 117,
+            "trials": 180,
+            "ci95_pct": [
+              57.78,
+              71.59
+            ],
+            "success_wall_strict": 116,
+            "per_task": {
+              "Tower": 3,
+              "Row": 13,
+              "Diagonal": 24,
+              "Box": 23,
+              "Swap": 24,
+              "Obstacle": 30
+            },
+            "obstacle_wall_contacts": 1,
+            "ast_rejected": 0,
+            "empty_plans": 0,
+            "runtime_errors": 13,
+            "plans": 180,
+            "mean_trial_time_s": 13.14,
+            "llm_calls": 180,
+            "completion_tokens": 89450
+          }
+        },
+        "stacking_thresholds": {
+          "trials": 90,
+          "paper (32 mm, 0.35 rad)": 57,
+          "strict (20 mm, 0.20 rad)": 52,
+          "very strict (10 mm, 0.10 rad)": 41
+        },
+        "mean": 117,
+        "sd": 0.0,
+        "mean_strict": 116,
+        "sd_strict": 0.0,
+        "pooled_pct": 65.0,
+        "pooled_ci95_pct": [
+          57.78,
+          71.59
+        ],
+        "pooled_strict_pct": 64.44,
+        "pooled_strict_ci95_pct": [
+          57.22,
+          71.07
+        ]
+      }
+    },
     "e4_rule_planner": {
       "rule_planner": {
         "reps": {
@@ -130,7 +777,818 @@
           67.93
         ]
       }
-    }
+    },
+    "e5_verbal_embedding": {
+      "verbal_embedding": {
+        "reps": {
+          "rep1": {
+            "success": 93,
+            "trials": 180,
+            "ci95_pct": [
+              44.41,
+              58.86
+            ],
+            "success_wall_strict": 93,
+            "per_task": {
+              "Tower": 6,
+              "Row": 11,
+              "Diagonal": 22,
+              "Box": 7,
+              "Swap": 19,
+              "Obstacle": 28
+            },
+            "obstacle_wall_contacts": 2,
+            "ast_rejected": 1,
+            "empty_plans": 0,
+            "runtime_errors": 17,
+            "plans": 180,
+            "mean_trial_time_s": 9.85,
+            "llm_calls": 180,
+            "completion_tokens": 91779
+          }
+        },
+        "stacking_thresholds": {
+          "trials": 90,
+          "paper (32 mm, 0.35 rad)": 53,
+          "strict (20 mm, 0.20 rad)": 49,
+          "very strict (10 mm, 0.10 rad)": 38
+        },
+        "mean": 93,
+        "sd": 0.0,
+        "mean_strict": 93,
+        "sd_strict": 0.0,
+        "pooled_pct": 51.67,
+        "pooled_ci95_pct": [
+          44.41,
+          58.86
+        ],
+        "pooled_strict_pct": 51.67,
+        "pooled_strict_ci95_pct": [
+          44.41,
+          58.86
+        ]
+      }
+    },
+    "e6_calibration_v2": {
+      "default_no_lift": {
+        "reps": {
+          "rep1": {
+            "success": 142,
+            "trials": 180,
+            "ci95_pct": [
+              72.36,
+              84.22
+            ],
+            "success_wall_strict": 124,
+            "per_task": {
+              "Tower": 19,
+              "Row": 27,
+              "Diagonal": 21,
+              "Box": 26,
+              "Swap": 30,
+              "Obstacle": 19
+            },
+            "obstacle_wall_contacts": 29,
+            "ast_rejected": 0,
+            "empty_plans": 0,
+            "runtime_errors": 9,
+            "plans": 210,
+            "mean_trial_time_s": 10.1,
+            "llm_calls": 210,
+            "completion_tokens": 62169
+          },
+          "rep2": {
+            "success": 140,
+            "trials": 180,
+            "ci95_pct": [
+              71.16,
+              83.23
+            ],
+            "success_wall_strict": 124,
+            "per_task": {
+              "Tower": 19,
+              "Row": 26,
+              "Diagonal": 19,
+              "Box": 26,
+              "Swap": 30,
+              "Obstacle": 20
+            },
+            "obstacle_wall_contacts": 26,
+            "ast_rejected": 0,
+            "empty_plans": 0,
+            "runtime_errors": 3,
+            "plans": 210,
+            "mean_trial_time_s": 9.1,
+            "llm_calls": 211,
+            "completion_tokens": 63619
+          },
+          "rep3": {
+            "success": 140,
+            "trials": 180,
+            "ci95_pct": [
+              71.16,
+              83.23
+            ],
+            "success_wall_strict": 124,
+            "per_task": {
+              "Tower": 19,
+              "Row": 27,
+              "Diagonal": 24,
+              "Box": 24,
+              "Swap": 30,
+              "Obstacle": 16
+            },
+            "obstacle_wall_contacts": 30,
+            "ast_rejected": 0,
+            "empty_plans": 0,
+            "runtime_errors": 6,
+            "plans": 210,
+            "mean_trial_time_s": 10.41,
+            "llm_calls": 210,
+            "completion_tokens": 63401
+          }
+        },
+        "stacking_thresholds": {
+          "trials": 270,
+          "paper (32 mm, 0.35 rad)": 202,
+          "strict (20 mm, 0.20 rad)": 137,
+          "very strict (10 mm, 0.10 rad)": 87
+        },
+        "mean": 140.67,
+        "sd": 1.15,
+        "mean_strict": 124,
+        "sd_strict": 0.0,
+        "pooled_pct": 78.15,
+        "pooled_ci95_pct": [
+          74.47,
+          81.43
+        ],
+        "pooled_strict_pct": 68.89,
+        "pooled_strict_ci95_pct": [
+          64.86,
+          72.65
+        ]
+      },
+      "searched_no_lift": {
+        "reps": {
+          "rep1": {
+            "success": 146,
+            "trials": 180,
+            "ci95_pct": [
+              74.77,
+              86.16
+            ],
+            "success_wall_strict": 126,
+            "per_task": {
+              "Tower": 23,
+              "Row": 27,
+              "Diagonal": 22,
+              "Box": 24,
+              "Swap": 30,
+              "Obstacle": 20
+            },
+            "obstacle_wall_contacts": 30,
+            "ast_rejected": 0,
+            "empty_plans": 0,
+            "runtime_errors": 6,
+            "plans": 210,
+            "mean_trial_time_s": 10.04,
+            "llm_calls": 210,
+            "completion_tokens": 63569
+          },
+          "rep2": {
+            "success": 140,
+            "trials": 180,
+            "ci95_pct": [
+              71.16,
+              83.23
+            ],
+            "success_wall_strict": 126,
+            "per_task": {
+              "Tower": 23,
+              "Row": 27,
+              "Diagonal": 23,
+              "Box": 22,
+              "Swap": 30,
+              "Obstacle": 15
+            },
+            "obstacle_wall_contacts": 29,
+            "ast_rejected": 0,
+            "empty_plans": 0,
+            "runtime_errors": 8,
+            "plans": 210,
+            "mean_trial_time_s": 9.44,
+            "llm_calls": 210,
+            "completion_tokens": 63564
+          },
+          "rep3": {
+            "success": 143,
+            "trials": 180,
+            "ci95_pct": [
+              72.96,
+              84.7
+            ],
+            "success_wall_strict": 126,
+            "per_task": {
+              "Tower": 23,
+              "Row": 27,
+              "Diagonal": 21,
+              "Box": 24,
+              "Swap": 30,
+              "Obstacle": 18
+            },
+            "obstacle_wall_contacts": 29,
+            "ast_rejected": 0,
+            "empty_plans": 0,
+            "runtime_errors": 6,
+            "plans": 210,
+            "mean_trial_time_s": 10.0,
+            "llm_calls": 210,
+            "completion_tokens": 62366
+          }
+        },
+        "stacking_thresholds": {
+          "trials": 270,
+          "paper (32 mm, 0.35 rad)": 212,
+          "strict (20 mm, 0.20 rad)": 141,
+          "very strict (10 mm, 0.10 rad)": 93
+        },
+        "mean": 143,
+        "sd": 3.0,
+        "mean_strict": 126,
+        "sd_strict": 0.0,
+        "pooled_pct": 79.44,
+        "pooled_ci95_pct": [
+          75.83,
+          82.64
+        ],
+        "pooled_strict_pct": 70.0,
+        "pooled_strict_ci95_pct": [
+          66.0,
+          73.71
+        ]
+      },
+      "oracle_searched_no_lift": {
+        "reps": {
+          "rep1": {
+            "success": 156,
+            "trials": 180,
+            "ci95_pct": [
+              80.93,
+              90.87
+            ],
+            "success_wall_strict": 155,
+            "per_task": {
+              "Tower": 20,
+              "Row": 27,
+              "Diagonal": 25,
+              "Box": 25,
+              "Swap": 29,
+              "Obstacle": 30
+            },
+            "obstacle_wall_contacts": 1,
+            "ast_rejected": 0,
+            "empty_plans": 0,
+            "runtime_errors": 4,
+            "plans": 210,
+            "mean_trial_time_s": 9.79,
+            "llm_calls": 210,
+            "completion_tokens": 62205
+          },
+          "rep2": {
+            "success": 156,
+            "trials": 180,
+            "ci95_pct": [
+              80.93,
+              90.87
+            ],
+            "success_wall_strict": 154,
+            "per_task": {
+              "Tower": 19,
+              "Row": 27,
+              "Diagonal": 23,
+              "Box": 27,
+              "Swap": 30,
+              "Obstacle": 30
+            },
+            "obstacle_wall_contacts": 2,
+            "ast_rejected": 0,
+            "empty_plans": 0,
+            "runtime_errors": 5,
+            "plans": 210,
+            "mean_trial_time_s": 9.52,
+            "llm_calls": 211,
+            "completion_tokens": 63487
+          },
+          "rep3": {
+            "success": 154,
+            "trials": 180,
+            "ci95_pct": [
+              79.68,
+              89.95
+            ],
+            "success_wall_strict": 153,
+            "per_task": {
+              "Tower": 20,
+              "Row": 26,
+              "Diagonal": 21,
+              "Box": 27,
+              "Swap": 30,
+              "Obstacle": 30
+            },
+            "obstacle_wall_contacts": 1,
+            "ast_rejected": 2,
+            "empty_plans": 0,
+            "runtime_errors": 4,
+            "plans": 210,
+            "mean_trial_time_s": 9.82,
+            "llm_calls": 210,
+            "completion_tokens": 62059
+          }
+        },
+        "stacking_thresholds": {
+          "trials": 270,
+          "paper (32 mm, 0.35 rad)": 238,
+          "strict (20 mm, 0.20 rad)": 200,
+          "very strict (10 mm, 0.10 rad)": 155
+        },
+        "mean": 155.33,
+        "sd": 1.15,
+        "mean_strict": 154,
+        "sd_strict": 1.0,
+        "pooled_pct": 86.3,
+        "pooled_ci95_pct": [
+          83.14,
+          88.94
+        ],
+        "pooled_strict_pct": 85.56,
+        "pooled_strict_ci95_pct": [
+          82.34,
+          88.27
+        ]
+      }
+    },
+    "e7_sensitivity": {
+      "four_cameras_lowfric": {
+        "reps": {
+          "rep1": {
+            "success": 93,
+            "trials": 180,
+            "ci95_pct": [
+              44.41,
+              58.86
+            ],
+            "success_wall_strict": 91,
+            "per_task": {
+              "Tower": 6,
+              "Row": 4,
+              "Diagonal": 17,
+              "Box": 14,
+              "Swap": 23,
+              "Obstacle": 29
+            },
+            "obstacle_wall_contacts": 2,
+            "ast_rejected": 0,
+            "empty_plans": 0,
+            "runtime_errors": 6,
+            "plans": 180,
+            "mean_trial_time_s": 10.55,
+            "llm_calls": 180,
+            "completion_tokens": 90260
+          }
+        },
+        "stacking_thresholds": {
+          "trials": 90,
+          "paper (32 mm, 0.35 rad)": 58,
+          "strict (20 mm, 0.20 rad)": 56,
+          "very strict (10 mm, 0.10 rad)": 51
+        },
+        "mean": 93,
+        "sd": 0.0,
+        "mean_strict": 91,
+        "sd_strict": 0.0,
+        "pooled_pct": 51.67,
+        "pooled_ci95_pct": [
+          44.41,
+          58.86
+        ],
+        "pooled_strict_pct": 50.56,
+        "pooled_strict_ci95_pct": [
+          43.32,
+          57.77
+        ]
+      },
+      "roboteach_lowfric": {
+        "reps": {
+          "rep1": {
+            "success": 165,
+            "trials": 180,
+            "ci95_pct": [
+              86.71,
+              94.89
+            ],
+            "success_wall_strict": 165,
+            "per_task": {
+              "Tower": 29,
+              "Row": 27,
+              "Diagonal": 23,
+              "Box": 26,
+              "Swap": 30,
+              "Obstacle": 30
+            },
+            "obstacle_wall_contacts": 0,
+            "ast_rejected": 0,
+            "empty_plans": 0,
+            "runtime_errors": 4,
+            "plans": 210,
+            "mean_trial_time_s": 12.65,
+            "llm_calls": 211,
+            "completion_tokens": 65212
+          }
+        },
+        "stacking_thresholds": {
+          "trials": 90,
+          "paper (32 mm, 0.35 rad)": 89,
+          "strict (20 mm, 0.20 rad)": 86,
+          "very strict (10 mm, 0.10 rad)": 69
+        },
+        "mean": 165,
+        "sd": 0.0,
+        "mean_strict": 165,
+        "sd_strict": 0.0,
+        "pooled_pct": 91.67,
+        "pooled_ci95_pct": [
+          86.71,
+          94.89
+        ],
+        "pooled_strict_pct": 91.67,
+        "pooled_strict_ci95_pct": [
+          86.71,
+          94.89
+        ]
+      }
+    },
+    "e7b_sensitivity_rule": {
+      "rule_planner_lowfric": {
+        "reps": {
+          "rep1": {
+            "success": 169,
+            "trials": 180,
+            "ci95_pct": [
+              89.39,
+              96.55
+            ],
+            "success_wall_strict": 169,
+            "per_task": {
+              "Tower": 29,
+              "Row": 26,
+              "Diagonal": 24,
+              "Box": 30,
+              "Swap": 30,
+              "Obstacle": 30
+            },
+            "obstacle_wall_contacts": 0,
+            "ast_rejected": 0,
+            "empty_plans": 0,
+            "runtime_errors": 2,
+            "plans": 210,
+            "mean_trial_time_s": 8.49,
+            "llm_calls": 0,
+            "completion_tokens": 0
+          }
+        },
+        "stacking_thresholds": {
+          "trials": 90,
+          "paper (32 mm, 0.35 rad)": 89,
+          "strict (20 mm, 0.20 rad)": 89,
+          "very strict (10 mm, 0.10 rad)": 79
+        },
+        "mean": 169,
+        "sd": 0.0,
+        "mean_strict": 169,
+        "sd_strict": 0.0,
+        "pooled_pct": 93.89,
+        "pooled_ci95_pct": [
+          89.39,
+          96.55
+        ],
+        "pooled_strict_pct": 93.89,
+        "pooled_strict_ci95_pct": [
+          89.39,
+          96.55
+        ]
+      },
+      "rule_planner_nominal": {
+        "reps": {
+          "rep1": {
+            "success": 157,
+            "trials": 180,
+            "ci95_pct": [
+              81.56,
+              91.33
+            ],
+            "success_wall_strict": 157,
+            "per_task": {
+              "Tower": 18,
+              "Row": 27,
+              "Diagonal": 22,
+              "Box": 30,
+              "Swap": 30,
+              "Obstacle": 30
+            },
+            "obstacle_wall_contacts": 0,
+            "ast_rejected": 0,
+            "empty_plans": 0,
+            "runtime_errors": 3,
+            "plans": 210,
+            "mean_trial_time_s": 11.53,
+            "llm_calls": 0,
+            "completion_tokens": 0
+          }
+        },
+        "stacking_thresholds": {
+          "trials": 90,
+          "paper (32 mm, 0.35 rad)": 78,
+          "strict (20 mm, 0.20 rad)": 70,
+          "very strict (10 mm, 0.10 rad)": 45
+        },
+        "mean": 157,
+        "sd": 0.0,
+        "mean_strict": 157,
+        "sd_strict": 0.0,
+        "pooled_pct": 87.22,
+        "pooled_ci95_pct": [
+          81.56,
+          91.33
+        ],
+        "pooled_strict_pct": 87.22,
+        "pooled_strict_ci95_pct": [
+          81.56,
+          91.33
+        ]
+      }
+    },
+    "e8_judge_audit": {}
   },
-  "paired_tests": {}
+  "paired_tests": {
+    "roboteach vs e1_repetitions/single_camera [rep1]": {
+      "n_matched": 180,
+      "b_only_a": 89,
+      "c_only_b": 9,
+      "p_value": 1.10187438523874e-17,
+      "p_holm": 3.85656034833559e-16
+    },
+    "roboteach vs e1_repetitions/single_camera [rep2]": {
+      "n_matched": 180,
+      "b_only_a": 90,
+      "c_only_b": 7,
+      "p_value": 1.754739194853469e-19,
+      "p_holm": 6.3170611014724885e-18
+    },
+    "roboteach vs e1_repetitions/single_camera [rep3]": {
+      "n_matched": 180,
+      "b_only_a": 96,
+      "c_only_b": 8,
+      "p_value": 2.765282829763092e-20,
+      "p_holm": 1.023154647012344e-18
+    },
+    "roboteach vs e1_repetitions/four_cameras [rep1]": {
+      "n_matched": 180,
+      "b_only_a": 63,
+      "c_only_b": 7,
+      "p_value": 2.2750760151658833e-12,
+      "p_holm": 6.82522804549765e-11
+    },
+    "roboteach vs e1_repetitions/four_cameras [rep2]": {
+      "n_matched": 180,
+      "b_only_a": 75,
+      "c_only_b": 7,
+      "p_value": 1.7292396771428031e-15,
+      "p_holm": 5.87941490228553e-14
+    },
+    "roboteach vs e1_repetitions/four_cameras [rep3]": {
+      "n_matched": 180,
+      "b_only_a": 62,
+      "c_only_b": 9,
+      "p_value": 7.335319390745429e-11,
+      "p_holm": 2.1272426233161744e-09
+    },
+    "roboteach vs e1_repetitions/roboteach_default [rep1]": {
+      "n_matched": 180,
+      "b_only_a": 12,
+      "c_only_b": 9,
+      "p_value": 0.6636238098144531,
+      "p_holm": 1.0
+    },
+    "roboteach vs e1_repetitions/roboteach_default [rep2]": {
+      "n_matched": 180,
+      "b_only_a": 7,
+      "c_only_b": 7,
+      "p_value": 1.0,
+      "p_holm": 1.0
+    },
+    "roboteach vs e1_repetitions/roboteach_default [rep3]": {
+      "n_matched": 180,
+      "b_only_a": 11,
+      "c_only_b": 11,
+      "p_value": 1.0,
+      "p_holm": 1.0
+    },
+    "roboteach vs e2_w2_decomposition/a_paraphrase [rep1]": {
+      "n_matched": 180,
+      "b_only_a": 57,
+      "c_only_b": 8,
+      "p_value": 3.1632431884368734e-10,
+      "p_holm": 8.857080927623245e-09
+    },
+    "roboteach vs e2_w2_decomposition/b_paraphrase_lift_priors [rep1]": {
+      "n_matched": 180,
+      "b_only_a": 62,
+      "c_only_b": 12,
+      "p_value": 2.8555486161534817e-09,
+      "p_holm": 7.7099812636144e-08
+    },
+    "roboteach vs e2_w2_decomposition/c_plus_learned_rules [rep1]": {
+      "n_matched": 180,
+      "b_only_a": 80,
+      "c_only_b": 10,
+      "p_value": 1.0521598690598086e-14,
+      "p_holm": 3.4721275678973683e-13
+    },
+    "roboteach vs e3_fair_baseline/four_cameras_conditions [rep1]": {
+      "n_matched": 180,
+      "b_only_a": 46,
+      "c_only_b": 11,
+      "p_value": 3.3118847623803127e-06,
+      "p_holm": 8.610900382188813e-05
+    },
+    "roboteach vs e3_fair_baseline/four_cameras_conditions_lift [rep1]": {
+      "n_matched": 180,
+      "b_only_a": 46,
+      "c_only_b": 12,
+      "p_value": 8.219663963332513e-06,
+      "p_holm": 0.00020549159908331283
+    },
+    "roboteach vs e4_rule_planner/rule_planner [rep1]": {
+      "n_matched": 180,
+      "b_only_a": 6,
+      "c_only_b": 16,
+      "p_value": 0.052478790283203125,
+      "p_holm": 0.9970970153808594
+    },
+    "roboteach vs e4_rule_planner/rule_planner_dr [rep1]": {
+      "n_matched": 180,
+      "b_only_a": 18,
+      "c_only_b": 21,
+      "p_value": 0.7492586247608415,
+      "p_holm": 1.0
+    },
+    "roboteach vs e4_rule_planner/rule_planner_no_lift [rep1]": {
+      "n_matched": 180,
+      "b_only_a": 43,
+      "c_only_b": 20,
+      "p_value": 0.005152397042092063,
+      "p_holm": 0.11850513196811745
+    },
+    "roboteach vs e5_verbal_embedding/verbal_embedding [rep1]": {
+      "n_matched": 180,
+      "b_only_a": 65,
+      "c_only_b": 7,
+      "p_value": 6.9644370929921e-13,
+      "p_holm": 2.228619869757472e-11
+    },
+    "roboteach vs e6_calibration_v2/default_no_lift [rep1]": {
+      "n_matched": 180,
+      "b_only_a": 26,
+      "c_only_b": 17,
+      "p_value": 0.2220528201560228,
+      "p_holm": 1.0
+    },
+    "roboteach vs e6_calibration_v2/default_no_lift [rep2]": {
+      "n_matched": 180,
+      "b_only_a": 26,
+      "c_only_b": 12,
+      "p_value": 0.03355243967962451,
+      "p_holm": 0.7046012332721148
+    },
+    "roboteach vs e6_calibration_v2/default_no_lift [rep3]": {
+      "n_matched": 180,
+      "b_only_a": 24,
+      "c_only_b": 12,
+      "p_value": 0.06524533522315323,
+      "p_holm": 1.0
+    },
+    "roboteach vs e6_calibration_v2/searched_no_lift [rep1]": {
+      "n_matched": 180,
+      "b_only_a": 24,
+      "c_only_b": 19,
+      "p_value": 0.542384011856484,
+      "p_holm": 1.0
+    },
+    "roboteach vs e6_calibration_v2/searched_no_lift [rep2]": {
+      "n_matched": 180,
+      "b_only_a": 27,
+      "c_only_b": 13,
+      "p_value": 0.03847730828420026,
+      "p_holm": 0.7695461656840052
+    },
+    "roboteach vs e6_calibration_v2/searched_no_lift [rep3]": {
+      "n_matched": 180,
+      "b_only_a": 22,
+      "c_only_b": 13,
+      "p_value": 0.17546524899080396,
+      "p_holm": 1.0
+    },
+    "roboteach vs e6_calibration_v2/oracle_searched_no_lift [rep1]": {
+      "n_matched": 180,
+      "b_only_a": 11,
+      "c_only_b": 16,
+      "p_value": 0.44206833839416504,
+      "p_holm": 1.0
+    },
+    "roboteach vs e6_calibration_v2/oracle_searched_no_lift [rep2]": {
+      "n_matched": 180,
+      "b_only_a": 10,
+      "c_only_b": 12,
+      "p_value": 0.8318119049072266,
+      "p_holm": 1.0
+    },
+    "roboteach vs e6_calibration_v2/oracle_searched_no_lift [rep3]": {
+      "n_matched": 180,
+      "b_only_a": 11,
+      "c_only_b": 13,
+      "p_value": 0.8388197422027588,
+      "p_holm": 1.0
+    },
+    "roboteach vs e7_sensitivity/four_cameras_lowfric [rep1]": {
+      "n_matched": 180,
+      "b_only_a": 66,
+      "c_only_b": 8,
+      "p_value": 1.8077410513282367e-12,
+      "p_holm": 5.603997259117534e-11
+    },
+    "roboteach vs e7_sensitivity/roboteach_lowfric [rep1]": {
+      "n_matched": 180,
+      "b_only_a": 9,
+      "c_only_b": 23,
+      "p_value": 0.020061607006937265,
+      "p_holm": 0.44135535415261984
+    },
+    "roboteach vs e7b_sensitivity_rule/rule_planner_lowfric [rep1]": {
+      "n_matched": 180,
+      "b_only_a": 7,
+      "c_only_b": 25,
+      "p_value": 0.0021024015732109547,
+      "p_holm": 0.05045763775706291
+    },
+    "roboteach vs e7b_sensitivity_rule/rule_planner_nominal [rep1]": {
+      "n_matched": 180,
+      "b_only_a": 9,
+      "c_only_b": 15,
+      "p_value": 0.30745625495910645,
+      "p_holm": 1.0
+    },
+    "e6_calibration_v2/searched_no_lift vs e6_calibration_v2/default_no_lift [rep1]": {
+      "n_matched": 180,
+      "b_only_a": 20,
+      "c_only_b": 16,
+      "p_value": 0.617719317029696,
+      "p_holm": 1.0
+    },
+    "e6_calibration_v2/searched_no_lift vs e6_calibration_v2/default_no_lift [rep2]": {
+      "n_matched": 180,
+      "b_only_a": 18,
+      "c_only_b": 18,
+      "p_value": 1.0,
+      "p_holm": 1.0
+    },
+    "e6_calibration_v2/searched_no_lift vs e6_calibration_v2/default_no_lift [rep3]": {
+      "n_matched": 180,
+      "b_only_a": 18,
+      "c_only_b": 15,
+      "p_value": 0.7283324808813632,
+      "p_holm": 1.0
+    },
+    "e1_repetitions/roboteach vs e1_repetitions/roboteach_default [rep1]": {
+      "n_matched": 180,
+      "b_only_a": 12,
+      "c_only_b": 9,
+      "p_value": 0.6636238098144531,
+      "p_holm": 1.0
+    },
+    "e1_repetitions/roboteach vs e1_repetitions/roboteach_default [rep2]": {
+      "n_matched": 180,
+      "b_only_a": 7,
+      "c_only_b": 7,
+      "p_value": 1.0,
+      "p_holm": 1.0
+    },
+    "e1_repetitions/roboteach vs e1_repetitions/roboteach_default [rep3]": {
+      "n_matched": 180,
+      "b_only_a": 11,
+      "c_only_b": 11,
+      "p_value": 1.0,
+      "p_holm": 1.0
+    }
+  }
 }

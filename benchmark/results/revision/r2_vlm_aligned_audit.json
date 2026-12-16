@@ -1,0 +1,4928 @@
+{
+  "protocol": {
+    "purpose": "M7/D.5: Oracle-aligned thresholds on 120 scenes (gpt-4.1, gpt-6-luna, perceived_3d_geom) + stratified 60 scenes on cross-provider open-weight Groq qwen/qwen3.8-27b.",
+    "seeds": "7000 + 100*t_idx + k (+50 for roboteach)"
+  },
+  "records": [
+    {
+      "task": "T1_STACK_ORDERED",
+      "arm": "four_cameras",
+      "seed": 7000,
+      "oracle_success": false,
+      "oracle_code": "F_XY_ALIGN",
+      "perceived_3d_geom": {
+        "success": false,
+        "code": "F_XY_ALIGN",
+        "reason": "dz=0.000"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": false,
+          "code": "F_ORDER",
+          "error": false,
+          "latency_s": 3.8
+        },
+        "gpt-4.1|image_only": {
+          "success": false,
+          "code": "F_ORDER",
+          "error": false,
+          "latency_s": 3.32
+        },
+        "gpt-6-luna|with_positions": {
+          "success": false,
+          "code": "F_XY_ALIGN",
+          "error": false,
+          "latency_s": 4.98
+        },
+        "gpt-6-luna|image_only": {
+          "success": false,
+          "code": "F_XY_ALIGN",
+          "error": false,
+          "latency_s": 4.61
+        },
+        "qwen/qwen3.8-27b|with_positions": {
+          "success": false,
+          "code": "F_XY_ALIGN",
+          "error": false,
+          "latency_s": 2.34
+        }
+      }
+    },
+    {
+      "task": "T1_STACK_ORDERED",
+      "arm": "four_cameras",
+      "seed": 7001,
+      "oracle_success": true,
+      "oracle_code": "None",
+      "perceived_3d_geom": {
+        "success": false,
+        "code": "F_XY_ALIGN",
+        "reason": "xy=0.035"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 5.03
+        },
+        "gpt-4.1|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 3.22
+        },
+        "gpt-6-luna|with_positions": {
+          "success": false,
+          "code": "F_XY_ALIGN",
+          "error": false,
+          "latency_s": 3.76
+        },
+        "gpt-6-luna|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 3.97
+        },
+        "qwen/qwen3.8-27b|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 8.29
+        }
+      }
+    },
+    {
+      "task": "T1_STACK_ORDERED",
+      "arm": "four_cameras",
+      "seed": 7002,
+      "oracle_success": false,
+      "oracle_code": "F_XY_ALIGN",
+      "perceived_3d_geom": {
+        "success": false,
+        "code": "F_Z_DROP",
+        "reason": "dz=0.034"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": false,
+          "code": "F_ORDER",
+          "error": false,
+          "latency_s": 4.86
+        },
+        "gpt-4.1|image_only": {
+          "success": false,
+          "code": "F_CONTAINER_RIM",
+          "error": false,
+          "latency_s": 4.04
+        },
+        "gpt-6-luna|with_positions": {
+          "success": false,
+          "code": "F_ORDER",
+          "error": false,
+          "latency_s": 4.44
+        },
+        "gpt-6-luna|image_only": {
+          "success": false,
+          "code": "F_XY_ALIGN",
+          "error": false,
+          "latency_s": 5.47
+        },
+        "qwen/qwen3.8-27b|with_positions": {
+          "success": false,
+          "code": "F_ORDER",
+          "error": false,
+          "latency_s": 30.99
+        }
+      }
+    },
+    {
+      "task": "T1_STACK_ORDERED",
+      "arm": "four_cameras",
+      "seed": 7003,
+      "oracle_success": false,
+      "oracle_code": "F_XY_ALIGN",
+      "perceived_3d_geom": {
+        "success": false,
+        "code": "F_Z_DROP",
+        "reason": "dz=0.000"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": false,
+          "code": "F_ORDER",
+          "error": false,
+          "latency_s": 5.9
+        },
+        "gpt-4.1|image_only": {
+          "success": false,
+          "code": "F_ORDER",
+          "error": false,
+          "latency_s": 4.74
+        },
+        "gpt-6-luna|with_positions": {
+          "success": false,
+          "code": "F_XY_ALIGN",
+          "error": false,
+          "latency_s": 4.83
+        },
+        "gpt-6-luna|image_only": {
+          "success": false,
+          "code": "F_ORDER",
+          "error": false,
+          "latency_s": 6.58
+        },
+        "qwen/qwen3.8-27b|with_positions": {
+          "success": false,
+          "code": "F_ORDER",
+          "error": false,
+          "latency_s": 30.85
+        }
+      }
+    },
+    {
+      "task": "T1_STACK_ORDERED",
+      "arm": "four_cameras",
+      "seed": 7004,
+      "oracle_success": false,
+      "oracle_code": "F_XY_ALIGN",
+      "perceived_3d_geom": {
+        "success": false,
+        "code": "F_XY_ALIGN",
+        "reason": "dz=0.000"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": false,
+          "code": "F_ORDER",
+          "error": false,
+          "latency_s": 2.85
+        },
+        "gpt-4.1|image_only": {
+          "success": false,
+          "code": "F_ORDER",
+          "error": false,
+          "latency_s": 3.53
+        },
+        "gpt-6-luna|with_positions": {
+          "success": false,
+          "code": "F_Z_DROP",
+          "error": false,
+          "latency_s": 6.06
+        },
+        "gpt-6-luna|image_only": {
+          "success": false,
+          "code": "F_ORDER",
+          "error": false,
+          "latency_s": 5.31
+        },
+        "qwen/qwen3.8-27b|with_positions": {
+          "success": false,
+          "code": "F_XY_ALIGN",
+          "error": false,
+          "latency_s": 31.63
+        }
+      }
+    },
+    {
+      "task": "T1_STACK_ORDERED",
+      "arm": "four_cameras",
+      "seed": 7005,
+      "oracle_success": false,
+      "oracle_code": "F_XY_ALIGN",
+      "perceived_3d_geom": {
+        "success": false,
+        "code": "F_XY_ALIGN",
+        "reason": "xy=0.035"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": false,
+          "code": "F_ORDER",
+          "error": false,
+          "latency_s": 5.96
+        },
+        "gpt-4.1|image_only": {
+          "success": false,
+          "code": "F_ORDER",
+          "error": false,
+          "latency_s": 3.8
+        },
+        "gpt-6-luna|with_positions": {
+          "success": false,
+          "code": "F_Z_DROP",
+          "error": false,
+          "latency_s": 5.25
+        },
+        "gpt-6-luna|image_only": {
+          "success": false,
+          "code": "F_ORDER",
+          "error": false,
+          "latency_s": 4.89
+        }
+      }
+    },
+    {
+      "task": "T1_STACK_ORDERED",
+      "arm": "four_cameras",
+      "seed": 7006,
+      "oracle_success": false,
+      "oracle_code": "F_XY_ALIGN",
+      "perceived_3d_geom": {
+        "success": false,
+        "code": "F_XY_ALIGN",
+        "reason": "dz=0.000"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": false,
+          "code": "F_ORDER",
+          "error": false,
+          "latency_s": 3.86
+        },
+        "gpt-4.1|image_only": {
+          "success": false,
+          "code": "F_ORDER",
+          "error": false,
+          "latency_s": 2.76
+        },
+        "gpt-6-luna|with_positions": {
+          "success": false,
+          "code": "F_XY_ALIGN",
+          "error": false,
+          "latency_s": 4.05
+        },
+        "gpt-6-luna|image_only": {
+          "success": false,
+          "code": "F_XY_ALIGN",
+          "error": false,
+          "latency_s": 4.62
+        }
+      }
+    },
+    {
+      "task": "T1_STACK_ORDERED",
+      "arm": "four_cameras",
+      "seed": 7007,
+      "oracle_success": false,
+      "oracle_code": "F_Z_DROP",
+      "perceived_3d_geom": {
+        "success": false,
+        "code": "F_XY_ALIGN",
+        "reason": "xy=0.034"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": false,
+          "code": "F_ORDER",
+          "error": false,
+          "latency_s": 4.77
+        },
+        "gpt-4.1|image_only": {
+          "success": false,
+          "code": "F_ORDER",
+          "error": false,
+          "latency_s": 3.68
+        },
+        "gpt-6-luna|with_positions": {
+          "success": false,
+          "code": "F_XY_ALIGN",
+          "error": false,
+          "latency_s": 4.47
+        },
+        "gpt-6-luna|image_only": {
+          "success": false,
+          "code": "F_ORDER",
+          "error": false,
+          "latency_s": 5.1
+        }
+      }
+    },
+    {
+      "task": "T1_STACK_ORDERED",
+      "arm": "four_cameras",
+      "seed": 7008,
+      "oracle_success": false,
+      "oracle_code": "F_XY_ALIGN",
+      "perceived_3d_geom": {
+        "success": false,
+        "code": "F_XY_ALIGN",
+        "reason": "xy=0.047"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": false,
+          "code": "F_ORDER",
+          "error": false,
+          "latency_s": 5.57
+        },
+        "gpt-4.1|image_only": {
+          "success": false,
+          "code": "F_ORDER",
+          "error": false,
+          "latency_s": 2.62
+        },
+        "gpt-6-luna|with_positions": {
+          "success": false,
+          "code": "F_ORDER",
+          "error": false,
+          "latency_s": 7.09
+        },
+        "gpt-6-luna|image_only": {
+          "success": false,
+          "code": "F_XY_ALIGN",
+          "error": false,
+          "latency_s": 6.27
+        }
+      }
+    },
+    {
+      "task": "T1_STACK_ORDERED",
+      "arm": "four_cameras",
+      "seed": 7009,
+      "oracle_success": false,
+      "oracle_code": "F_XY_ALIGN",
+      "perceived_3d_geom": {
+        "success": false,
+        "code": "F_XY_ALIGN",
+        "reason": "dz=0.000"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": false,
+          "code": "F_ORDER",
+          "error": false,
+          "latency_s": 6.75
+        },
+        "gpt-4.1|image_only": {
+          "success": false,
+          "code": "F_ORDER",
+          "error": false,
+          "latency_s": 3.97
+        },
+        "gpt-6-luna|with_positions": {
+          "success": false,
+          "code": "F_XY_ALIGN",
+          "error": false,
+          "latency_s": 5.42
+        },
+        "gpt-6-luna|image_only": {
+          "success": false,
+          "code": "F_Z_DROP",
+          "error": false,
+          "latency_s": 5.67
+        }
+      }
+    },
+    {
+      "task": "T1_STACK_ORDERED",
+      "arm": "roboteach",
+      "seed": 7050,
+      "oracle_success": true,
+      "oracle_code": "None",
+      "perceived_3d_geom": {
+        "success": true,
+        "code": "None",
+        "reason": "perceived stack ok"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 4.04
+        },
+        "gpt-4.1|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 4.01
+        },
+        "gpt-6-luna|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 3.98
+        },
+        "gpt-6-luna|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 4.34
+        },
+        "qwen/qwen3.8-27b|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 30.65
+        }
+      }
+    },
+    {
+      "task": "T1_STACK_ORDERED",
+      "arm": "roboteach",
+      "seed": 7051,
+      "oracle_success": true,
+      "oracle_code": "None",
+      "perceived_3d_geom": {
+        "success": false,
+        "code": "F_XY_ALIGN",
+        "reason": "xy=0.038"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 4.71
+        },
+        "gpt-4.1|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 4.27
+        },
+        "gpt-6-luna|with_positions": {
+          "success": false,
+          "code": "F_XY_ALIGN",
+          "error": false,
+          "latency_s": 3.87
+        },
+        "gpt-6-luna|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 2.87
+        },
+        "qwen/qwen3.8-27b|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 30.57
+        }
+      }
+    },
+    {
+      "task": "T1_STACK_ORDERED",
+      "arm": "roboteach",
+      "seed": 7052,
+      "oracle_success": true,
+      "oracle_code": "None",
+      "perceived_3d_geom": {
+        "success": true,
+        "code": "None",
+        "reason": "perceived stack ok"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 5.06
+        },
+        "gpt-4.1|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 3.67
+        },
+        "gpt-6-luna|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 3.07
+        },
+        "gpt-6-luna|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 3.48
+        },
+        "qwen/qwen3.8-27b|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 30.71
+        }
+      }
+    },
+    {
+      "task": "T1_STACK_ORDERED",
+      "arm": "roboteach",
+      "seed": 7053,
+      "oracle_success": true,
+      "oracle_code": "None",
+      "perceived_3d_geom": {
+        "success": true,
+        "code": "None",
+        "reason": "perceived stack ok"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 5.91
+        },
+        "gpt-4.1|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 4.79
+        },
+        "gpt-6-luna|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 4.2
+        },
+        "gpt-6-luna|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 3.63
+        },
+        "qwen/qwen3.8-27b|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 31.48
+        }
+      }
+    },
+    {
+      "task": "T1_STACK_ORDERED",
+      "arm": "roboteach",
+      "seed": 7054,
+      "oracle_success": true,
+      "oracle_code": "None",
+      "perceived_3d_geom": {
+        "success": false,
+        "code": "F_XY_ALIGN",
+        "reason": "xy=0.034"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 3.54
+        },
+        "gpt-4.1|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 2.42
+        },
+        "gpt-6-luna|with_positions": {
+          "success": false,
+          "code": "F_XY_ALIGN",
+          "error": false,
+          "latency_s": 4.0
+        },
+        "gpt-6-luna|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 3.65
+        },
+        "qwen/qwen3.8-27b|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 32.26
+        }
+      }
+    },
+    {
+      "task": "T1_STACK_ORDERED",
+      "arm": "roboteach",
+      "seed": 7055,
+      "oracle_success": true,
+      "oracle_code": "None",
+      "perceived_3d_geom": {
+        "success": false,
+        "code": "F_XY_ALIGN",
+        "reason": "xy=0.035"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 4.69
+        },
+        "gpt-4.1|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 4.78
+        },
+        "gpt-6-luna|with_positions": {
+          "success": false,
+          "code": "F_XY_ALIGN",
+          "error": false,
+          "latency_s": 4.28
+        },
+        "gpt-6-luna|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 5.41
+        }
+      }
+    },
+    {
+      "task": "T1_STACK_ORDERED",
+      "arm": "roboteach",
+      "seed": 7056,
+      "oracle_success": true,
+      "oracle_code": "None",
+      "perceived_3d_geom": {
+        "success": true,
+        "code": "None",
+        "reason": "perceived stack ok"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 4.16
+        },
+        "gpt-4.1|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 4.71
+        },
+        "gpt-6-luna|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 3.52
+        },
+        "gpt-6-luna|image_only": {
+          "success": false,
+          "code": "F_COLLISION",
+          "error": false,
+          "latency_s": 2.87
+        }
+      }
+    },
+    {
+      "task": "T1_STACK_ORDERED",
+      "arm": "roboteach",
+      "seed": 7057,
+      "oracle_success": false,
+      "oracle_code": "F_Z_DROP",
+      "perceived_3d_geom": {
+        "success": false,
+        "code": "F_XY_ALIGN",
+        "reason": "xy=0.034"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 5.82
+        },
+        "gpt-4.1|image_only": {
+          "success": false,
+          "code": "F_ORDER",
+          "error": false,
+          "latency_s": 2.6
+        },
+        "gpt-6-luna|with_positions": {
+          "success": false,
+          "code": "F_XY_ALIGN",
+          "error": false,
+          "latency_s": 4.4
+        },
+        "gpt-6-luna|image_only": {
+          "success": false,
+          "code": "F_XY_ALIGN",
+          "error": false,
+          "latency_s": 7.28
+        }
+      }
+    },
+    {
+      "task": "T1_STACK_ORDERED",
+      "arm": "roboteach",
+      "seed": 7058,
+      "oracle_success": true,
+      "oracle_code": "None",
+      "perceived_3d_geom": {
+        "success": false,
+        "code": "F_XY_ALIGN",
+        "reason": "xy=0.045"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 5.99
+        },
+        "gpt-4.1|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 3.77
+        },
+        "gpt-6-luna|with_positions": {
+          "success": false,
+          "code": "F_XY_ALIGN",
+          "error": false,
+          "latency_s": 4.43
+        },
+        "gpt-6-luna|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 5.76
+        }
+      }
+    },
+    {
+      "task": "T1_STACK_ORDERED",
+      "arm": "roboteach",
+      "seed": 7059,
+      "oracle_success": false,
+      "oracle_code": "F_Z_DROP",
+      "perceived_3d_geom": {
+        "success": true,
+        "code": "None",
+        "reason": "perceived stack ok"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 4.24
+        },
+        "gpt-4.1|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 2.79
+        },
+        "gpt-6-luna|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 5.08
+        },
+        "gpt-6-luna|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 4.25
+        }
+      }
+    },
+    {
+      "task": "T2_ALIGN_ROW",
+      "arm": "four_cameras",
+      "seed": 7100,
+      "oracle_success": true,
+      "oracle_code": "None",
+      "perceived_3d_geom": {
+        "success": true,
+        "code": "None",
+        "reason": "perceived row ok"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 4.53
+        },
+        "gpt-4.1|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 3.43
+        },
+        "gpt-6-luna|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 2.97
+        },
+        "gpt-6-luna|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 4.82
+        },
+        "qwen/qwen3.8-27b|with_positions": {
+          "success": false,
+          "code": "F_XY_ALIGN",
+          "error": false,
+          "latency_s": 30.6
+        }
+      }
+    },
+    {
+      "task": "T2_ALIGN_ROW",
+      "arm": "four_cameras",
+      "seed": 7101,
+      "oracle_success": true,
+      "oracle_code": "None",
+      "perceived_3d_geom": {
+        "success": true,
+        "code": "None",
+        "reason": "perceived row ok"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": false,
+          "code": "F_XY_ALIGN",
+          "error": false,
+          "latency_s": 4.7
+        },
+        "gpt-4.1|image_only": {
+          "success": false,
+          "code": "F_XY_ALIGN",
+          "error": false,
+          "latency_s": 4.04
+        },
+        "gpt-6-luna|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 2.79
+        },
+        "gpt-6-luna|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 4.18
+        },
+        "qwen/qwen3.8-27b|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 30.81
+        }
+      }
+    },
+    {
+      "task": "T2_ALIGN_ROW",
+      "arm": "four_cameras",
+      "seed": 7102,
+      "oracle_success": false,
+      "oracle_code": "F_XY_ALIGN",
+      "perceived_3d_geom": {
+        "success": false,
+        "code": "F_XY_ALIGN",
+        "reason": "spread=0.054 gaps=[0.058, 0.049, 0.096]"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": false,
+          "code": "F_XY_ALIGN",
+          "error": false,
+          "latency_s": 5.51
+        },
+        "gpt-4.1|image_only": {
+          "success": false,
+          "code": "F_XY_ALIGN",
+          "error": false,
+          "latency_s": 5.67
+        },
+        "gpt-6-luna|with_positions": {
+          "success": false,
+          "code": "F_XY_ALIGN",
+          "error": false,
+          "latency_s": 4.16
+        },
+        "gpt-6-luna|image_only": {
+          "success": false,
+          "code": "F_XY_ALIGN",
+          "error": false,
+          "latency_s": 4.33
+        },
+        "qwen/qwen3.8-27b|with_positions": {
+          "success": false,
+          "code": "F_XY_ALIGN",
+          "error": false,
+          "latency_s": 31.63
+        }
+      }
+    },
+    {
+      "task": "T2_ALIGN_ROW",
+      "arm": "four_cameras",
+      "seed": 7103,
+      "oracle_success": false,
+      "oracle_code": "F_XY_ALIGN",
+      "perceived_3d_geom": {
+        "success": false,
+        "code": "F_XY_ALIGN",
+        "reason": "spread=0.011 gaps=[0.058, 0.062, 0.113]"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": false,
+          "code": "F_XY_ALIGN",
+          "error": false,
+          "latency_s": 2.99
+        },
+        "gpt-4.1|image_only": {
+          "success": false,
+          "code": "F_XY_ALIGN",
+          "error": false,
+          "latency_s": 2.3
+        },
+        "gpt-6-luna|with_positions": {
+          "success": false,
+          "code": "F_XY_ALIGN",
+          "error": false,
+          "latency_s": 3.91
+        },
+        "gpt-6-luna|image_only": {
+          "success": false,
+          "code": "F_XY_ALIGN",
+          "error": false,
+          "latency_s": 3.98
+        },
+        "qwen/qwen3.8-27b|with_positions": {
+          "success": false,
+          "code": "F_XY_ALIGN",
+          "error": false,
+          "latency_s": 33.29
+        }
+      }
+    },
+    {
+      "task": "T2_ALIGN_ROW",
+      "arm": "four_cameras",
+      "seed": 7104,
+      "oracle_success": true,
+      "oracle_code": "None",
+      "perceived_3d_geom": {
+        "success": true,
+        "code": "None",
+        "reason": "perceived row ok"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 7.08
+        },
+        "gpt-4.1|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 3.73
+        },
+        "gpt-6-luna|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 3.45
+        },
+        "gpt-6-luna|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 4.06
+        },
+        "qwen/qwen3.8-27b|with_positions": {
+          "success": false,
+          "code": "F_XY_ALIGN",
+          "error": false,
+          "latency_s": 30.54
+        }
+      }
+    },
+    {
+      "task": "T2_ALIGN_ROW",
+      "arm": "four_cameras",
+      "seed": 7105,
+      "oracle_success": false,
+      "oracle_code": "F_XY_ALIGN",
+      "perceived_3d_geom": {
+        "success": false,
+        "code": "F_XY_ALIGN",
+        "reason": "spread=0.013 gaps=[0.061, 0.061, 0.1]"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 5.13
+        },
+        "gpt-4.1|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 2.59
+        },
+        "gpt-6-luna|with_positions": {
+          "success": false,
+          "code": "F_XY_ALIGN",
+          "error": false,
+          "latency_s": 3.68
+        },
+        "gpt-6-luna|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 5.23
+        }
+      }
+    },
+    {
+      "task": "T2_ALIGN_ROW",
+      "arm": "four_cameras",
+      "seed": 7106,
+      "oracle_success": false,
+      "oracle_code": "F_XY_ALIGN",
+      "perceived_3d_geom": {
+        "success": false,
+        "code": "F_XY_ALIGN",
+        "reason": "spread=0.075 gaps=[0.131, 0.021, 0.061]"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": false,
+          "code": "F_XY_ALIGN",
+          "error": false,
+          "latency_s": 5.19
+        },
+        "gpt-4.1|image_only": {
+          "success": false,
+          "code": "F_XY_ALIGN",
+          "error": false,
+          "latency_s": 2.62
+        },
+        "gpt-6-luna|with_positions": {
+          "success": false,
+          "code": "F_XY_ALIGN",
+          "error": false,
+          "latency_s": 4.59
+        },
+        "gpt-6-luna|image_only": {
+          "success": false,
+          "code": "F_XY_ALIGN",
+          "error": false,
+          "latency_s": 3.8
+        }
+      }
+    },
+    {
+      "task": "T2_ALIGN_ROW",
+      "arm": "four_cameras",
+      "seed": 7107,
+      "oracle_success": false,
+      "oracle_code": "F_XY_ALIGN",
+      "perceived_3d_geom": {
+        "success": false,
+        "code": "F_XY_ALIGN",
+        "reason": "spread=0.132 gaps=[0.124, 0.014, 0.066]"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": false,
+          "code": "F_XY_ALIGN",
+          "error": false,
+          "latency_s": 4.72
+        },
+        "gpt-4.1|image_only": {
+          "success": false,
+          "code": "F_XY_ALIGN",
+          "error": false,
+          "latency_s": 3.46
+        },
+        "gpt-6-luna|with_positions": {
+          "success": false,
+          "code": "F_XY_ALIGN",
+          "error": false,
+          "latency_s": 4.3
+        },
+        "gpt-6-luna|image_only": {
+          "success": false,
+          "code": "F_XY_ALIGN",
+          "error": false,
+          "latency_s": 4.45
+        }
+      }
+    },
+    {
+      "task": "T2_ALIGN_ROW",
+      "arm": "four_cameras",
+      "seed": 7108,
+      "oracle_success": true,
+      "oracle_code": "None",
+      "perceived_3d_geom": {
+        "success": true,
+        "code": "None",
+        "reason": "perceived row ok"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 3.92
+        },
+        "gpt-4.1|image_only": {
+          "success": false,
+          "code": "F_XY_ALIGN",
+          "error": false,
+          "latency_s": 2.45
+        },
+        "gpt-6-luna|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 4.13
+        },
+        "gpt-6-luna|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 5.68
+        }
+      }
+    },
+    {
+      "task": "T2_ALIGN_ROW",
+      "arm": "four_cameras",
+      "seed": 7109,
+      "oracle_success": false,
+      "oracle_code": "F_XY_ALIGN",
+      "perceived_3d_geom": {
+        "success": false,
+        "code": "F_XY_ALIGN",
+        "reason": "spread=0.005 gaps=[0.065, 0.108, 0.052]"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 3.43
+        },
+        "gpt-4.1|image_only": {
+          "success": false,
+          "code": "F_XY_ALIGN",
+          "error": false,
+          "latency_s": 3.64
+        },
+        "gpt-6-luna|with_positions": {
+          "success": false,
+          "code": "F_XY_ALIGN",
+          "error": false,
+          "latency_s": 4.38
+        },
+        "gpt-6-luna|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 7.36
+        }
+      }
+    },
+    {
+      "task": "T2_ALIGN_ROW",
+      "arm": "roboteach",
+      "seed": 7150,
+      "oracle_success": true,
+      "oracle_code": "None",
+      "perceived_3d_geom": {
+        "success": true,
+        "code": "None",
+        "reason": "perceived row ok"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 3.75
+        },
+        "gpt-4.1|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 3.56
+        },
+        "gpt-6-luna|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 4.93
+        },
+        "gpt-6-luna|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 7.11
+        },
+        "qwen/qwen3.8-27b|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 31.78
+        }
+      }
+    },
+    {
+      "task": "T2_ALIGN_ROW",
+      "arm": "roboteach",
+      "seed": 7151,
+      "oracle_success": true,
+      "oracle_code": "None",
+      "perceived_3d_geom": {
+        "success": true,
+        "code": "None",
+        "reason": "perceived row ok"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 5.2
+        },
+        "gpt-4.1|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 2.35
+        },
+        "gpt-6-luna|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 3.36
+        },
+        "gpt-6-luna|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 3.87
+        },
+        "qwen/qwen3.8-27b|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 32.73
+        }
+      }
+    },
+    {
+      "task": "T2_ALIGN_ROW",
+      "arm": "roboteach",
+      "seed": 7152,
+      "oracle_success": true,
+      "oracle_code": "None",
+      "perceived_3d_geom": {
+        "success": true,
+        "code": "None",
+        "reason": "perceived row ok"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 6.45
+        },
+        "gpt-4.1|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 3.96
+        },
+        "gpt-6-luna|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 3.27
+        },
+        "gpt-6-luna|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 4.63
+        },
+        "qwen/qwen3.8-27b|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 30.66
+        }
+      }
+    },
+    {
+      "task": "T2_ALIGN_ROW",
+      "arm": "roboteach",
+      "seed": 7153,
+      "oracle_success": true,
+      "oracle_code": "None",
+      "perceived_3d_geom": {
+        "success": true,
+        "code": "None",
+        "reason": "perceived row ok"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 5.18
+        },
+        "gpt-4.1|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 3.69
+        },
+        "gpt-6-luna|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 3.68
+        },
+        "gpt-6-luna|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 3.36
+        },
+        "qwen/qwen3.8-27b|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 31.16
+        }
+      }
+    },
+    {
+      "task": "T2_ALIGN_ROW",
+      "arm": "roboteach",
+      "seed": 7154,
+      "oracle_success": true,
+      "oracle_code": "None",
+      "perceived_3d_geom": {
+        "success": true,
+        "code": "None",
+        "reason": "perceived row ok"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 3.42
+        },
+        "gpt-4.1|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 3.9
+        },
+        "gpt-6-luna|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 3.61
+        },
+        "gpt-6-luna|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 4.77
+        },
+        "qwen/qwen3.8-27b|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 31.58
+        }
+      }
+    },
+    {
+      "task": "T2_ALIGN_ROW",
+      "arm": "roboteach",
+      "seed": 7155,
+      "oracle_success": true,
+      "oracle_code": "None",
+      "perceived_3d_geom": {
+        "success": true,
+        "code": "None",
+        "reason": "perceived row ok"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 5.63
+        },
+        "gpt-4.1|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 3.06
+        },
+        "gpt-6-luna|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 3.7
+        },
+        "gpt-6-luna|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 4.27
+        }
+      }
+    },
+    {
+      "task": "T2_ALIGN_ROW",
+      "arm": "roboteach",
+      "seed": 7156,
+      "oracle_success": true,
+      "oracle_code": "None",
+      "perceived_3d_geom": {
+        "success": true,
+        "code": "None",
+        "reason": "perceived row ok"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 5.49
+        },
+        "gpt-4.1|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 4.14
+        },
+        "gpt-6-luna|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 3.57
+        },
+        "gpt-6-luna|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 3.58
+        }
+      }
+    },
+    {
+      "task": "T2_ALIGN_ROW",
+      "arm": "roboteach",
+      "seed": 7157,
+      "oracle_success": true,
+      "oracle_code": "None",
+      "perceived_3d_geom": {
+        "success": true,
+        "code": "None",
+        "reason": "perceived row ok"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 4.33
+        },
+        "gpt-4.1|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 2.64
+        },
+        "gpt-6-luna|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 3.75
+        },
+        "gpt-6-luna|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 3.74
+        }
+      }
+    },
+    {
+      "task": "T2_ALIGN_ROW",
+      "arm": "roboteach",
+      "seed": 7158,
+      "oracle_success": true,
+      "oracle_code": "None",
+      "perceived_3d_geom": {
+        "success": true,
+        "code": "None",
+        "reason": "perceived row ok"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 4.88
+        },
+        "gpt-4.1|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 2.32
+        },
+        "gpt-6-luna|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 3.63
+        },
+        "gpt-6-luna|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 4.21
+        }
+      }
+    },
+    {
+      "task": "T2_ALIGN_ROW",
+      "arm": "roboteach",
+      "seed": 7159,
+      "oracle_success": true,
+      "oracle_code": "None",
+      "perceived_3d_geom": {
+        "success": true,
+        "code": "None",
+        "reason": "perceived row ok"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 6.43
+        },
+        "gpt-4.1|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 5.38
+        },
+        "gpt-6-luna|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 3.96
+        },
+        "gpt-6-luna|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 4.03
+        }
+      }
+    },
+    {
+      "task": "T3_DIAGONAL_PAIR",
+      "arm": "four_cameras",
+      "seed": 7200,
+      "oracle_success": true,
+      "oracle_code": "None",
+      "perceived_3d_geom": {
+        "success": true,
+        "code": "None",
+        "reason": "perceived diag ok"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 6.07
+        },
+        "gpt-4.1|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 3.37
+        },
+        "gpt-6-luna|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 2.68
+        },
+        "gpt-6-luna|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 4.51
+        },
+        "qwen/qwen3.8-27b|with_positions": {
+          "success": false,
+          "code": "F_XY_ALIGN",
+          "error": false,
+          "latency_s": 30.7
+        }
+      }
+    },
+    {
+      "task": "T3_DIAGONAL_PAIR",
+      "arm": "four_cameras",
+      "seed": 7201,
+      "oracle_success": true,
+      "oracle_code": "None",
+      "perceived_3d_geom": {
+        "success": true,
+        "code": "None",
+        "reason": "perceived diag ok"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 4.14
+        },
+        "gpt-4.1|image_only": {
+          "success": false,
+          "code": "F_XY_ALIGN",
+          "error": false,
+          "latency_s": 2.43
+        },
+        "gpt-6-luna|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 2.92
+        },
+        "gpt-6-luna|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 4.87
+        },
+        "qwen/qwen3.8-27b|with_positions": {
+          "success": false,
+          "code": "F_XY_ALIGN",
+          "error": false,
+          "latency_s": 30.86
+        }
+      }
+    },
+    {
+      "task": "T3_DIAGONAL_PAIR",
+      "arm": "four_cameras",
+      "seed": 7202,
+      "oracle_success": true,
+      "oracle_code": "None",
+      "perceived_3d_geom": {
+        "success": true,
+        "code": "None",
+        "reason": "perceived diag ok"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 5.13
+        },
+        "gpt-4.1|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 6.84
+        },
+        "gpt-6-luna|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 3.55
+        },
+        "gpt-6-luna|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 4.58
+        },
+        "qwen/qwen3.8-27b|with_positions": {
+          "success": false,
+          "code": "F_XY_ALIGN",
+          "error": false,
+          "latency_s": 30.76
+        }
+      }
+    },
+    {
+      "task": "T3_DIAGONAL_PAIR",
+      "arm": "four_cameras",
+      "seed": 7203,
+      "oracle_success": false,
+      "oracle_code": "F_XY_ALIGN",
+      "perceived_3d_geom": {
+        "success": false,
+        "code": "F_XY_ALIGN",
+        "reason": "dx=0.154,dy=0.298"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": false,
+          "code": "F_XY_ALIGN",
+          "error": false,
+          "latency_s": 4.45
+        },
+        "gpt-4.1|image_only": {
+          "success": false,
+          "code": "F_XY_ALIGN",
+          "error": false,
+          "latency_s": 2.65
+        },
+        "gpt-6-luna|with_positions": {
+          "success": false,
+          "code": "F_XY_ALIGN",
+          "error": false,
+          "latency_s": 7.02
+        },
+        "gpt-6-luna|image_only": {
+          "success": false,
+          "code": "F_XY_ALIGN",
+          "error": false,
+          "latency_s": 5.42
+        },
+        "qwen/qwen3.8-27b|with_positions": {
+          "success": false,
+          "code": "F_XY_ALIGN",
+          "error": false,
+          "latency_s": 30.58
+        }
+      }
+    },
+    {
+      "task": "T3_DIAGONAL_PAIR",
+      "arm": "four_cameras",
+      "seed": 7204,
+      "oracle_success": true,
+      "oracle_code": "None",
+      "perceived_3d_geom": {
+        "success": true,
+        "code": "None",
+        "reason": "perceived diag ok"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 5.19
+        },
+        "gpt-4.1|image_only": {
+          "success": false,
+          "code": "F_XY_ALIGN",
+          "error": false,
+          "latency_s": 4.91
+        },
+        "gpt-6-luna|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 3.23
+        },
+        "gpt-6-luna|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 5.41
+        },
+        "qwen/qwen3.8-27b|with_positions": {
+          "success": false,
+          "code": "F_XY_ALIGN",
+          "error": false,
+          "latency_s": 30.52
+        }
+      }
+    },
+    {
+      "task": "T3_DIAGONAL_PAIR",
+      "arm": "four_cameras",
+      "seed": 7205,
+      "oracle_success": false,
+      "oracle_code": "F_XY_ALIGN",
+      "perceived_3d_geom": {
+        "success": false,
+        "code": "F_XY_ALIGN",
+        "reason": "dx=0.062,dy=0.028"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": false,
+          "code": "F_XY_ALIGN",
+          "error": false,
+          "latency_s": 7.58
+        },
+        "gpt-4.1|image_only": {
+          "success": false,
+          "code": "F_XY_ALIGN",
+          "error": false,
+          "latency_s": 4.51
+        },
+        "gpt-6-luna|with_positions": {
+          "success": false,
+          "code": "F_XY_ALIGN",
+          "error": false,
+          "latency_s": 5.34
+        },
+        "gpt-6-luna|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 5.3
+        }
+      }
+    },
+    {
+      "task": "T3_DIAGONAL_PAIR",
+      "arm": "four_cameras",
+      "seed": 7206,
+      "oracle_success": true,
+      "oracle_code": "None",
+      "perceived_3d_geom": {
+        "success": true,
+        "code": "None",
+        "reason": "perceived diag ok"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 5.68
+        },
+        "gpt-4.1|image_only": {
+          "success": false,
+          "code": "F_XY_ALIGN",
+          "error": false,
+          "latency_s": 4.14
+        },
+        "gpt-6-luna|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 3.53
+        },
+        "gpt-6-luna|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 5.45
+        }
+      }
+    },
+    {
+      "task": "T3_DIAGONAL_PAIR",
+      "arm": "four_cameras",
+      "seed": 7207,
+      "oracle_success": true,
+      "oracle_code": "None",
+      "perceived_3d_geom": {
+        "success": true,
+        "code": "None",
+        "reason": "perceived diag ok"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 5.54
+        },
+        "gpt-4.1|image_only": {
+          "success": false,
+          "code": "F_XY_ALIGN",
+          "error": false,
+          "latency_s": 2.51
+        },
+        "gpt-6-luna|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 3.87
+        },
+        "gpt-6-luna|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 4.22
+        }
+      }
+    },
+    {
+      "task": "T3_DIAGONAL_PAIR",
+      "arm": "four_cameras",
+      "seed": 7208,
+      "oracle_success": true,
+      "oracle_code": "None",
+      "perceived_3d_geom": {
+        "success": true,
+        "code": "None",
+        "reason": "perceived diag ok"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 3.09
+        },
+        "gpt-4.1|image_only": {
+          "success": false,
+          "code": "F_XY_ALIGN",
+          "error": false,
+          "latency_s": 4.34
+        },
+        "gpt-6-luna|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 10.33
+        },
+        "gpt-6-luna|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 12.04
+        }
+      }
+    },
+    {
+      "task": "T3_DIAGONAL_PAIR",
+      "arm": "four_cameras",
+      "seed": 7209,
+      "oracle_success": true,
+      "oracle_code": "None",
+      "perceived_3d_geom": {
+        "success": true,
+        "code": "None",
+        "reason": "perceived diag ok"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 4.03
+        },
+        "gpt-4.1|image_only": {
+          "success": false,
+          "code": "F_XY_ALIGN",
+          "error": false,
+          "latency_s": 2.62
+        },
+        "gpt-6-luna|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 4.42
+        },
+        "gpt-6-luna|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 5.09
+        }
+      }
+    },
+    {
+      "task": "T3_DIAGONAL_PAIR",
+      "arm": "roboteach",
+      "seed": 7250,
+      "oracle_success": true,
+      "oracle_code": "None",
+      "perceived_3d_geom": {
+        "success": true,
+        "code": "None",
+        "reason": "perceived diag ok"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 4.77
+        },
+        "gpt-4.1|image_only": {
+          "success": false,
+          "code": "F_XY_ALIGN",
+          "error": false,
+          "latency_s": 2.6
+        },
+        "gpt-6-luna|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 7.73
+        },
+        "gpt-6-luna|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 3.88
+        },
+        "qwen/qwen3.8-27b|with_positions": {
+          "success": false,
+          "code": "F_XY_ALIGN",
+          "error": false,
+          "latency_s": 30.74
+        }
+      }
+    },
+    {
+      "task": "T3_DIAGONAL_PAIR",
+      "arm": "roboteach",
+      "seed": 7251,
+      "oracle_success": true,
+      "oracle_code": "None",
+      "perceived_3d_geom": {
+        "success": true,
+        "code": "None",
+        "reason": "perceived diag ok"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 5.79
+        },
+        "gpt-4.1|image_only": {
+          "success": false,
+          "code": "F_XY_ALIGN",
+          "error": false,
+          "latency_s": 4.17
+        },
+        "gpt-6-luna|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 3.43
+        },
+        "gpt-6-luna|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 10.78
+        },
+        "qwen/qwen3.8-27b|with_positions": {
+          "success": false,
+          "code": "F_XY_ALIGN",
+          "error": false,
+          "latency_s": 31.61
+        }
+      }
+    },
+    {
+      "task": "T3_DIAGONAL_PAIR",
+      "arm": "roboteach",
+      "seed": 7252,
+      "oracle_success": true,
+      "oracle_code": "None",
+      "perceived_3d_geom": {
+        "success": true,
+        "code": "None",
+        "reason": "perceived diag ok"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 4.58
+        },
+        "gpt-4.1|image_only": {
+          "success": false,
+          "code": "F_XY_ALIGN",
+          "error": false,
+          "latency_s": 2.47
+        },
+        "gpt-6-luna|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 3.45
+        },
+        "gpt-6-luna|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 4.69
+        },
+        "qwen/qwen3.8-27b|with_positions": {
+          "success": false,
+          "code": "F_XY_ALIGN",
+          "error": false,
+          "latency_s": 30.76
+        }
+      }
+    },
+    {
+      "task": "T3_DIAGONAL_PAIR",
+      "arm": "roboteach",
+      "seed": 7253,
+      "oracle_success": true,
+      "oracle_code": "None",
+      "perceived_3d_geom": {
+        "success": true,
+        "code": "None",
+        "reason": "perceived diag ok"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 3.26
+        },
+        "gpt-4.1|image_only": {
+          "success": false,
+          "code": "F_XY_ALIGN",
+          "error": false,
+          "latency_s": 5.25
+        },
+        "gpt-6-luna|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 3.16
+        },
+        "gpt-6-luna|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 4.16
+        },
+        "qwen/qwen3.8-27b|with_positions": {
+          "success": false,
+          "code": "F_XY_ALIGN",
+          "error": false,
+          "latency_s": 30.72
+        }
+      }
+    },
+    {
+      "task": "T3_DIAGONAL_PAIR",
+      "arm": "roboteach",
+      "seed": 7254,
+      "oracle_success": false,
+      "oracle_code": "F_XY_ALIGN",
+      "perceived_3d_geom": {
+        "success": false,
+        "code": "F_XY_ALIGN",
+        "reason": "dx=0.043,dy=0.037"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 6.68
+        },
+        "gpt-4.1|image_only": {
+          "success": false,
+          "code": "F_XY_ALIGN",
+          "error": false,
+          "latency_s": 3.72
+        },
+        "gpt-6-luna|with_positions": {
+          "success": false,
+          "code": "F_Z_DROP",
+          "error": false,
+          "latency_s": 4.94
+        },
+        "gpt-6-luna|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 4.69
+        },
+        "qwen/qwen3.8-27b|with_positions": {
+          "success": false,
+          "code": "F_XY_ALIGN",
+          "error": false,
+          "latency_s": 30.64
+        }
+      }
+    },
+    {
+      "task": "T3_DIAGONAL_PAIR",
+      "arm": "roboteach",
+      "seed": 7255,
+      "oracle_success": true,
+      "oracle_code": "None",
+      "perceived_3d_geom": {
+        "success": true,
+        "code": "None",
+        "reason": "perceived diag ok"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 5.63
+        },
+        "gpt-4.1|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 4.06
+        },
+        "gpt-6-luna|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 4.49
+        },
+        "gpt-6-luna|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 4.29
+        }
+      }
+    },
+    {
+      "task": "T3_DIAGONAL_PAIR",
+      "arm": "roboteach",
+      "seed": 7256,
+      "oracle_success": true,
+      "oracle_code": "None",
+      "perceived_3d_geom": {
+        "success": true,
+        "code": "None",
+        "reason": "perceived diag ok"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 5.78
+        },
+        "gpt-4.1|image_only": {
+          "success": false,
+          "code": "F_XY_ALIGN",
+          "error": false,
+          "latency_s": 2.96
+        },
+        "gpt-6-luna|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 4.19
+        },
+        "gpt-6-luna|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 4.55
+        }
+      }
+    },
+    {
+      "task": "T3_DIAGONAL_PAIR",
+      "arm": "roboteach",
+      "seed": 7257,
+      "oracle_success": true,
+      "oracle_code": "None",
+      "perceived_3d_geom": {
+        "success": true,
+        "code": "None",
+        "reason": "perceived diag ok"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": false,
+          "code": "F_XY_ALIGN",
+          "error": false,
+          "latency_s": 6.8
+        },
+        "gpt-4.1|image_only": {
+          "success": false,
+          "code": "F_XY_ALIGN",
+          "error": false,
+          "latency_s": 4.0
+        },
+        "gpt-6-luna|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 4.55
+        },
+        "gpt-6-luna|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 12.7
+        }
+      }
+    },
+    {
+      "task": "T3_DIAGONAL_PAIR",
+      "arm": "roboteach",
+      "seed": 7258,
+      "oracle_success": true,
+      "oracle_code": "None",
+      "perceived_3d_geom": {
+        "success": true,
+        "code": "None",
+        "reason": "perceived diag ok"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 3.89
+        },
+        "gpt-4.1|image_only": {
+          "success": false,
+          "code": "F_XY_ALIGN",
+          "error": false,
+          "latency_s": 3.41
+        },
+        "gpt-6-luna|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 4.33
+        },
+        "gpt-6-luna|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 6.92
+        }
+      }
+    },
+    {
+      "task": "T3_DIAGONAL_PAIR",
+      "arm": "roboteach",
+      "seed": 7259,
+      "oracle_success": true,
+      "oracle_code": "None",
+      "perceived_3d_geom": {
+        "success": true,
+        "code": "None",
+        "reason": "perceived diag ok"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 6.5
+        },
+        "gpt-4.1|image_only": {
+          "success": false,
+          "code": "F_XY_ALIGN",
+          "error": false,
+          "latency_s": 4.62
+        },
+        "gpt-6-luna|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 4.06
+        },
+        "gpt-6-luna|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 4.28
+        }
+      }
+    },
+    {
+      "task": "T4_PLACE_INSIDE",
+      "arm": "four_cameras",
+      "seed": 7300,
+      "oracle_success": true,
+      "oracle_code": "None",
+      "perceived_3d_geom": {
+        "success": true,
+        "code": "None",
+        "reason": "perceived box ok"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 5.59
+        },
+        "gpt-4.1|image_only": {
+          "success": false,
+          "code": "F_CONTAINER_RIM",
+          "error": false,
+          "latency_s": 4.04
+        },
+        "gpt-6-luna|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 4.56
+        },
+        "gpt-6-luna|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 3.71
+        },
+        "qwen/qwen3.8-27b|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 30.45
+        }
+      }
+    },
+    {
+      "task": "T4_PLACE_INSIDE",
+      "arm": "four_cameras",
+      "seed": 7301,
+      "oracle_success": false,
+      "oracle_code": "F_CONTAINER_RIM",
+      "perceived_3d_geom": {
+        "success": false,
+        "code": "F_CONTAINER_RIM",
+        "reason": "green_cube outside box"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": false,
+          "code": "F_CONTAINER_RIM",
+          "error": false,
+          "latency_s": 5.27
+        },
+        "gpt-4.1|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 3.41
+        },
+        "gpt-6-luna|with_positions": {
+          "success": false,
+          "code": "F_CONTAINER_RIM",
+          "error": false,
+          "latency_s": 3.19
+        },
+        "gpt-6-luna|image_only": {
+          "success": false,
+          "code": "F_CONTAINER_RIM",
+          "error": false,
+          "latency_s": 2.56
+        },
+        "qwen/qwen3.8-27b|with_positions": {
+          "success": false,
+          "code": "F_CONTAINER_RIM",
+          "error": false,
+          "latency_s": 30.46
+        }
+      }
+    },
+    {
+      "task": "T4_PLACE_INSIDE",
+      "arm": "four_cameras",
+      "seed": 7302,
+      "oracle_success": false,
+      "oracle_code": "F_CONTAINER_RIM",
+      "perceived_3d_geom": {
+        "success": false,
+        "code": "F_CONTAINER_RIM",
+        "reason": "green_cube outside box"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": false,
+          "code": "F_CONTAINER_RIM",
+          "error": false,
+          "latency_s": 5.16
+        },
+        "gpt-4.1|image_only": {
+          "success": false,
+          "code": "F_CONTAINER_RIM",
+          "error": false,
+          "latency_s": 3.5
+        },
+        "gpt-6-luna|with_positions": {
+          "success": false,
+          "code": "F_CONTAINER_RIM",
+          "error": false,
+          "latency_s": 4.2
+        },
+        "gpt-6-luna|image_only": {
+          "success": false,
+          "code": "F_CONTAINER_RIM",
+          "error": false,
+          "latency_s": 4.97
+        },
+        "qwen/qwen3.8-27b|with_positions": {
+          "success": false,
+          "code": "F_CONTAINER_RIM",
+          "error": false,
+          "latency_s": 30.69
+        }
+      }
+    },
+    {
+      "task": "T4_PLACE_INSIDE",
+      "arm": "four_cameras",
+      "seed": 7303,
+      "oracle_success": false,
+      "oracle_code": "F_CONTAINER_RIM",
+      "perceived_3d_geom": {
+        "success": false,
+        "code": "F_CONTAINER_RIM",
+        "reason": "blue_cube outside box"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": false,
+          "code": "F_CONTAINER_RIM",
+          "error": false,
+          "latency_s": 5.43
+        },
+        "gpt-4.1|image_only": {
+          "success": false,
+          "code": "F_CONTAINER_RIM",
+          "error": false,
+          "latency_s": 4.2
+        },
+        "gpt-6-luna|with_positions": {
+          "success": false,
+          "code": "F_CONTAINER_RIM",
+          "error": false,
+          "latency_s": 3.85
+        },
+        "gpt-6-luna|image_only": {
+          "success": false,
+          "code": "F_CONTAINER_RIM",
+          "error": false,
+          "latency_s": 3.63
+        },
+        "qwen/qwen3.8-27b|with_positions": {
+          "success": false,
+          "code": "F_CONTAINER_RIM",
+          "error": false,
+          "latency_s": 30.74
+        }
+      }
+    },
+    {
+      "task": "T4_PLACE_INSIDE",
+      "arm": "four_cameras",
+      "seed": 7304,
+      "oracle_success": false,
+      "oracle_code": "F_CONTAINER_RIM",
+      "perceived_3d_geom": {
+        "success": false,
+        "code": "F_CONTAINER_RIM",
+        "reason": "blue_cube outside box"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": false,
+          "code": "F_CONTAINER_RIM",
+          "error": false,
+          "latency_s": 4.98
+        },
+        "gpt-4.1|image_only": {
+          "success": false,
+          "code": "F_CONTAINER_RIM",
+          "error": false,
+          "latency_s": 3.45
+        },
+        "gpt-6-luna|with_positions": {
+          "success": false,
+          "code": "F_CONTAINER_RIM",
+          "error": false,
+          "latency_s": 3.95
+        },
+        "gpt-6-luna|image_only": {
+          "success": false,
+          "code": "F_CONTAINER_RIM",
+          "error": false,
+          "latency_s": 5.84
+        },
+        "qwen/qwen3.8-27b|with_positions": {
+          "success": false,
+          "code": "F_CONTAINER_RIM",
+          "error": false,
+          "latency_s": 30.66
+        }
+      }
+    },
+    {
+      "task": "T4_PLACE_INSIDE",
+      "arm": "four_cameras",
+      "seed": 7305,
+      "oracle_success": true,
+      "oracle_code": "None",
+      "perceived_3d_geom": {
+        "success": true,
+        "code": "None",
+        "reason": "perceived box ok"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": false,
+          "code": "F_CONTAINER_RIM",
+          "error": false,
+          "latency_s": 5.03
+        },
+        "gpt-4.1|image_only": {
+          "success": false,
+          "code": "F_CONTAINER_RIM",
+          "error": false,
+          "latency_s": 2.14
+        },
+        "gpt-6-luna|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 3.54
+        },
+        "gpt-6-luna|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 3.67
+        }
+      }
+    },
+    {
+      "task": "T4_PLACE_INSIDE",
+      "arm": "four_cameras",
+      "seed": 7306,
+      "oracle_success": true,
+      "oracle_code": "None",
+      "perceived_3d_geom": {
+        "success": true,
+        "code": "None",
+        "reason": "perceived box ok"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": false,
+          "code": "F_CONTAINER_RIM",
+          "error": false,
+          "latency_s": 5.63
+        },
+        "gpt-4.1|image_only": {
+          "success": false,
+          "code": "F_CONTAINER_RIM",
+          "error": false,
+          "latency_s": 3.93
+        },
+        "gpt-6-luna|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 6.14
+        },
+        "gpt-6-luna|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 4.42
+        }
+      }
+    },
+    {
+      "task": "T4_PLACE_INSIDE",
+      "arm": "four_cameras",
+      "seed": 7307,
+      "oracle_success": false,
+      "oracle_code": "F_CONTAINER_RIM",
+      "perceived_3d_geom": {
+        "success": false,
+        "code": "F_CONTAINER_RIM",
+        "reason": "blue_cube outside box"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": false,
+          "code": "F_CONTAINER_RIM",
+          "error": false,
+          "latency_s": 5.39
+        },
+        "gpt-4.1|image_only": {
+          "success": false,
+          "code": "F_CONTAINER_RIM",
+          "error": false,
+          "latency_s": 5.14
+        },
+        "gpt-6-luna|with_positions": {
+          "success": false,
+          "code": "F_CONTAINER_RIM",
+          "error": false,
+          "latency_s": 4.0
+        },
+        "gpt-6-luna|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 6.74
+        }
+      }
+    },
+    {
+      "task": "T4_PLACE_INSIDE",
+      "arm": "four_cameras",
+      "seed": 7308,
+      "oracle_success": false,
+      "oracle_code": "F_CONTAINER_RIM",
+      "perceived_3d_geom": {
+        "success": false,
+        "code": "F_CONTAINER_RIM",
+        "reason": "blue_cube outside box"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": false,
+          "code": "F_CONTAINER_RIM",
+          "error": false,
+          "latency_s": 4.8
+        },
+        "gpt-4.1|image_only": {
+          "success": false,
+          "code": "F_CONTAINER_RIM",
+          "error": false,
+          "latency_s": 2.93
+        },
+        "gpt-6-luna|with_positions": {
+          "success": false,
+          "code": "F_CONTAINER_RIM",
+          "error": false,
+          "latency_s": 3.63
+        },
+        "gpt-6-luna|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 5.6
+        }
+      }
+    },
+    {
+      "task": "T4_PLACE_INSIDE",
+      "arm": "four_cameras",
+      "seed": 7309,
+      "oracle_success": true,
+      "oracle_code": "None",
+      "perceived_3d_geom": {
+        "success": false,
+        "code": "F_CONTAINER_RIM",
+        "reason": "green_cube outside box"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": false,
+          "code": "F_CONTAINER_RIM",
+          "error": false,
+          "latency_s": 4.91
+        },
+        "gpt-4.1|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 5.07
+        },
+        "gpt-6-luna|with_positions": {
+          "success": false,
+          "code": "F_CONTAINER_RIM",
+          "error": false,
+          "latency_s": 3.98
+        },
+        "gpt-6-luna|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 4.34
+        }
+      }
+    },
+    {
+      "task": "T4_PLACE_INSIDE",
+      "arm": "roboteach",
+      "seed": 7350,
+      "oracle_success": true,
+      "oracle_code": "None",
+      "perceived_3d_geom": {
+        "success": true,
+        "code": "None",
+        "reason": "perceived box ok"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 4.99
+        },
+        "gpt-4.1|image_only": {
+          "success": false,
+          "code": "F_CONTAINER_RIM",
+          "error": false,
+          "latency_s": 3.62
+        },
+        "gpt-6-luna|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 3.65
+        },
+        "gpt-6-luna|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 4.15
+        },
+        "qwen/qwen3.8-27b|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 30.42
+        }
+      }
+    },
+    {
+      "task": "T4_PLACE_INSIDE",
+      "arm": "roboteach",
+      "seed": 7351,
+      "oracle_success": true,
+      "oracle_code": "None",
+      "perceived_3d_geom": {
+        "success": true,
+        "code": "None",
+        "reason": "perceived box ok"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 3.84
+        },
+        "gpt-4.1|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 5.09
+        },
+        "gpt-6-luna|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 4.35
+        },
+        "gpt-6-luna|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 3.46
+        },
+        "qwen/qwen3.8-27b|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 30.56
+        }
+      }
+    },
+    {
+      "task": "T4_PLACE_INSIDE",
+      "arm": "roboteach",
+      "seed": 7352,
+      "oracle_success": true,
+      "oracle_code": "None",
+      "perceived_3d_geom": {
+        "success": true,
+        "code": "None",
+        "reason": "perceived box ok"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 7.63
+        },
+        "gpt-4.1|image_only": {
+          "success": false,
+          "code": "F_CONTAINER_RIM",
+          "error": false,
+          "latency_s": 2.44
+        },
+        "gpt-6-luna|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 3.71
+        },
+        "gpt-6-luna|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 3.33
+        },
+        "qwen/qwen3.8-27b|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 30.96
+        }
+      }
+    },
+    {
+      "task": "T4_PLACE_INSIDE",
+      "arm": "roboteach",
+      "seed": 7353,
+      "oracle_success": true,
+      "oracle_code": "None",
+      "perceived_3d_geom": {
+        "success": true,
+        "code": "None",
+        "reason": "perceived box ok"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 4.24
+        },
+        "gpt-4.1|image_only": {
+          "success": false,
+          "code": "F_CONTAINER_RIM",
+          "error": false,
+          "latency_s": 5.06
+        },
+        "gpt-6-luna|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 4.42
+        },
+        "gpt-6-luna|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 3.32
+        },
+        "qwen/qwen3.8-27b|with_positions": {
+          "success": false,
+          "code": "F_CONTAINER_RIM",
+          "error": false,
+          "latency_s": 30.52
+        }
+      }
+    },
+    {
+      "task": "T4_PLACE_INSIDE",
+      "arm": "roboteach",
+      "seed": 7354,
+      "oracle_success": true,
+      "oracle_code": "None",
+      "perceived_3d_geom": {
+        "success": true,
+        "code": "None",
+        "reason": "perceived box ok"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 35.53
+        },
+        "gpt-4.1|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 4.34
+        },
+        "gpt-6-luna|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 3.85
+        },
+        "gpt-6-luna|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 3.33
+        },
+        "qwen/qwen3.8-27b|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 30.52
+        }
+      }
+    },
+    {
+      "task": "T4_PLACE_INSIDE",
+      "arm": "roboteach",
+      "seed": 7355,
+      "oracle_success": true,
+      "oracle_code": "None",
+      "perceived_3d_geom": {
+        "success": true,
+        "code": "None",
+        "reason": "perceived box ok"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": false,
+          "code": "F_CONTAINER_RIM",
+          "error": false,
+          "latency_s": 6.1
+        },
+        "gpt-4.1|image_only": {
+          "success": false,
+          "code": "F_CONTAINER_RIM",
+          "error": false,
+          "latency_s": 3.37
+        },
+        "gpt-6-luna|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 4.21
+        },
+        "gpt-6-luna|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 3.9
+        }
+      }
+    },
+    {
+      "task": "T4_PLACE_INSIDE",
+      "arm": "roboteach",
+      "seed": 7356,
+      "oracle_success": false,
+      "oracle_code": "F_CONTAINER_RIM",
+      "perceived_3d_geom": {
+        "success": false,
+        "code": "F_CONTAINER_RIM",
+        "reason": "green_cube outside box"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": false,
+          "code": "F_CONTAINER_RIM",
+          "error": false,
+          "latency_s": 7.97
+        },
+        "gpt-4.1|image_only": {
+          "success": false,
+          "code": "F_CONTAINER_RIM",
+          "error": false,
+          "latency_s": 3.86
+        },
+        "gpt-6-luna|with_positions": {
+          "success": false,
+          "code": "F_CONTAINER_RIM",
+          "error": false,
+          "latency_s": 3.79
+        },
+        "gpt-6-luna|image_only": {
+          "success": false,
+          "code": "F_CONTAINER_RIM",
+          "error": false,
+          "latency_s": 3.65
+        }
+      }
+    },
+    {
+      "task": "T4_PLACE_INSIDE",
+      "arm": "roboteach",
+      "seed": 7357,
+      "oracle_success": true,
+      "oracle_code": "None",
+      "perceived_3d_geom": {
+        "success": true,
+        "code": "None",
+        "reason": "perceived box ok"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 3.75
+        },
+        "gpt-4.1|image_only": {
+          "success": false,
+          "code": "F_CONTAINER_RIM",
+          "error": false,
+          "latency_s": 2.15
+        },
+        "gpt-6-luna|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 3.29
+        },
+        "gpt-6-luna|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 3.86
+        }
+      }
+    },
+    {
+      "task": "T4_PLACE_INSIDE",
+      "arm": "roboteach",
+      "seed": 7358,
+      "oracle_success": true,
+      "oracle_code": "None",
+      "perceived_3d_geom": {
+        "success": true,
+        "code": "None",
+        "reason": "perceived box ok"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 3.12
+        },
+        "gpt-4.1|image_only": {
+          "success": false,
+          "code": "F_CONTAINER_RIM",
+          "error": false,
+          "latency_s": 3.94
+        },
+        "gpt-6-luna|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 4.36
+        },
+        "gpt-6-luna|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 3.39
+        }
+      }
+    },
+    {
+      "task": "T4_PLACE_INSIDE",
+      "arm": "roboteach",
+      "seed": 7359,
+      "oracle_success": false,
+      "oracle_code": "F_CONTAINER_RIM",
+      "perceived_3d_geom": {
+        "success": false,
+        "code": "F_CONTAINER_RIM",
+        "reason": "blue_cube outside box"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": false,
+          "code": "F_CONTAINER_RIM",
+          "error": false,
+          "latency_s": 4.04
+        },
+        "gpt-4.1|image_only": {
+          "success": false,
+          "code": "F_CONTAINER_RIM",
+          "error": false,
+          "latency_s": 3.14
+        },
+        "gpt-6-luna|with_positions": {
+          "success": false,
+          "code": "F_CONTAINER_RIM",
+          "error": false,
+          "latency_s": 4.08
+        },
+        "gpt-6-luna|image_only": {
+          "success": false,
+          "code": "F_CONTAINER_RIM",
+          "error": false,
+          "latency_s": 4.05
+        }
+      }
+    },
+    {
+      "task": "T5_UNSTACK_SWAP",
+      "arm": "four_cameras",
+      "seed": 7400,
+      "oracle_success": true,
+      "oracle_code": "None",
+      "perceived_3d_geom": {
+        "success": true,
+        "code": "None",
+        "reason": "perceived stack ok"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": false,
+          "code": "F_ORDER",
+          "error": false,
+          "latency_s": 5.23
+        },
+        "gpt-4.1|image_only": {
+          "success": false,
+          "code": "F_ORDER",
+          "error": false,
+          "latency_s": 2.41
+        },
+        "gpt-6-luna|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 3.62
+        },
+        "gpt-6-luna|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 4.35
+        },
+        "qwen/qwen3.8-27b|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 30.08
+        }
+      }
+    },
+    {
+      "task": "T5_UNSTACK_SWAP",
+      "arm": "four_cameras",
+      "seed": 7401,
+      "oracle_success": false,
+      "oracle_code": "F_XY_ALIGN",
+      "perceived_3d_geom": {
+        "success": false,
+        "code": "F_XY_ALIGN",
+        "reason": "dz=0.000"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": false,
+          "code": "F_ORDER",
+          "error": false,
+          "latency_s": 4.87
+        },
+        "gpt-4.1|image_only": {
+          "success": false,
+          "code": "F_ORDER",
+          "error": false,
+          "latency_s": 3.91
+        },
+        "gpt-6-luna|with_positions": {
+          "success": false,
+          "code": "F_XY_ALIGN",
+          "error": false,
+          "latency_s": 4.1
+        },
+        "gpt-6-luna|image_only": {
+          "success": false,
+          "code": "F_Z_DROP",
+          "error": false,
+          "latency_s": 4.99
+        },
+        "qwen/qwen3.8-27b|with_positions": {
+          "success": false,
+          "code": "F_XY_ALIGN",
+          "error": false,
+          "latency_s": 32.1
+        }
+      }
+    },
+    {
+      "task": "T5_UNSTACK_SWAP",
+      "arm": "four_cameras",
+      "seed": 7402,
+      "oracle_success": true,
+      "oracle_code": "None",
+      "perceived_3d_geom": {
+        "success": true,
+        "code": "None",
+        "reason": "perceived stack ok"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": false,
+          "code": "F_ORDER",
+          "error": false,
+          "latency_s": 4.3
+        },
+        "gpt-4.1|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 3.33
+        },
+        "gpt-6-luna|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 6.1
+        },
+        "gpt-6-luna|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 5.45
+        },
+        "qwen/qwen3.8-27b|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 9.67
+        }
+      }
+    },
+    {
+      "task": "T5_UNSTACK_SWAP",
+      "arm": "four_cameras",
+      "seed": 7403,
+      "oracle_success": true,
+      "oracle_code": "None",
+      "perceived_3d_geom": {
+        "success": true,
+        "code": "None",
+        "reason": "perceived stack ok"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": false,
+          "code": "F_ORDER",
+          "error": false,
+          "latency_s": 5.54
+        },
+        "gpt-4.1|image_only": {
+          "success": false,
+          "code": "F_ORDER",
+          "error": false,
+          "latency_s": 4.03
+        },
+        "gpt-6-luna|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 4.73
+        },
+        "gpt-6-luna|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 7.13
+        },
+        "qwen/qwen3.8-27b|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 4.28
+        }
+      }
+    },
+    {
+      "task": "T5_UNSTACK_SWAP",
+      "arm": "four_cameras",
+      "seed": 7404,
+      "oracle_success": true,
+      "oracle_code": "None",
+      "perceived_3d_geom": {
+        "success": false,
+        "code": "F_XY_ALIGN",
+        "reason": "xy=0.033"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": false,
+          "code": "F_ORDER",
+          "error": false,
+          "latency_s": 5.37
+        },
+        "gpt-4.1|image_only": {
+          "success": false,
+          "code": "F_ORDER",
+          "error": false,
+          "latency_s": 6.51
+        },
+        "gpt-6-luna|with_positions": {
+          "success": false,
+          "code": "F_XY_ALIGN",
+          "error": false,
+          "latency_s": 5.82
+        },
+        "gpt-6-luna|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 5.56
+        },
+        "qwen/qwen3.8-27b|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 4.52
+        }
+      }
+    },
+    {
+      "task": "T5_UNSTACK_SWAP",
+      "arm": "four_cameras",
+      "seed": 7405,
+      "oracle_success": false,
+      "oracle_code": "F_ORDER",
+      "perceived_3d_geom": {
+        "success": false,
+        "code": "F_ORDER",
+        "reason": "base red_cube z=0.495"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 3.12
+        },
+        "gpt-4.1|image_only": {
+          "success": false,
+          "code": "F_ORDER",
+          "error": false,
+          "latency_s": 3.38
+        },
+        "gpt-6-luna|with_positions": {
+          "success": false,
+          "code": "F_ORDER",
+          "error": false,
+          "latency_s": 4.39
+        },
+        "gpt-6-luna|image_only": {
+          "success": false,
+          "code": "F_ORDER",
+          "error": false,
+          "latency_s": 5.17
+        }
+      }
+    },
+    {
+      "task": "T5_UNSTACK_SWAP",
+      "arm": "four_cameras",
+      "seed": 7406,
+      "oracle_success": true,
+      "oracle_code": "None",
+      "perceived_3d_geom": {
+        "success": true,
+        "code": "None",
+        "reason": "perceived stack ok"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": false,
+          "code": "F_ORDER",
+          "error": false,
+          "latency_s": 3.58
+        },
+        "gpt-4.1|image_only": {
+          "success": false,
+          "code": "F_ORDER",
+          "error": false,
+          "latency_s": 3.56
+        },
+        "gpt-6-luna|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 3.55
+        },
+        "gpt-6-luna|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 5.69
+        }
+      }
+    },
+    {
+      "task": "T5_UNSTACK_SWAP",
+      "arm": "four_cameras",
+      "seed": 7407,
+      "oracle_success": true,
+      "oracle_code": "None",
+      "perceived_3d_geom": {
+        "success": true,
+        "code": "None",
+        "reason": "perceived stack ok"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": false,
+          "code": "F_ORDER",
+          "error": false,
+          "latency_s": 5.7
+        },
+        "gpt-4.1|image_only": {
+          "success": false,
+          "code": "F_ORDER",
+          "error": false,
+          "latency_s": 3.43
+        },
+        "gpt-6-luna|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 3.71
+        },
+        "gpt-6-luna|image_only": {
+          "success": false,
+          "code": "F_XY_ALIGN",
+          "error": false,
+          "latency_s": 6.79
+        }
+      }
+    },
+    {
+      "task": "T5_UNSTACK_SWAP",
+      "arm": "four_cameras",
+      "seed": 7408,
+      "oracle_success": false,
+      "oracle_code": "F_ORDER",
+      "perceived_3d_geom": {
+        "success": false,
+        "code": "F_ORDER",
+        "reason": "base red_cube z=0.496"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": false,
+          "code": "F_ORDER",
+          "error": false,
+          "latency_s": 5.07
+        },
+        "gpt-4.1|image_only": {
+          "success": false,
+          "code": "F_ORDER",
+          "error": false,
+          "latency_s": 3.55
+        },
+        "gpt-6-luna|with_positions": {
+          "success": false,
+          "code": "F_ORDER",
+          "error": false,
+          "latency_s": 3.66
+        },
+        "gpt-6-luna|image_only": {
+          "success": false,
+          "code": "F_ORDER",
+          "error": false,
+          "latency_s": 5.29
+        }
+      }
+    },
+    {
+      "task": "T5_UNSTACK_SWAP",
+      "arm": "four_cameras",
+      "seed": 7409,
+      "oracle_success": true,
+      "oracle_code": "None",
+      "perceived_3d_geom": {
+        "success": true,
+        "code": "None",
+        "reason": "perceived stack ok"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": false,
+          "code": "F_ORDER",
+          "error": false,
+          "latency_s": 5.9
+        },
+        "gpt-4.1|image_only": {
+          "success": false,
+          "code": "F_ORDER",
+          "error": false,
+          "latency_s": 4.58
+        },
+        "gpt-6-luna|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 2.92
+        },
+        "gpt-6-luna|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 5.28
+        }
+      }
+    },
+    {
+      "task": "T5_UNSTACK_SWAP",
+      "arm": "roboteach",
+      "seed": 7450,
+      "oracle_success": true,
+      "oracle_code": "None",
+      "perceived_3d_geom": {
+        "success": true,
+        "code": "None",
+        "reason": "perceived stack ok"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": false,
+          "code": "F_ORDER",
+          "error": false,
+          "latency_s": 4.3
+        },
+        "gpt-4.1|image_only": {
+          "success": false,
+          "code": "F_ORDER",
+          "error": false,
+          "latency_s": 5.24
+        },
+        "gpt-6-luna|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 4.31
+        },
+        "gpt-6-luna|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 5.64
+        },
+        "qwen/qwen3.8-27b|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 10.02
+        }
+      }
+    },
+    {
+      "task": "T5_UNSTACK_SWAP",
+      "arm": "roboteach",
+      "seed": 7451,
+      "oracle_success": true,
+      "oracle_code": "None",
+      "perceived_3d_geom": {
+        "success": true,
+        "code": "None",
+        "reason": "perceived stack ok"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": false,
+          "code": "F_ORDER",
+          "error": false,
+          "latency_s": 4.69
+        },
+        "gpt-4.1|image_only": {
+          "success": false,
+          "code": "F_ORDER",
+          "error": false,
+          "latency_s": 3.94
+        },
+        "gpt-6-luna|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 4.24
+        },
+        "gpt-6-luna|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 6.98
+        },
+        "qwen/qwen3.8-27b|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 1.93
+        }
+      }
+    },
+    {
+      "task": "T5_UNSTACK_SWAP",
+      "arm": "roboteach",
+      "seed": 7452,
+      "oracle_success": true,
+      "oracle_code": "None",
+      "perceived_3d_geom": {
+        "success": true,
+        "code": "None",
+        "reason": "perceived stack ok"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": false,
+          "code": "F_ORDER",
+          "error": false,
+          "latency_s": 5.38
+        },
+        "gpt-4.1|image_only": {
+          "success": false,
+          "code": "F_ORDER",
+          "error": false,
+          "latency_s": 4.14
+        },
+        "gpt-6-luna|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 3.95
+        },
+        "gpt-6-luna|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 4.12
+        },
+        "qwen/qwen3.8-27b|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 2.79
+        }
+      }
+    },
+    {
+      "task": "T5_UNSTACK_SWAP",
+      "arm": "roboteach",
+      "seed": 7453,
+      "oracle_success": true,
+      "oracle_code": "None",
+      "perceived_3d_geom": {
+        "success": true,
+        "code": "None",
+        "reason": "perceived stack ok"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": false,
+          "code": "F_ORDER",
+          "error": false,
+          "latency_s": 3.54
+        },
+        "gpt-4.1|image_only": {
+          "success": false,
+          "code": "F_ORDER",
+          "error": false,
+          "latency_s": 2.46
+        },
+        "gpt-6-luna|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 4.07
+        },
+        "gpt-6-luna|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 11.16
+        },
+        "qwen/qwen3.8-27b|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 2.38
+        }
+      }
+    },
+    {
+      "task": "T5_UNSTACK_SWAP",
+      "arm": "roboteach",
+      "seed": 7454,
+      "oracle_success": true,
+      "oracle_code": "None",
+      "perceived_3d_geom": {
+        "success": true,
+        "code": "None",
+        "reason": "perceived stack ok"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": false,
+          "code": "F_ORDER",
+          "error": false,
+          "latency_s": 4.84
+        },
+        "gpt-4.1|image_only": {
+          "success": false,
+          "code": "F_ORDER",
+          "error": false,
+          "latency_s": 4.06
+        },
+        "gpt-6-luna|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 3.3
+        },
+        "gpt-6-luna|image_only": {
+          "success": false,
+          "code": "F_XY_ALIGN",
+          "error": false,
+          "latency_s": 2.71
+        },
+        "qwen/qwen3.8-27b|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 2.14
+        }
+      }
+    },
+    {
+      "task": "T5_UNSTACK_SWAP",
+      "arm": "roboteach",
+      "seed": 7455,
+      "oracle_success": true,
+      "oracle_code": "None",
+      "perceived_3d_geom": {
+        "success": false,
+        "code": "F_XY_ALIGN",
+        "reason": "xy=0.033"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": false,
+          "code": "F_ORDER",
+          "error": false,
+          "latency_s": 5.96
+        },
+        "gpt-4.1|image_only": {
+          "success": false,
+          "code": "F_ORDER",
+          "error": false,
+          "latency_s": 3.99
+        },
+        "gpt-6-luna|with_positions": {
+          "success": false,
+          "code": "F_XY_ALIGN",
+          "error": false,
+          "latency_s": 3.73
+        },
+        "gpt-6-luna|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 6.06
+        }
+      }
+    },
+    {
+      "task": "T5_UNSTACK_SWAP",
+      "arm": "roboteach",
+      "seed": 7456,
+      "oracle_success": true,
+      "oracle_code": "None",
+      "perceived_3d_geom": {
+        "success": true,
+        "code": "None",
+        "reason": "perceived stack ok"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": false,
+          "code": "F_ORDER",
+          "error": false,
+          "latency_s": 4.2
+        },
+        "gpt-4.1|image_only": {
+          "success": false,
+          "code": "F_ORDER",
+          "error": false,
+          "latency_s": 2.6
+        },
+        "gpt-6-luna|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 3.68
+        },
+        "gpt-6-luna|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 4.16
+        }
+      }
+    },
+    {
+      "task": "T5_UNSTACK_SWAP",
+      "arm": "roboteach",
+      "seed": 7457,
+      "oracle_success": true,
+      "oracle_code": "None",
+      "perceived_3d_geom": {
+        "success": true,
+        "code": "None",
+        "reason": "perceived stack ok"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": false,
+          "code": "F_ORDER",
+          "error": false,
+          "latency_s": 5.74
+        },
+        "gpt-4.1|image_only": {
+          "success": false,
+          "code": "F_ORDER",
+          "error": false,
+          "latency_s": 4.38
+        },
+        "gpt-6-luna|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 3.44
+        },
+        "gpt-6-luna|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 6.57
+        }
+      }
+    },
+    {
+      "task": "T5_UNSTACK_SWAP",
+      "arm": "roboteach",
+      "seed": 7458,
+      "oracle_success": true,
+      "oracle_code": "None",
+      "perceived_3d_geom": {
+        "success": false,
+        "code": "F_XY_ALIGN",
+        "reason": "xy=0.033"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": false,
+          "code": "F_ORDER",
+          "error": false,
+          "latency_s": 5.09
+        },
+        "gpt-4.1|image_only": {
+          "success": false,
+          "code": "F_ORDER",
+          "error": false,
+          "latency_s": 3.6
+        },
+        "gpt-6-luna|with_positions": {
+          "success": false,
+          "code": "F_XY_ALIGN",
+          "error": false,
+          "latency_s": 4.1
+        },
+        "gpt-6-luna|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 6.35
+        }
+      }
+    },
+    {
+      "task": "T5_UNSTACK_SWAP",
+      "arm": "roboteach",
+      "seed": 7459,
+      "oracle_success": true,
+      "oracle_code": "None",
+      "perceived_3d_geom": {
+        "success": true,
+        "code": "None",
+        "reason": "perceived stack ok"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": false,
+          "code": "F_ORDER",
+          "error": false,
+          "latency_s": 3.51
+        },
+        "gpt-4.1|image_only": {
+          "success": false,
+          "code": "F_ORDER",
+          "error": false,
+          "latency_s": 2.45
+        },
+        "gpt-6-luna|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 7.26
+        },
+        "gpt-6-luna|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 5.53
+        }
+      }
+    },
+    {
+      "task": "T6_OBSTACLE_CLEARANCE",
+      "arm": "four_cameras",
+      "seed": 7500,
+      "oracle_success": true,
+      "oracle_code": "None",
+      "perceived_3d_geom": {
+        "success": true,
+        "code": "None",
+        "reason": "perceived stack ok"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 5.32
+        },
+        "gpt-4.1|image_only": {
+          "success": false,
+          "code": "F_ORDER",
+          "error": false,
+          "latency_s": 4.38
+        },
+        "gpt-6-luna|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 3.65
+        },
+        "gpt-6-luna|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 7.01
+        },
+        "qwen/qwen3.8-27b|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 2.83
+        }
+      }
+    },
+    {
+      "task": "T6_OBSTACLE_CLEARANCE",
+      "arm": "four_cameras",
+      "seed": 7501,
+      "oracle_success": true,
+      "oracle_code": "None",
+      "perceived_3d_geom": {
+        "success": true,
+        "code": "None",
+        "reason": "perceived stack ok"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 2.73
+        },
+        "gpt-4.1|image_only": {
+          "success": false,
+          "code": "F_ORDER",
+          "error": false,
+          "latency_s": 4.18
+        },
+        "gpt-6-luna|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 5.65
+        },
+        "gpt-6-luna|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 6.74
+        },
+        "qwen/qwen3.8-27b|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 3.1
+        }
+      }
+    },
+    {
+      "task": "T6_OBSTACLE_CLEARANCE",
+      "arm": "four_cameras",
+      "seed": 7502,
+      "oracle_success": true,
+      "oracle_code": "None",
+      "perceived_3d_geom": {
+        "success": true,
+        "code": "None",
+        "reason": "perceived stack ok"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 3.98
+        },
+        "gpt-4.1|image_only": {
+          "success": false,
+          "code": "F_ORDER",
+          "error": false,
+          "latency_s": 5.05
+        },
+        "gpt-6-luna|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 3.0
+        },
+        "gpt-6-luna|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 5.12
+        },
+        "qwen/qwen3.8-27b|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 1.86
+        }
+      }
+    },
+    {
+      "task": "T6_OBSTACLE_CLEARANCE",
+      "arm": "four_cameras",
+      "seed": 7503,
+      "oracle_success": true,
+      "oracle_code": "None",
+      "perceived_3d_geom": {
+        "success": true,
+        "code": "None",
+        "reason": "perceived stack ok"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 5.06
+        },
+        "gpt-4.1|image_only": {
+          "success": false,
+          "code": "F_ORDER",
+          "error": false,
+          "latency_s": 3.06
+        },
+        "gpt-6-luna|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 3.91
+        },
+        "gpt-6-luna|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 6.97
+        },
+        "qwen/qwen3.8-27b|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 1.73
+        }
+      }
+    },
+    {
+      "task": "T6_OBSTACLE_CLEARANCE",
+      "arm": "four_cameras",
+      "seed": 7504,
+      "oracle_success": true,
+      "oracle_code": "None",
+      "perceived_3d_geom": {
+        "success": true,
+        "code": "None",
+        "reason": "perceived stack ok"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 2.95
+        },
+        "gpt-4.1|image_only": {
+          "success": false,
+          "code": "F_ORDER",
+          "error": false,
+          "latency_s": 3.06
+        },
+        "gpt-6-luna|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 3.74
+        },
+        "gpt-6-luna|image_only": {
+          "success": false,
+          "code": "F_XY_ALIGN",
+          "error": false,
+          "latency_s": 4.89
+        },
+        "qwen/qwen3.8-27b|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 2.1
+        }
+      }
+    },
+    {
+      "task": "T6_OBSTACLE_CLEARANCE",
+      "arm": "four_cameras",
+      "seed": 7505,
+      "oracle_success": true,
+      "oracle_code": "None",
+      "perceived_3d_geom": {
+        "success": false,
+        "code": "F_XY_ALIGN",
+        "reason": "xy=0.032"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 4.67
+        },
+        "gpt-4.1|image_only": {
+          "success": false,
+          "code": "F_ORDER",
+          "error": false,
+          "latency_s": 4.01
+        },
+        "gpt-6-luna|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 3.51
+        },
+        "gpt-6-luna|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 6.02
+        }
+      }
+    },
+    {
+      "task": "T6_OBSTACLE_CLEARANCE",
+      "arm": "four_cameras",
+      "seed": 7506,
+      "oracle_success": true,
+      "oracle_code": "None",
+      "perceived_3d_geom": {
+        "success": true,
+        "code": "None",
+        "reason": "perceived stack ok"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 5.92
+        },
+        "gpt-4.1|image_only": {
+          "success": false,
+          "code": "F_ORDER",
+          "error": false,
+          "latency_s": 4.15
+        },
+        "gpt-6-luna|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 3.8
+        },
+        "gpt-6-luna|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 12.6
+        }
+      }
+    },
+    {
+      "task": "T6_OBSTACLE_CLEARANCE",
+      "arm": "four_cameras",
+      "seed": 7507,
+      "oracle_success": true,
+      "oracle_code": "None",
+      "perceived_3d_geom": {
+        "success": true,
+        "code": "None",
+        "reason": "perceived stack ok"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 3.78
+        },
+        "gpt-4.1|image_only": {
+          "success": false,
+          "code": "F_ORDER",
+          "error": false,
+          "latency_s": 2.67
+        },
+        "gpt-6-luna|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 4.46
+        },
+        "gpt-6-luna|image_only": {
+          "success": false,
+          "code": "F_XY_ALIGN",
+          "error": false,
+          "latency_s": 15.95
+        }
+      }
+    },
+    {
+      "task": "T6_OBSTACLE_CLEARANCE",
+      "arm": "four_cameras",
+      "seed": 7508,
+      "oracle_success": false,
+      "oracle_code": "F_XY_ALIGN",
+      "perceived_3d_geom": {
+        "success": false,
+        "code": "F_XY_ALIGN",
+        "reason": "xy=0.056"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 5.31
+        },
+        "gpt-4.1|image_only": {
+          "success": false,
+          "code": "F_ORDER",
+          "error": false,
+          "latency_s": 3.39
+        },
+        "gpt-6-luna|with_positions": {
+          "success": false,
+          "code": "F_XY_ALIGN",
+          "error": false,
+          "latency_s": 5.54
+        },
+        "gpt-6-luna|image_only": {
+          "success": false,
+          "code": "F_XY_ALIGN",
+          "error": false,
+          "latency_s": 5.61
+        }
+      }
+    },
+    {
+      "task": "T6_OBSTACLE_CLEARANCE",
+      "arm": "four_cameras",
+      "seed": 7509,
+      "oracle_success": true,
+      "oracle_code": "None",
+      "perceived_3d_geom": {
+        "success": true,
+        "code": "None",
+        "reason": "perceived stack ok"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 6.01
+        },
+        "gpt-4.1|image_only": {
+          "success": false,
+          "code": "F_ORDER",
+          "error": false,
+          "latency_s": 4.2
+        },
+        "gpt-6-luna|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 3.86
+        },
+        "gpt-6-luna|image_only": {
+          "success": false,
+          "code": "F_XY_ALIGN",
+          "error": false,
+          "latency_s": 5.94
+        }
+      }
+    },
+    {
+      "task": "T6_OBSTACLE_CLEARANCE",
+      "arm": "roboteach",
+      "seed": 7550,
+      "oracle_success": true,
+      "oracle_code": "None",
+      "perceived_3d_geom": {
+        "success": true,
+        "code": "None",
+        "reason": "perceived stack ok"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 5.36
+        },
+        "gpt-4.1|image_only": {
+          "success": false,
+          "code": "F_ORDER",
+          "error": false,
+          "latency_s": 2.65
+        },
+        "gpt-6-luna|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 3.55
+        },
+        "gpt-6-luna|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 6.46
+        },
+        "qwen/qwen3.8-27b|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 11.54
+        }
+      }
+    },
+    {
+      "task": "T6_OBSTACLE_CLEARANCE",
+      "arm": "roboteach",
+      "seed": 7551,
+      "oracle_success": true,
+      "oracle_code": "None",
+      "perceived_3d_geom": {
+        "success": true,
+        "code": "None",
+        "reason": "perceived stack ok"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 6.0
+        },
+        "gpt-4.1|image_only": {
+          "success": false,
+          "code": "F_ORDER",
+          "error": false,
+          "latency_s": 4.26
+        },
+        "gpt-6-luna|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 3.04
+        },
+        "gpt-6-luna|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 3.62
+        },
+        "qwen/qwen3.8-27b|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 10.71
+        }
+      }
+    },
+    {
+      "task": "T6_OBSTACLE_CLEARANCE",
+      "arm": "roboteach",
+      "seed": 7552,
+      "oracle_success": true,
+      "oracle_code": "None",
+      "perceived_3d_geom": {
+        "success": true,
+        "code": "None",
+        "reason": "perceived stack ok"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 4.51
+        },
+        "gpt-4.1|image_only": {
+          "success": false,
+          "code": "F_ORDER",
+          "error": false,
+          "latency_s": 3.1
+        },
+        "gpt-6-luna|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 3.35
+        },
+        "gpt-6-luna|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 5.36
+        },
+        "qwen/qwen3.8-27b|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 11.03
+        }
+      }
+    },
+    {
+      "task": "T6_OBSTACLE_CLEARANCE",
+      "arm": "roboteach",
+      "seed": 7553,
+      "oracle_success": true,
+      "oracle_code": "None",
+      "perceived_3d_geom": {
+        "success": true,
+        "code": "None",
+        "reason": "perceived stack ok"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 3.9
+        },
+        "gpt-4.1|image_only": {
+          "success": false,
+          "code": "F_ORDER",
+          "error": false,
+          "latency_s": 4.59
+        },
+        "gpt-6-luna|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 3.82
+        },
+        "gpt-6-luna|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 5.53
+        },
+        "qwen/qwen3.8-27b|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 11.05
+        }
+      }
+    },
+    {
+      "task": "T6_OBSTACLE_CLEARANCE",
+      "arm": "roboteach",
+      "seed": 7554,
+      "oracle_success": true,
+      "oracle_code": "None",
+      "perceived_3d_geom": {
+        "success": true,
+        "code": "None",
+        "reason": "perceived stack ok"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 3.18
+        },
+        "gpt-4.1|image_only": {
+          "success": false,
+          "code": "F_ORDER",
+          "error": false,
+          "latency_s": 2.61
+        },
+        "gpt-6-luna|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 5.0
+        },
+        "gpt-6-luna|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 4.69
+        },
+        "qwen/qwen3.8-27b|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 11.23
+        }
+      }
+    },
+    {
+      "task": "T6_OBSTACLE_CLEARANCE",
+      "arm": "roboteach",
+      "seed": 7555,
+      "oracle_success": true,
+      "oracle_code": "None",
+      "perceived_3d_geom": {
+        "success": true,
+        "code": "None",
+        "reason": "perceived stack ok"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 3.34
+        },
+        "gpt-4.1|image_only": {
+          "success": false,
+          "code": "F_ORDER",
+          "error": false,
+          "latency_s": 4.28
+        },
+        "gpt-6-luna|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 4.55
+        },
+        "gpt-6-luna|image_only": {
+          "success": false,
+          "code": "F_ORDER",
+          "error": false,
+          "latency_s": 6.31
+        }
+      }
+    },
+    {
+      "task": "T6_OBSTACLE_CLEARANCE",
+      "arm": "roboteach",
+      "seed": 7556,
+      "oracle_success": true,
+      "oracle_code": "None",
+      "perceived_3d_geom": {
+        "success": true,
+        "code": "None",
+        "reason": "perceived stack ok"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 3.9
+        },
+        "gpt-4.1|image_only": {
+          "success": false,
+          "code": "F_ORDER",
+          "error": false,
+          "latency_s": 2.85
+        },
+        "gpt-6-luna|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 3.35
+        },
+        "gpt-6-luna|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 5.48
+        }
+      }
+    },
+    {
+      "task": "T6_OBSTACLE_CLEARANCE",
+      "arm": "roboteach",
+      "seed": 7557,
+      "oracle_success": true,
+      "oracle_code": "None",
+      "perceived_3d_geom": {
+        "success": true,
+        "code": "None",
+        "reason": "perceived stack ok"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 5.08
+        },
+        "gpt-4.1|image_only": {
+          "success": false,
+          "code": "F_ORDER",
+          "error": false,
+          "latency_s": 4.81
+        },
+        "gpt-6-luna|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 3.83
+        },
+        "gpt-6-luna|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 5.83
+        }
+      }
+    },
+    {
+      "task": "T6_OBSTACLE_CLEARANCE",
+      "arm": "roboteach",
+      "seed": 7558,
+      "oracle_success": true,
+      "oracle_code": "None",
+      "perceived_3d_geom": {
+        "success": true,
+        "code": "None",
+        "reason": "perceived stack ok"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 4.79
+        },
+        "gpt-4.1|image_only": {
+          "success": false,
+          "code": "F_ORDER",
+          "error": false,
+          "latency_s": 6.68
+        },
+        "gpt-6-luna|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 3.82
+        },
+        "gpt-6-luna|image_only": {
+          "success": false,
+          "code": "F_XY_ALIGN",
+          "error": false,
+          "latency_s": 11.85
+        }
+      }
+    },
+    {
+      "task": "T6_OBSTACLE_CLEARANCE",
+      "arm": "roboteach",
+      "seed": 7559,
+      "oracle_success": true,
+      "oracle_code": "None",
+      "perceived_3d_geom": {
+        "success": true,
+        "code": "None",
+        "reason": "perceived stack ok"
+      },
+      "judges": {
+        "gpt-4.1|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 4.52
+        },
+        "gpt-4.1|image_only": {
+          "success": false,
+          "code": "F_ORDER",
+          "error": false,
+          "latency_s": 3.56
+        },
+        "gpt-6-luna|with_positions": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 3.67
+        },
+        "gpt-6-luna|image_only": {
+          "success": true,
+          "code": "None",
+          "error": false,
+          "latency_s": 4.74
+        }
+      }
+    }
+  ]
+}
