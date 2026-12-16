@@ -190,3 +190,59 @@ SYNTAX CONSTRAINTS:
         if plan.upper().startswith("IMPOSSIBLE"):
             return None
         return plan
+
+    @staticmethod
+    def synthesize_template(spec, checkpoint_idx: int = 0, kinematic_priors: dict | None = None) -> str | None:
+        """Deterministic template synthesizer for canonical task families (used in hybrid routing)."""
+        if spec is None or not getattr(spec, "matched", False):
+            return None
+        priors = dict(DEFAULT_KINEMATIC_PRIORS)
+        if kinematic_priors:
+            priors.update(kinematic_priors)
+        fam = spec.canonical_type
+        rel = float(priors["release_margin_z"])
+        lines: list[str] = []
+        if fam == "UNSTACK_SWAP" and spec.initial_stacks:
+            top, _bottom = spec.initial_stacks[0]
+            if checkpoint_idx == 0:
+                lines += [f'grasp("{top}")', "move_to([0.140, -0.290, 0.475])", "release()"]
+            else:
+                base, mover = spec.ordered_objects[0], spec.ordered_objects[1]
+                lines += [
+                    f'bp = get_object_position("{base}")',
+                    f'grasp("{mover}")',
+                    "move_to([bp[0], bp[1], bp[2] + 0.052])",
+                    "release()",
+                ]
+        elif fam in ("STACK_ORDERED", "OBSTACLE_CLEARANCE") and len(spec.ordered_objects) >= 2:
+            base, uppers = spec.ordered_objects[0], spec.ordered_objects[1:]
+            lines.append(f'bp = get_object_position("{base}")')
+            for k, u in enumerate(uppers, start=1):
+                lines += [f'grasp("{u}")', f"move_to([bp[0], bp[1], bp[2] + {k * rel:.3f}])", "release()"]
+        elif fam == "ALIGN_ROW" and len(spec.ordered_objects) >= 2:
+            sp = float(priors["row_spacing"])
+            for k, o in enumerate(spec.ordered_objects):
+                lines += [f'grasp("{o}")', f"move_to([0.290, {-0.22 + k * sp:.3f}, 0.455])", "release()"]
+        elif fam == "DIAGONAL_PAIR" and spec.relational_pairs:
+            d = float(priors["diagonal_delta"])
+            for i, (mov, ref) in enumerate(spec.relational_pairs):
+                lines += [
+                    f'r{i} = get_object_position("{ref}")',
+                    f'grasp("{mov}")',
+                    f"move_to([r{i}[0] + {d:.3f}, r{i}[1] - {d:.3f}, 0.455])",
+                    "release()",
+                ]
+        elif fam == "PLACE_INSIDE" and spec.ordered_objects:
+            c = spec.target_container or "brown_box"
+            slots = [(-0.032, -0.032), (0.032, -0.032), (0.0, 0.032)]
+            lines.append(f'bp = get_object_position("{c}")')
+            for (dx, dy), o in zip(slots, spec.ordered_objects):
+                lines += [
+                    f'grasp("{o}")',
+                    f"move_to([bp[0] + {dx:.3f}, bp[1] + {dy:.3f}, bp[2] + {rel:.3f}])",
+                    "release()",
+                ]
+        else:
+            return None
+        lines.append("home()")
+        return "\n".join(lines)

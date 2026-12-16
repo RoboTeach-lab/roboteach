@@ -49,6 +49,24 @@ class CanonicalTaskOntology:
         "OBSTACLE_CLEARANCE",
     )
 
+    JSON_PARSER_SYSTEM_PROMPT = (
+        "You parse Turkish or English tabletop robot manipulation commands into strict JSON. "
+        "Available objects: red_cube, blue_cube, green_cube, yellow_cube, brown_box. "
+        "Known canonical families (use ONLY if the ENTIRE command matches one of these 6 single-goal tasks):\n"
+        "- STACK_ORDERED: build ONE single vertical tower of 2-4 cubes (ordered_objects bottom-to-top).\n"
+        "- ALIGN_ROW: place 4 cubes in one collinear straight line/row on the table (ordered_objects in order).\n"
+        "- DIAGONAL_PAIR: place cube(s) diagonally offset from reference cube(s) (relational_pairs=[[moving,ref],...]).\n"
+        "- PLACE_INSIDE: put cube(s) inside brown_box (ordered_objects, target_container='brown_box').\n"
+        "- UNSTACK_SWAP: command explicitly says one cube is ALREADY on another and asks to swap/re-stack them "
+        "(initial_stacks=[[top_init, bottom_init]], ordered_objects=[bottom_goal, top_goal]).\n"
+        "- OBSTACLE_CLEARANCE: carry cube over an obstacle wall/barrier to stack on another cube "
+        "(ordered_objects=[bottom_goal, top_goal], has_obstacle=true).\n"
+        "- UNKNOWN: ANY other task (e.g., midpoint/between, specific distance like 15 cm, TWO separate towers, "
+        "compound multi-goal tasks combining box+stack, triangle/square shapes, etc.).\n"
+        "Output ONLY valid JSON with keys: canonical_type, ordered_objects, relational_pairs, "
+        "target_container, initial_stacks, has_obstacle."
+    )
+
     def __init__(self, llm_client=None, model: str = "qwen/qwen3.8-27b"):
         self.llm_client = llm_client
         self.model = model
@@ -135,7 +153,7 @@ class CanonicalTaskOntology:
                     pairs.append((mentions[i], mentions[i + 1]))
         return pairs
 
-    def parse(self, task: str) -> TaskSpec:
+    def parse(self, task: str, ambiguity_failsafe: bool = False) -> TaskSpec:
         low = task.strip().lower()
         initial_stacks = self._detect_initial_stacks(low)
 
@@ -178,6 +196,22 @@ class CanonicalTaskOntology:
                 "stack", "on top", "tower", "pile", "yığ", "yig", "tepesine", "atop",
             )
         )
+
+        if ambiguity_failsafe:
+            multi_tower = any(
+                w in goal_clause
+                for w in ("iki ayrı", "iki ayri", "iki kule", "iki küçük kule", "iki ikili", "two separate", "two distinct", "two towers", "two mini")
+            )
+            compound_goals = (is_inside and (is_stack or is_row or is_diagonal)) or (is_diagonal and is_stack)
+            if multi_tower or (compound_goals and not initial_stacks and not has_obstacle):
+                return TaskSpec(
+                    raw_task=task,
+                    canonical_type="UNKNOWN",
+                    ordered_objects=mentions or list(ALL_CUBES),
+                    initial_stacks=initial_stacks,
+                    has_obstacle=has_obstacle,
+                    matched=False,
+                )
 
         if initial_stacks and (is_stack or re.search(r"\b(?:on|onto|swap|reverse)\b", goal_clause) or "yer değiştir" in goal_clause):
             canonical = "UNSTACK_SWAP"
@@ -304,6 +338,49 @@ class CanonicalTaskOntology:
             return [c0, c1]
         # Otherwise "put A on top of B" / "A küpünü B'nin üstüne koy": c0 is moving (top), c1 is support (bottom)
         return [c1, c0]
+
+    def parse_json(self, task: str, llm_client=None, model: str | None = None) -> TaskSpec:
+        """Structured JSON-schema LLM parser with explicit UNKNOWN rejection for OOD/compound commands."""
+        client = llm_client or self.llm_client
+        if client is None:
+            return self.parse(task, ambiguity_failsafe=True)
+        mdl = model or self.model
+        req = dict(
+            model=mdl,
+            messages=[
+                {"role": "system", "content": self.JSON_PARSER_SYSTEM_PROMPT},
+                {"role": "user", "content": f'Command: "{task}"'},
+            ],
+        )
+        if "gpt-6" in mdl or "gpt-5" in mdl:
+            req["reasoning_effort"] = "low"
+            req["max_completion_tokens"] = 450
+        else:
+            req["temperature"] = 0.0
+            req["max_tokens"] = 450
+        resp = client.chat.completions.create(**req)
+        txt = (resp.choices[0].message.content or "").strip()
+        m = re.search(r"\{.*\}", txt, re.DOTALL)
+        if not m:
+            return TaskSpec(raw_task=task, canonical_type="UNKNOWN", matched=False)
+        try:
+            data = json.loads(m.group(0))
+        except Exception:
+            return TaskSpec(raw_task=task, canonical_type="UNKNOWN", matched=False)
+        fam = str(data.get("canonical_type", "UNKNOWN")).strip().upper()
+        matched = fam in self.CANONICAL_FAMILIES
+        pairs = [tuple(p) for p in (data.get("relational_pairs") or []) if isinstance(p, (list, tuple)) and len(p) == 2]
+        istacks = [list(s) for s in (data.get("initial_stacks") or []) if isinstance(s, (list, tuple)) and len(s) == 2]
+        return TaskSpec(
+            raw_task=task,
+            canonical_type=fam if matched else "UNKNOWN",
+            ordered_objects=list(data.get("ordered_objects") or []),
+            relational_pairs=pairs,
+            target_container=data.get("target_container") or ("brown_box" if fam == "PLACE_INSIDE" else None),
+            initial_stacks=istacks,
+            has_obstacle=bool(data.get("has_obstacle", fam == "OBSTACLE_CLEARANCE")),
+            matched=matched,
+        )
 
     def decompose_checkpoints(self, spec: TaskSpec) -> list[str]:
         """Produces deterministic, verifiable sequential sub-goals for multi-step execution."""

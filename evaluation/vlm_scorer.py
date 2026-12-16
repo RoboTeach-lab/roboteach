@@ -1,4 +1,5 @@
 # vlm_scorer.py — Multi-view VLM Judge with Causal Failure Taxonomy & Zero Fake-Success Fallback
+import math
 import os
 import re
 import time
@@ -130,6 +131,7 @@ class VLMScorer:
         perceived_details: dict | None = None,
         prefer_multimodal: bool = True,
         allow_pointcloud_fallback: bool = False,
+        aligned_thresholds: bool = False,
     ) -> dict:
         if self.client is None:
             return {
@@ -176,7 +178,28 @@ class VLMScorer:
                     {"type": "image_url", "image_url": {"url": f"data:image/png;base64,{img_side['b64']}"}},
                 ]
 
-            vlm_prompt = f"""Evaluate the FINAL workspace state of this robotic manipulation task using the three synchronized camera views (left: front isometric, center: overhead top, right: side isometric) AND the perceived 3D center coordinates (if given).
+            if aligned_thresholds:
+                vlm_prompt = f"""Evaluate the FINAL workspace state of this robotic manipulation task using the three synchronized camera views (left: front isometric, center: overhead top, right: side isometric) AND the perceived 3D center coordinates (if given).
+COLOR/OBJECT LEGEND (Turkish -> workspace object): kırmızı=red cube, mavi=blue cube, yeşil=green cube, sarı=yellow cube, kahverengi kutu/açık kutu=hollow brown box, duvar/engel=purple obstacle wall.
+WORKSPACE GEOMETRY FACTS: Table surface is at z=0.420m (cubes resting flat on table have center z=0.445m, tolerance ±0.025m, i.e., z in [0.420, 0.470]m). Cubes are 0.050m (half=0.025m). Any cube off the table (z<0.36m or |x|>0.58m or |y|>0.58m) is an immediate FAILURE (F_COLLISION).
+TASK: "{task}"{obs_summary_block}
+EXACT EVALUATION CRITERIA (matching simulator ground-truth thresholds):
+(1) Ordered stack: requested bottom-to-top color sequence upright on table. Base cube center z<=0.475m. For EVERY consecutive pair (lower, upper): vertical gap upper_z - lower_z >= 0.036m, horizontal Euclidean distance hypot(upper_x - lower_x, upper_y - lower_y) <= 0.032m, and upper cube tilt <= 0.35 rad (~20 deg). Judge ONLY the final state.
+(2) Row ("yan yana"): all 4 named cubes resting on table (|z - 0.445| <= 0.025m, none stacked), collinear along X or Y with cross-axis spread (max - min along minor axis) <= 0.032m, AND every consecutive center-to-center gap along the main axis in [0.046, 0.095]m. If gaps are outside [0.046, 0.095]m or cross-axis spread > 0.032m, VISUAL_SUCCESS MUST be False (F_XY_ALIGN).
+(3) Diagonal ("çaprazına"): for EVERY named (moving, reference) pair, both cubes rest on table (|z - 0.445| < 0.025m) AND BOTH |dx| in [0.035, 0.115]m AND |dy| in [0.035, 0.115]m.
+(4) Container ("kutunun içine"): ALL requested target cubes rest inside the brown_box cavity with |x - box_x| <= 0.068m, |y - box_y| <= 0.068m, AND 0.425m <= z <= 0.515m. If even 1 target cube violates these bounds (outside box, on rim, or on table), VISUAL_SUCCESS MUST be False and FAILURE_CODE MUST be F_CONTAINER_RIM.
+(5) Swap / Unstack / Obstacle ("ama ... zaten ..." / "engelin"): the clause after "ama" describes the INITIAL state to undo; judge ONLY whether the final requested stack satisfies criterion (1) (base z<=0.475m, dz>=0.036m, hypot(dx,dy)<=0.032m, tilt<=0.35 rad) and no cube fell off the table.
+FAILURE CODES (use None if successful):
+{codes_desc}
+Reply strictly with these 6 lines (put verdict lines FIRST, keep REASONING to 1 short sentence):
+VISUAL_SUCCESS: True or False
+VISUAL_SCORE: <0.00 to 1.00>
+FAILURE_CODE: <code or None>
+ISSUE: <short cause or None>
+LEARNED_INSTRUCTION: <1 short geometric fix or None>
+REASONING: <1 concise factual sentence citing observed positions/views>"""
+            else:
+                vlm_prompt = f"""Evaluate the FINAL workspace state of this robotic manipulation task using the three synchronized camera views (left: front isometric, center: overhead top, right: side isometric) AND the perceived 3D center coordinates (if given).
 COLOR/OBJECT LEGEND (Turkish -> workspace object): kırmızı=red cube, mavi=blue cube, yeşil=green cube, sarı=yellow cube, kahverengi kutu/açık kutu=hollow brown box, duvar/engel=purple obstacle wall.
 WORKSPACE GEOMETRY FACTS: Table surface is at z=0.420m (cubes resting flat on table have center z~0.445m). Cubes are 0.050m (half=0.025m). A block stacked on another has vertical gap dz>=0.036m and horizontal dx,dy<0.025m. Hollow brown_box has center xy and inner cavity half-extent ~0.056m; cubes inside have |dx|<0.056m and |dy|<0.056m relative to brown_box AND z between 0.43m and 0.52m (above z=0.50m perched on rim fails).
 TASK: "{task}"{obs_summary_block}
@@ -444,3 +467,75 @@ LEARNED_INSTRUCTION: <1 actionable geometric correction or None>"""
         if out["visual_success"] and not out["parse_error"]:
             out["failure_code"] = "None"
         return out
+
+    @staticmethod
+    def evaluate_perceived_3d(spec, perceived_details: dict) -> dict:
+        """Zero-API deterministic 3D geometric verifier applying simulator thresholds to perceived coordinates."""
+        def pos(name):
+            info = perceived_details.get(name)
+            return list(info["position"]) if info and "position" in info else None
+
+        for c in ("red_cube", "blue_cube", "green_cube", "yellow_cube"):
+            p_c = pos(c)
+            if p_c is not None and (p_c[2] < 0.36 or abs(p_c[0]) > 0.58 or abs(p_c[1]) > 0.58):
+                return {"success": False, "failure_code": "F_COLLISION", "reason": f"{c} out of table bounds"}
+
+        fam = spec.canonical_type
+        if fam in ("STACK_ORDERED", "UNSTACK_SWAP", "OBSTACLE_CLEARANCE"):
+            ordered = spec.ordered_objects
+            if len(ordered) < 2:
+                return {"success": False, "failure_code": "F_ORDER", "reason": "insufficient order"}
+            ps = [pos(c) for c in ordered]
+            if any(x is None for x in ps):
+                return {"success": False, "failure_code": "F_OCCLUSION_STALE", "reason": "missing perceived cube"}
+            if ps[0][2] > 0.475:
+                return {"success": False, "failure_code": "F_ORDER", "reason": f"base {ordered[0]} z={ps[0][2]:.3f}"}
+            for lo, up in zip(ps[:-1], ps[1:]):
+                dz = up[2] - lo[2]
+                xy = math.hypot(up[0] - lo[0], up[1] - lo[1])
+                if dz < 0.036:
+                    return {"success": False, "failure_code": "F_Z_DROP" if xy < 0.05 else "F_XY_ALIGN", "reason": f"dz={dz:.3f}"}
+                if xy > 0.032:
+                    return {"success": False, "failure_code": "F_XY_ALIGN", "reason": f"xy={xy:.3f}"}
+            return {"success": True, "failure_code": "None", "reason": "perceived stack ok"}
+
+        if fam == "ALIGN_ROW":
+            ps = [pos(c) for c in spec.ordered_objects]
+            if any(x is None for x in ps):
+                return {"success": False, "failure_code": "F_OCCLUSION_STALE", "reason": "missing cube"}
+            for c, p_c in zip(spec.ordered_objects, ps):
+                if abs(p_c[2] - 0.445) > 0.025:
+                    return {"success": False, "failure_code": "F_Z_DROP", "reason": f"{c} not flat"}
+            xs, ys = [x[0] for x in ps], [x[1] for x in ps]
+            sx, sy = max(xs) - min(xs), max(ys) - min(ys)
+            spread = min(sx, sy)
+            main = sorted(ys if sy >= sx else xs)
+            gaps = [main[i + 1] - main[i] for i in range(len(main) - 1)]
+            if spread <= 0.032 and all(0.046 <= g <= 0.095 for g in gaps):
+                return {"success": True, "failure_code": "None", "reason": "perceived row ok"}
+            return {"success": False, "failure_code": "F_XY_ALIGN", "reason": f"spread={spread:.3f} gaps={[round(g,3) for g in gaps]}"}
+
+        if fam == "DIAGONAL_PAIR":
+            for mov, ref in spec.relational_pairs:
+                mp, rp = pos(mov), pos(ref)
+                if mp is None or rp is None:
+                    return {"success": False, "failure_code": "F_OCCLUSION_STALE", "reason": "missing pair cube"}
+                dx, dy = abs(mp[0] - rp[0]), abs(mp[1] - rp[1])
+                on_t = abs(mp[2] - 0.445) < 0.025 and abs(rp[2] - 0.445) < 0.025
+                if not (on_t and 0.035 <= dx <= 0.115 and 0.035 <= dy <= 0.115):
+                    return {"success": False, "failure_code": "F_XY_ALIGN", "reason": f"dx={dx:.3f},dy={dy:.3f}"}
+            return {"success": True, "failure_code": "None", "reason": "perceived diag ok"}
+
+        if fam == "PLACE_INSIDE":
+            bp = pos(spec.target_container or "brown_box")
+            if bp is None:
+                return {"success": False, "failure_code": "F_CONTAINER_RIM", "reason": "box missing"}
+            for c in spec.ordered_objects:
+                cp = pos(c)
+                if cp is None:
+                    return {"success": False, "failure_code": "F_CONTAINER_RIM", "reason": f"{c} missing"}
+                if not (abs(cp[0] - bp[0]) <= 0.068 and abs(cp[1] - bp[1]) <= 0.068 and 0.425 <= cp[2] <= 0.515):
+                    return {"success": False, "failure_code": "F_CONTAINER_RIM", "reason": f"{c} outside box"}
+            return {"success": True, "failure_code": "None", "reason": "perceived box ok"}
+
+        return {"success": False, "failure_code": "F_XY_ALIGN", "reason": "unknown family"}

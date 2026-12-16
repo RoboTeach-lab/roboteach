@@ -16,9 +16,17 @@ class VisionLocator:
     MIN_PIXELS_TOP = 14
     MIN_PIXELS_LAT = 10
 
-    def __init__(self, camera, object_dimensions: dict):
+    def __init__(
+        self,
+        camera,
+        object_dimensions: dict,
+        lateral_ray_coeff: float = 0.82,
+        min_top_points: int = 24,
+    ):
         self.camera = camera
         self.object_dimensions = object_dimensions
+        self.lateral_ray_coeff = float(lateral_ray_coeff)
+        self.min_top_points = int(min_top_points)
         self._last_known: dict[str, list[float]] = {}
         self._last_metadata: dict[str, dict] = {}
 
@@ -100,7 +108,7 @@ class VisionLocator:
         # 1. Overhead camera first (unbiased XY when unoccluded)
         top_frame = cached_frames.get("top") if cached_frames is not None else None
         top_pts = self._extract_view_cloud("top", object_name, frame=top_frame)
-        if top_pts is not None and len(top_pts) >= 24:
+        if top_pts is not None and len(top_pts) >= self.min_top_points:
             cx = float(np.median(top_pts[:, 0]))
             cy = float(np.median(top_pts[:, 1]))
             z_top = float(np.percentile(top_pts[:, 2], 85))
@@ -151,7 +159,7 @@ class VisionLocator:
                 horiz_unit = horiz_ray / norm
             else:
                 horiz_unit = np.zeros(2)
-            est_xy = surf_med[:2] + horiz_unit * (half[0] * 0.82)
+            est_xy = surf_med[:2] + horiz_unit * (half[0] * self.lateral_ray_coeff)
             # Vertical center from visible side face median
             est_z = float(np.clip(np.median(pts[:, 2]), 0.445, self.Z_MAX))
             fused_centers.append([float(est_xy[0]), float(est_xy[1]), est_z])
