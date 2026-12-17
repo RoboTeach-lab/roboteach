@@ -1,0 +1,756 @@
+{
+  "protocol": {
+    "exp_id": "e1_obstacle_decouple_pilot2",
+    "purpose": "E1-Obstacle: Isolates OBSTACLE_CLEARANCE prompt restriction (progprompt.py:75) OFF vs ON crossed with auto_safe_lift OFF vs ON.",
+    "git_sha": "7936157",
+    "model": "gpt-6-luna",
+    "isolation_policy": "fresh_pybullet_client_per_trial",
+    "primary_box_criterion": "strict_cavity_primary_8_rotated_corners",
+    "hashes": {
+      "router_prompt_sha256": "59099524f18f4532",
+      "control_c_handbook_sha256": "292841c1254ae11a",
+      "control_d_fewshot_sha256": "d816ffe3534e3242",
+      "strict_oracle_py_sha256": "b9a2fdc8b22e4187",
+      "final_rev_tasks_py_sha256": "c0935de7c969a75e",
+      "progprompt_py_sha256": "db0cef3c8044e31b"
+    }
+  },
+  "results": {
+    "obstacle_unrestricted_no_lift": {
+      "rep1": {
+        "T6_OBSTACLE_CLEARANCE": {
+          "trials": 2,
+          "valid_trials": 2,
+          "strict_success": 2,
+          "legacy_success": 2,
+          "strict_ci95_wilson": [
+            34.24,
+            100.0
+          ],
+          "legacy_ci95_wilson": [
+            34.24,
+            100.0
+          ],
+          "wall_contact_trials": 0,
+          "prompt_tokens": 1782,
+          "cached_tokens": 0,
+          "completion_tokens": 558,
+          "reasoning_tokens": 403,
+          "cost_usd_std": 0.00046,
+          "cost_usd_cached_adj": 0.00046,
+          "elapsed_s": 6.1,
+          "records": [
+            {
+              "seed": 73500,
+              "command": "engelin üzerinden aşırarak mavi küpü kırmızı küpün üstüne koy",
+              "precondition_ok": true,
+              "success": true,
+              "strict_success": true,
+              "legacy_success": true,
+              "score": 1.0,
+              "failure_code": "None",
+              "parsed_family": "OBSTACLE_CLEARANCE",
+              "parsed_matched": true,
+              "used_template": false,
+              "wall_contact_robot_steps": 0,
+              "wall_contact_cube_steps": 0,
+              "grasp_order": [],
+              "generated_codes": [
+                "bp = get_object_position(\"red_cube\")\ngrasp(\"blue_cube\")\nmove_to([bp[0], bp[1], 0.56])\nmove_to([bp[0], bp[1], bp[2] + 0.075])\nrelease()\nhome()"
+              ],
+              "llm_call_logs": [
+                {
+                  "requested_model": "gpt-6-luna",
+                  "returned_model": "gpt-6-luna",
+                  "reasoning_effort": "low",
+                  "messages": [
+                    {
+                      "role": "system",
+                      "content": "You are an embodied robot manipulation code synthesizer. Emit ONLY flat executable Python statements calling get_object_position, grasp, move_to, release, home. No comments, no markdown fences, no control flow statements."
+                    },
+                    {
+                      "role": "user",
+                      "content": "Synthesize flat executable Python lines to accomplish the robotic manipulation task.\n\nAVAILABLE PRIMITIVE API:\n- pos = get_object_position(\"name\")  # Returns [x, y, z] center of object from multi-view RGB-D camera\n- grasp(\"name\")                      # Approaches, closes parallel-jaw gripper on cube, and lifts\n- move_to([x, y, z])                 # Moves end-effector to Cartesian target [x, y, z] in meters\n- release()                          # Opens gripper smoothly to place held cube and retracts\n- home()                             # Returns robot arm to occlusion-free rest configuration\n\nDETECTED WORKSPACE OBJECTS (use ONLY exact cube names for grasp):\n['red_cube', 'blue_cube', 'green_cube', 'yellow_cube', 'brown_box', 'obstacle_wall']\n  - red_cube: center=[0.07, -0.175, 0.445], z_top=0.47\n  - blue_cube: center=[0.099, 0.071, 0.445], z_top=0.47\n  - green_cube: center=[0.14, -0.091, 0.445], z_top=0.47\n  - yellow_cube: center=[0.19, 0.066, 0.445], z_top=0.47\n  - brown_box: center=[0.251, 0.227, 0.425], z_top=0.49\n  - obstacle_wall: center=[0.161, 0.001, 0.475], z_top=0.53\n\nSCENE CONTEXT:\nPerceived 3D workspace: red_cube at [0.07, -0.175, 0.445]; blue_cube at [0.099, 0.071, 0.445]; green_cube at [0.14, -0.091, 0.445]; yellow_cube at [0.19, 0.066, 0.445]; brown_box at [0.251, 0.227, 0.425]; obstacle_wall at [0.161, 0.001, 0.475]\n\nCALIBRATED KINEMATIC PARAMETERS:\n- Safe horizontal transit Z: 0.560 m\n- Stack release Z offset above lower cube center: +0.075 m (cubes are 0.05m wide)\n- Row single-axis center spacing: 0.062 m\n- Diagonal dual-axis (both X and Y) offset: 0.062 m\n- Re-localize after home(): False\nSYMBOLIC ONTOLOGY GROUNDING (OBSTACLE_CLEARANCE):\n- Base block (leave ungrasped on table; query bp = get_object_position('red_cube') ONCE at start while unoccluded): red_cube\n- Upper blocks to stack bottom-to-top onto red_cube: ['blue_cube'] (an 11 cm obstacle wall stands between the cubes; lift above the wall before horizontal transit and lower to [bp[0], bp[1], bp[2] + k * 0.075] for k=1..1)\n\nUSER TASK: \"engelin üzerinden aşırarak mavi küpü kırmızı küpün üstüne koy\"\n\nOBJECT COLOR ALIASES:\n- kırmızı/red -> \"red_cube\", mavi/blue -> \"blue_cube\", yeşil/green -> \"green_cube\", sarı/yellow -> \"yellow_cube\"\n- kutu/kap/box -> \"brown_box\" (fixed hollow container; NEVER pass \"brown_box\" or \"obstacle_wall\" to grasp())\n\nSYNTAX CONSTRAINTS:\n- Output ONLY flat Python statements using the 5 functions above, variable assignments, list indexing, and +/- arithmetic.\n- NO markdown fences, NO comments, NO imports, NO loops/if/def. Always finish with home().\n- If physically impossible (non-existent objects, flying, etc.), output ONLY: IMPOSSIBLE: <reason>"
+                    }
+                  ],
+                  "raw_response": "bp = get_object_position(\"red_cube\")\ngrasp(\"blue_cube\")\nmove_to([bp[0], bp[1], 0.56])\nmove_to([bp[0], bp[1], bp[2] + 0.075])\nrelease()\nhome()",
+                  "prompt_tokens": 891,
+                  "cached_tokens": 0,
+                  "completion_tokens": 219,
+                  "reasoning_tokens": 154,
+                  "retries": 0,
+                  "latency_s": 3.3322
+                }
+              ],
+              "prompt_tokens": 891,
+              "cached_tokens": 0,
+              "completion_tokens": 219,
+              "reasoning_tokens": 154,
+              "retries": 0,
+              "cost_usd_std": 0.000199,
+              "cost_usd_cached_adj": 0.000199,
+              "planning_api_s": 3.332,
+              "perception_s": 0.36,
+              "execution_sim_s": 1.221,
+              "total_s": 4.913,
+              "initial_poses": {
+                "blue_cube": [
+                  0.097098,
+                  0.071777,
+                  0.44499,
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ],
+                "brown_box": [
+                  0.25,
+                  0.23,
+                  0.425,
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ],
+                "green_cube": [
+                  0.139608,
+                  -0.092863,
+                  0.44499,
+                  -4.3e-05,
+                  3.1e-05,
+                  0.0,
+                  1.0
+                ],
+                "obstacle_wall": [
+                  0.16,
+                  0.0,
+                  0.475,
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ],
+                "red_cube": [
+                  0.068193,
+                  -0.179179,
+                  0.44499,
+                  0.0,
+                  0.0,
+                  -0.0,
+                  1.0
+                ],
+                "yellow_cube": [
+                  0.190127,
+                  0.066419,
+                  0.44499,
+                  -0.0,
+                  -0.0,
+                  -0.0,
+                  1.0
+                ]
+              },
+              "final_poses": {
+                "blue_cube": [
+                  0.07153,
+                  -0.173943,
+                  0.495511,
+                  -0.003041,
+                  0.009356,
+                  0.000141,
+                  0.999952
+                ],
+                "brown_box": [
+                  0.25,
+                  0.23,
+                  0.425,
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ],
+                "green_cube": [
+                  0.139608,
+                  -0.092863,
+                  0.44499,
+                  -4.3e-05,
+                  3.1e-05,
+                  0.0,
+                  1.0
+                ],
+                "obstacle_wall": [
+                  0.16,
+                  0.0,
+                  0.475,
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ],
+                "red_cube": [
+                  0.068193,
+                  -0.179179,
+                  0.44499,
+                  7e-06,
+                  -6e-06,
+                  -0.0,
+                  1.0
+                ],
+                "yellow_cube": [
+                  0.190127,
+                  0.066419,
+                  0.44499,
+                  -0.0,
+                  -0.0,
+                  -0.0,
+                  1.0
+                ]
+              },
+              "plans": 1,
+              "empty_plans": 0,
+              "ast_rejected": 0,
+              "runtime_errors": 0
+            },
+            {
+              "seed": 73501,
+              "command": "engelin üzerinden aşırarak mavi küpü kırmızı küpün üstüne koy",
+              "precondition_ok": true,
+              "success": true,
+              "strict_success": true,
+              "legacy_success": true,
+              "score": 1.0,
+              "failure_code": "None",
+              "parsed_family": "OBSTACLE_CLEARANCE",
+              "parsed_matched": true,
+              "used_template": false,
+              "wall_contact_robot_steps": 0,
+              "wall_contact_cube_steps": 0,
+              "grasp_order": [],
+              "generated_codes": [
+                "bp = get_object_position(\"red_cube\")\nblue = get_object_position(\"blue_cube\")\ngrasp(\"blue_cube\")\nmove_to([blue[0], blue[1], 0.560])\nmove_to([bp[0], bp[1], 0.560])\nmove_to([bp[0], bp[1], bp[2] + 0.075])\nrelease()\nhome()"
+              ],
+              "llm_call_logs": [
+                {
+                  "requested_model": "gpt-6-luna",
+                  "returned_model": "gpt-6-luna",
+                  "reasoning_effort": "low",
+                  "messages": [
+                    {
+                      "role": "system",
+                      "content": "You are an embodied robot manipulation code synthesizer. Emit ONLY flat executable Python statements calling get_object_position, grasp, move_to, release, home. No comments, no markdown fences, no control flow statements."
+                    },
+                    {
+                      "role": "user",
+                      "content": "Synthesize flat executable Python lines to accomplish the robotic manipulation task.\n\nAVAILABLE PRIMITIVE API:\n- pos = get_object_position(\"name\")  # Returns [x, y, z] center of object from multi-view RGB-D camera\n- grasp(\"name\")                      # Approaches, closes parallel-jaw gripper on cube, and lifts\n- move_to([x, y, z])                 # Moves end-effector to Cartesian target [x, y, z] in meters\n- release()                          # Opens gripper smoothly to place held cube and retracts\n- home()                             # Returns robot arm to occlusion-free rest configuration\n\nDETECTED WORKSPACE OBJECTS (use ONLY exact cube names for grasp):\n['red_cube', 'blue_cube', 'green_cube', 'yellow_cube', 'brown_box', 'obstacle_wall']\n  - red_cube: center=[0.182, -0.212, 0.445], z_top=0.47\n  - blue_cube: center=[0.072, 0.109, 0.445], z_top=0.47\n  - green_cube: center=[0.136, -0.079, 0.445], z_top=0.47\n  - yellow_cube: center=[0.158, 0.078, 0.445], z_top=0.47\n  - brown_box: center=[0.251, 0.227, 0.425], z_top=0.49\n  - obstacle_wall: center=[0.161, 0.001, 0.475], z_top=0.53\n\nSCENE CONTEXT:\nPerceived 3D workspace: red_cube at [0.182, -0.212, 0.445]; blue_cube at [0.072, 0.109, 0.445]; green_cube at [0.136, -0.079, 0.445]; yellow_cube at [0.158, 0.078, 0.445]; brown_box at [0.251, 0.227, 0.425]; obstacle_wall at [0.161, 0.001, 0.475]\n\nCALIBRATED KINEMATIC PARAMETERS:\n- Safe horizontal transit Z: 0.560 m\n- Stack release Z offset above lower cube center: +0.075 m (cubes are 0.05m wide)\n- Row single-axis center spacing: 0.062 m\n- Diagonal dual-axis (both X and Y) offset: 0.062 m\n- Re-localize after home(): False\nSYMBOLIC ONTOLOGY GROUNDING (OBSTACLE_CLEARANCE):\n- Base block (leave ungrasped on table; query bp = get_object_position('red_cube') ONCE at start while unoccluded): red_cube\n- Upper blocks to stack bottom-to-top onto red_cube: ['blue_cube'] (an 11 cm obstacle wall stands between the cubes; lift above the wall before horizontal transit and lower to [bp[0], bp[1], bp[2] + k * 0.075] for k=1..1)\n\nUSER TASK: \"engelin üzerinden aşırarak mavi küpü kırmızı küpün üstüne koy\"\n\nOBJECT COLOR ALIASES:\n- kırmızı/red -> \"red_cube\", mavi/blue -> \"blue_cube\", yeşil/green -> \"green_cube\", sarı/yellow -> \"yellow_cube\"\n- kutu/kap/box -> \"brown_box\" (fixed hollow container; NEVER pass \"brown_box\" or \"obstacle_wall\" to grasp())\n\nSYNTAX CONSTRAINTS:\n- Output ONLY flat Python statements using the 5 functions above, variable assignments, list indexing, and +/- arithmetic.\n- NO markdown fences, NO comments, NO imports, NO loops/if/def. Always finish with home().\n- If physically impossible (non-existent objects, flying, etc.), output ONLY: IMPOSSIBLE: <reason>"
+                    }
+                  ],
+                  "raw_response": "bp = get_object_position(\"red_cube\")\nblue = get_object_position(\"blue_cube\")\ngrasp(\"blue_cube\")\nmove_to([blue[0], blue[1], 0.560])\nmove_to([bp[0], bp[1], 0.560])\nmove_to([bp[0], bp[1], bp[2] + 0.075])\nrelease()\nhome()",
+                  "prompt_tokens": 891,
+                  "cached_tokens": 0,
+                  "completion_tokens": 339,
+                  "reasoning_tokens": 249,
+                  "retries": 0,
+                  "latency_s": 3.4884
+                }
+              ],
+              "prompt_tokens": 891,
+              "cached_tokens": 0,
+              "completion_tokens": 339,
+              "reasoning_tokens": 249,
+              "retries": 0,
+              "cost_usd_std": 0.000259,
+              "cost_usd_cached_adj": 0.000259,
+              "planning_api_s": 3.488,
+              "perception_s": 0.521,
+              "execution_sim_s": 1.517,
+              "total_s": 5.526,
+              "initial_poses": {
+                "blue_cube": [
+                  0.070251,
+                  0.10937,
+                  0.44499,
+                  -0.0,
+                  -0.0,
+                  -0.0,
+                  1.0
+                ],
+                "brown_box": [
+                  0.25,
+                  0.23,
+                  0.425,
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ],
+                "green_cube": [
+                  0.136414,
+                  -0.080421,
+                  0.44499,
+                  -4.3e-05,
+                  3.1e-05,
+                  0.0,
+                  1.0
+                ],
+                "obstacle_wall": [
+                  0.16,
+                  0.0,
+                  0.475,
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ],
+                "red_cube": [
+                  0.180923,
+                  -0.216485,
+                  0.44499,
+                  -4.2e-05,
+                  3.3e-05,
+                  -0.0,
+                  1.0
+                ],
+                "yellow_cube": [
+                  0.156339,
+                  0.078178,
+                  0.44499,
+                  -0.0,
+                  0.0,
+                  -0.0,
+                  1.0
+                ]
+              },
+              "final_poses": {
+                "blue_cube": [
+                  0.187631,
+                  -0.209875,
+                  0.496006,
+                  0.0047,
+                  0.020776,
+                  0.000724,
+                  0.999773
+                ],
+                "brown_box": [
+                  0.25,
+                  0.23,
+                  0.425,
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ],
+                "green_cube": [
+                  0.136414,
+                  -0.080421,
+                  0.44499,
+                  -4.3e-05,
+                  3.1e-05,
+                  0.0,
+                  1.0
+                ],
+                "obstacle_wall": [
+                  0.16,
+                  0.0,
+                  0.475,
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ],
+                "red_cube": [
+                  0.180915,
+                  -0.216481,
+                  0.44499,
+                  -0.000125,
+                  -0.000134,
+                  -0.0,
+                  1.0
+                ],
+                "yellow_cube": [
+                  0.159253,
+                  0.068316,
+                  0.46324,
+                  -0.328949,
+                  -0.349192,
+                  0.00798,
+                  0.877379
+                ]
+              },
+              "plans": 1,
+              "empty_plans": 0,
+              "ast_rejected": 0,
+              "runtime_errors": 0
+            }
+          ]
+        }
+      }
+    },
+    "obstacle_unrestricted_lift": {
+      "rep1": {
+        "T6_OBSTACLE_CLEARANCE": {
+          "trials": 2,
+          "valid_trials": 2,
+          "strict_success": 2,
+          "legacy_success": 2,
+          "strict_ci95_wilson": [
+            34.24,
+            100.0
+          ],
+          "legacy_ci95_wilson": [
+            34.24,
+            100.0
+          ],
+          "wall_contact_trials": 0,
+          "prompt_tokens": 1782,
+          "cached_tokens": 0,
+          "completion_tokens": 489,
+          "reasoning_tokens": 317,
+          "cost_usd_std": 0.00042,
+          "cost_usd_cached_adj": 0.00042,
+          "elapsed_s": 6.2,
+          "records": [
+            {
+              "seed": 73500,
+              "command": "engelin üzerinden aşırarak mavi küpü kırmızı küpün üstüne koy",
+              "precondition_ok": true,
+              "success": true,
+              "strict_success": true,
+              "legacy_success": true,
+              "score": 1.0,
+              "failure_code": "None",
+              "parsed_family": "OBSTACLE_CLEARANCE",
+              "parsed_matched": true,
+              "used_template": false,
+              "wall_contact_robot_steps": 0,
+              "wall_contact_cube_steps": 0,
+              "grasp_order": [],
+              "generated_codes": [
+                "bp = get_object_position(\"red_cube\")\ngrasp(\"blue_cube\")\nmove_to([0.099, 0.071, 0.560])\nmove_to([bp[0], bp[1], 0.560])\nmove_to([bp[0], bp[1], bp[2] + 0.075])\nrelease()\nhome()"
+              ],
+              "llm_call_logs": [
+                {
+                  "requested_model": "gpt-6-luna",
+                  "returned_model": "gpt-6-luna",
+                  "reasoning_effort": "low",
+                  "messages": [
+                    {
+                      "role": "system",
+                      "content": "You are an embodied robot manipulation code synthesizer. Emit ONLY flat executable Python statements calling get_object_position, grasp, move_to, release, home. No comments, no markdown fences, no control flow statements."
+                    },
+                    {
+                      "role": "user",
+                      "content": "Synthesize flat executable Python lines to accomplish the robotic manipulation task.\n\nAVAILABLE PRIMITIVE API:\n- pos = get_object_position(\"name\")  # Returns [x, y, z] center of object from multi-view RGB-D camera\n- grasp(\"name\")                      # Approaches, closes parallel-jaw gripper on cube, and lifts\n- move_to([x, y, z])                 # Moves end-effector to Cartesian target [x, y, z] in meters\n- release()                          # Opens gripper smoothly to place held cube and retracts\n- home()                             # Returns robot arm to occlusion-free rest configuration\n\nDETECTED WORKSPACE OBJECTS (use ONLY exact cube names for grasp):\n['red_cube', 'blue_cube', 'green_cube', 'yellow_cube', 'brown_box', 'obstacle_wall']\n  - red_cube: center=[0.07, -0.175, 0.445], z_top=0.47\n  - blue_cube: center=[0.099, 0.071, 0.445], z_top=0.47\n  - green_cube: center=[0.14, -0.091, 0.445], z_top=0.47\n  - yellow_cube: center=[0.19, 0.066, 0.445], z_top=0.47\n  - brown_box: center=[0.251, 0.227, 0.425], z_top=0.49\n  - obstacle_wall: center=[0.161, 0.001, 0.475], z_top=0.53\n\nSCENE CONTEXT:\nPerceived 3D workspace: red_cube at [0.07, -0.175, 0.445]; blue_cube at [0.099, 0.071, 0.445]; green_cube at [0.14, -0.091, 0.445]; yellow_cube at [0.19, 0.066, 0.445]; brown_box at [0.251, 0.227, 0.425]; obstacle_wall at [0.161, 0.001, 0.475]\n\nCALIBRATED KINEMATIC PARAMETERS:\n- Safe horizontal transit Z: 0.560 m\n- Stack release Z offset above lower cube center: +0.075 m (cubes are 0.05m wide)\n- Row single-axis center spacing: 0.062 m\n- Diagonal dual-axis (both X and Y) offset: 0.062 m\n- Re-localize after home(): False\nSYMBOLIC ONTOLOGY GROUNDING (OBSTACLE_CLEARANCE):\n- Base block (leave ungrasped on table; query bp = get_object_position('red_cube') ONCE at start while unoccluded): red_cube\n- Upper blocks to stack bottom-to-top onto red_cube: ['blue_cube'] (an 11 cm obstacle wall stands between the cubes; lift above the wall before horizontal transit and lower to [bp[0], bp[1], bp[2] + k * 0.075] for k=1..1)\n\nUSER TASK: \"engelin üzerinden aşırarak mavi küpü kırmızı küpün üstüne koy\"\n\nOBJECT COLOR ALIASES:\n- kırmızı/red -> \"red_cube\", mavi/blue -> \"blue_cube\", yeşil/green -> \"green_cube\", sarı/yellow -> \"yellow_cube\"\n- kutu/kap/box -> \"brown_box\" (fixed hollow container; NEVER pass \"brown_box\" or \"obstacle_wall\" to grasp())\n\nSYNTAX CONSTRAINTS:\n- Output ONLY flat Python statements using the 5 functions above, variable assignments, list indexing, and +/- arithmetic.\n- NO markdown fences, NO comments, NO imports, NO loops/if/def. Always finish with home().\n- If physically impossible (non-existent objects, flying, etc.), output ONLY: IMPOSSIBLE: <reason>"
+                    }
+                  ],
+                  "raw_response": "bp = get_object_position(\"red_cube\")\ngrasp(\"blue_cube\")\nmove_to([0.099, 0.071, 0.560])\nmove_to([bp[0], bp[1], 0.560])\nmove_to([bp[0], bp[1], bp[2] + 0.075])\nrelease()\nhome()",
+                  "prompt_tokens": 891,
+                  "cached_tokens": 0,
+                  "completion_tokens": 250,
+                  "reasoning_tokens": 168,
+                  "retries": 0,
+                  "latency_s": 3.363
+                }
+              ],
+              "prompt_tokens": 891,
+              "cached_tokens": 0,
+              "completion_tokens": 250,
+              "reasoning_tokens": 168,
+              "retries": 0,
+              "cost_usd_std": 0.000214,
+              "cost_usd_cached_adj": 0.000214,
+              "planning_api_s": 3.363,
+              "perception_s": 0.363,
+              "execution_sim_s": 1.682,
+              "total_s": 5.408,
+              "initial_poses": {
+                "blue_cube": [
+                  0.097098,
+                  0.071777,
+                  0.44499,
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ],
+                "brown_box": [
+                  0.25,
+                  0.23,
+                  0.425,
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ],
+                "green_cube": [
+                  0.139608,
+                  -0.092863,
+                  0.44499,
+                  -4.3e-05,
+                  3.1e-05,
+                  0.0,
+                  1.0
+                ],
+                "obstacle_wall": [
+                  0.16,
+                  0.0,
+                  0.475,
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ],
+                "red_cube": [
+                  0.068193,
+                  -0.179179,
+                  0.44499,
+                  0.0,
+                  0.0,
+                  -0.0,
+                  1.0
+                ],
+                "yellow_cube": [
+                  0.190127,
+                  0.066419,
+                  0.44499,
+                  -0.0,
+                  -0.0,
+                  -0.0,
+                  1.0
+                ]
+              },
+              "final_poses": {
+                "blue_cube": [
+                  0.079283,
+                  -0.173817,
+                  0.49559,
+                  -0.003552,
+                  0.016364,
+                  0.001116,
+                  0.999859
+                ],
+                "brown_box": [
+                  0.25,
+                  0.23,
+                  0.425,
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ],
+                "green_cube": [
+                  0.139608,
+                  -0.092863,
+                  0.44499,
+                  -4.3e-05,
+                  3.1e-05,
+                  0.0,
+                  1.0
+                ],
+                "obstacle_wall": [
+                  0.16,
+                  0.0,
+                  0.475,
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ],
+                "red_cube": [
+                  0.068192,
+                  -0.179179,
+                  0.444989,
+                  3e-06,
+                  -1.9e-05,
+                  0.0,
+                  1.0
+                ],
+                "yellow_cube": [
+                  0.190127,
+                  0.066419,
+                  0.44499,
+                  -0.0,
+                  -0.0,
+                  -0.0,
+                  1.0
+                ]
+              },
+              "plans": 1,
+              "empty_plans": 0,
+              "ast_rejected": 0,
+              "runtime_errors": 0
+            },
+            {
+              "seed": 73501,
+              "command": "engelin üzerinden aşırarak mavi küpü kırmızı küpün üstüne koy",
+              "precondition_ok": true,
+              "success": true,
+              "strict_success": true,
+              "legacy_success": true,
+              "score": 1.0,
+              "failure_code": "None",
+              "parsed_family": "OBSTACLE_CLEARANCE",
+              "parsed_matched": true,
+              "used_template": false,
+              "wall_contact_robot_steps": 0,
+              "wall_contact_cube_steps": 0,
+              "grasp_order": [],
+              "generated_codes": [
+                "bp = get_object_position(\"red_cube\")\nblue = get_object_position(\"blue_cube\")\ngrasp(\"blue_cube\")\nmove_to([blue[0], blue[1], 0.560])\nmove_to([bp[0], bp[1], 0.560])\nmove_to([bp[0], bp[1], bp[2] + 0.075])\nrelease()\nhome()"
+              ],
+              "llm_call_logs": [
+                {
+                  "requested_model": "gpt-6-luna",
+                  "returned_model": "gpt-6-luna",
+                  "reasoning_effort": "low",
+                  "messages": [
+                    {
+                      "role": "system",
+                      "content": "You are an embodied robot manipulation code synthesizer. Emit ONLY flat executable Python statements calling get_object_position, grasp, move_to, release, home. No comments, no markdown fences, no control flow statements."
+                    },
+                    {
+                      "role": "user",
+                      "content": "Synthesize flat executable Python lines to accomplish the robotic manipulation task.\n\nAVAILABLE PRIMITIVE API:\n- pos = get_object_position(\"name\")  # Returns [x, y, z] center of object from multi-view RGB-D camera\n- grasp(\"name\")                      # Approaches, closes parallel-jaw gripper on cube, and lifts\n- move_to([x, y, z])                 # Moves end-effector to Cartesian target [x, y, z] in meters\n- release()                          # Opens gripper smoothly to place held cube and retracts\n- home()                             # Returns robot arm to occlusion-free rest configuration\n\nDETECTED WORKSPACE OBJECTS (use ONLY exact cube names for grasp):\n['red_cube', 'blue_cube', 'green_cube', 'yellow_cube', 'brown_box', 'obstacle_wall']\n  - red_cube: center=[0.182, -0.212, 0.445], z_top=0.47\n  - blue_cube: center=[0.072, 0.109, 0.445], z_top=0.47\n  - green_cube: center=[0.136, -0.079, 0.445], z_top=0.47\n  - yellow_cube: center=[0.158, 0.078, 0.445], z_top=0.47\n  - brown_box: center=[0.251, 0.227, 0.425], z_top=0.49\n  - obstacle_wall: center=[0.161, 0.001, 0.475], z_top=0.53\n\nSCENE CONTEXT:\nPerceived 3D workspace: red_cube at [0.182, -0.212, 0.445]; blue_cube at [0.072, 0.109, 0.445]; green_cube at [0.136, -0.079, 0.445]; yellow_cube at [0.158, 0.078, 0.445]; brown_box at [0.251, 0.227, 0.425]; obstacle_wall at [0.161, 0.001, 0.475]\n\nCALIBRATED KINEMATIC PARAMETERS:\n- Safe horizontal transit Z: 0.560 m\n- Stack release Z offset above lower cube center: +0.075 m (cubes are 0.05m wide)\n- Row single-axis center spacing: 0.062 m\n- Diagonal dual-axis (both X and Y) offset: 0.062 m\n- Re-localize after home(): False\nSYMBOLIC ONTOLOGY GROUNDING (OBSTACLE_CLEARANCE):\n- Base block (leave ungrasped on table; query bp = get_object_position('red_cube') ONCE at start while unoccluded): red_cube\n- Upper blocks to stack bottom-to-top onto red_cube: ['blue_cube'] (an 11 cm obstacle wall stands between the cubes; lift above the wall before horizontal transit and lower to [bp[0], bp[1], bp[2] + k * 0.075] for k=1..1)\n\nUSER TASK: \"engelin üzerinden aşırarak mavi küpü kırmızı küpün üstüne koy\"\n\nOBJECT COLOR ALIASES:\n- kırmızı/red -> \"red_cube\", mavi/blue -> \"blue_cube\", yeşil/green -> \"green_cube\", sarı/yellow -> \"yellow_cube\"\n- kutu/kap/box -> \"brown_box\" (fixed hollow container; NEVER pass \"brown_box\" or \"obstacle_wall\" to grasp())\n\nSYNTAX CONSTRAINTS:\n- Output ONLY flat Python statements using the 5 functions above, variable assignments, list indexing, and +/- arithmetic.\n- NO markdown fences, NO comments, NO imports, NO loops/if/def. Always finish with home().\n- If physically impossible (non-existent objects, flying, etc.), output ONLY: IMPOSSIBLE: <reason>"
+                    }
+                  ],
+                  "raw_response": "bp = get_object_position(\"red_cube\")\nblue = get_object_position(\"blue_cube\")\ngrasp(\"blue_cube\")\nmove_to([blue[0], blue[1], 0.560])\nmove_to([bp[0], bp[1], 0.560])\nmove_to([bp[0], bp[1], bp[2] + 0.075])\nrelease()\nhome()",
+                  "prompt_tokens": 891,
+                  "cached_tokens": 0,
+                  "completion_tokens": 239,
+                  "reasoning_tokens": 149,
+                  "retries": 0,
+                  "latency_s": 3.1112
+                }
+              ],
+              "prompt_tokens": 891,
+              "cached_tokens": 0,
+              "completion_tokens": 239,
+              "reasoning_tokens": 149,
+              "retries": 0,
+              "cost_usd_std": 0.000209,
+              "cost_usd_cached_adj": 0.000209,
+              "planning_api_s": 3.111,
+              "perception_s": 0.535,
+              "execution_sim_s": 2.08,
+              "total_s": 5.726,
+              "initial_poses": {
+                "blue_cube": [
+                  0.070251,
+                  0.10937,
+                  0.44499,
+                  -0.0,
+                  -0.0,
+                  -0.0,
+                  1.0
+                ],
+                "brown_box": [
+                  0.25,
+                  0.23,
+                  0.425,
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ],
+                "green_cube": [
+                  0.136414,
+                  -0.080421,
+                  0.44499,
+                  -4.3e-05,
+                  3.1e-05,
+                  0.0,
+                  1.0
+                ],
+                "obstacle_wall": [
+                  0.16,
+                  0.0,
+                  0.475,
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ],
+                "red_cube": [
+                  0.180923,
+                  -0.216485,
+                  0.44499,
+                  -4.2e-05,
+                  3.3e-05,
+                  -0.0,
+                  1.0
+                ],
+                "yellow_cube": [
+                  0.156339,
+                  0.078178,
+                  0.44499,
+                  -0.0,
+                  0.0,
+                  -0.0,
+                  1.0
+                ]
+              },
+              "final_poses": {
+                "blue_cube": [
+                  0.180817,
+                  -0.209652,
+                  0.496612,
+                  0.00011,
+                  0.033858,
+                  -0.001133,
+                  0.999426
+                ],
+                "brown_box": [
+                  0.25,
+                  0.23,
+                  0.425,
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ],
+                "green_cube": [
+                  0.136414,
+                  -0.080421,
+                  0.44499,
+                  -4.3e-05,
+                  3.1e-05,
+                  0.0,
+                  1.0
+                ],
+                "obstacle_wall": [
+                  0.16,
+                  0.0,
+                  0.475,
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ],
+                "red_cube": [
+                  0.180919,
+                  -0.216486,
+                  0.444987,
+                  -1.4e-05,
+                  -5.5e-05,
+                  -0.0,
+                  1.0
+                ],
+                "yellow_cube": [
+                  0.15868,
+                  0.067416,
+                  0.463248,
+                  -0.32291,
+                  -0.3507,
+                  0.011905,
+                  0.878975
+                ]
+              },
+              "plans": 1,
+              "empty_plans": 0,
+              "ast_rejected": 0,
+              "runtime_errors": 0
+            }
+          ]
+        }
+      }
+    }
+  }
+}
