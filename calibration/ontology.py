@@ -61,8 +61,7 @@ class CanonicalTaskOntology:
         "(initial_stacks=[[top_init, bottom_init]], ordered_objects=[bottom_goal, top_goal]).\n"
         "- OBSTACLE_CLEARANCE: carry cube over an obstacle wall/barrier to stack on another cube "
         "(ordered_objects=[bottom_goal, top_goal], has_obstacle=true).\n"
-        "- UNKNOWN: ANY other task (e.g., midpoint/between, specific distance like 15 cm, TWO separate towers, "
-        "compound multi-goal tasks combining box+stack, triangle/square shapes, etc.).\n"
+        "- UNKNOWN: ANY other task that does not match one of the 6 single-goal families above.\n"
         "Output ONLY valid JSON with keys: canonical_type, ordered_objects, relational_pairs, "
         "target_container, initial_stacks, has_obstacle."
     )

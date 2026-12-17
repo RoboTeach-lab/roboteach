@@ -44,6 +44,7 @@ class ProgPrompt:
         canonical_type: str | None = None,
         task_spec=None,
         success_conditions: str | None = None,
+        unrestrict_obstacle_prompt: bool = False,
     ) -> str | None:
         priors = dict(DEFAULT_KINEMATIC_PRIORS)
         if kinematic_priors:
@@ -68,11 +69,20 @@ class ProgPrompt:
             if fam in ("STACK_ORDERED", "OBSTACLE_CLEARANCE") and len(task_spec.ordered_objects) >= 2:
                 base = task_spec.ordered_objects[0]
                 uppers = task_spec.ordered_objects[1:]
+                if fam == "OBSTACLE_CLEARANCE" and unrestrict_obstacle_prompt:
+                    move_clause = (
+                        f"(an 11 cm obstacle wall stands between the cubes; lift above the wall before horizontal transit "
+                        f"and lower to [bp[0], bp[1], bp[2] + k * {priors['release_margin_z']:.3f}] for k=1..{len(uppers)})"
+                    )
+                else:
+                    move_clause = (
+                        f"(right after grasp(...), call move_to([bp[0], bp[1], bp[2] + k * {priors['release_margin_z']:.3f}]) "
+                        f"directly without intermediate lower Z moves for k=1..{len(uppers)})"
+                    )
                 spec_block = (
                     f"\nSYMBOLIC ONTOLOGY GROUNDING ({fam}):\n"
                     f"- Base block (leave ungrasped on table; query bp = get_object_position('{base}') ONCE at start while unoccluded): {base}\n"
-                    f"- Upper blocks to stack bottom-to-top onto {base}: {uppers} "
-                    f"(right after grasp(...), call move_to([bp[0], bp[1], bp[2] + k * {priors['release_margin_z']:.3f}]) directly without intermediate lower Z moves for k=1..{len(uppers)})"
+                    f"- Upper blocks to stack bottom-to-top onto {base}: {uppers} {move_clause}"
                 )
             elif fam == "ALIGN_ROW" and len(task_spec.ordered_objects) >= 2:
                 spec_block = (
@@ -172,6 +182,8 @@ SYNTAX CONSTRAINTS:
                     plan = raw_content
                     break
             except Exception as exc:
+                if getattr(exc, "_fatal_abort", False):
+                    raise
                 err = str(exc).lower()
                 if any(tok in err for tok in ("tokens per day", "tpd", "insufficient_quota", "invalid_api_key", "model_not_found")):
                     return None

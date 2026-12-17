@@ -51,6 +51,10 @@ class OpenAIChatClient:
         self.call_count = 0
         self.prompt_tokens = 0
         self.completion_tokens = 0
+        self.cached_tokens = 0
+        self.reasoning_tokens = 0
+        self.retry_count = 0
+        self.returned_models: list[str] = []
         self.latencies_ms: list[float] = []
 
     def get_stats(self) -> dict:
@@ -58,6 +62,10 @@ class OpenAIChatClient:
             "call_count": self.call_count,
             "prompt_tokens": self.prompt_tokens,
             "completion_tokens": self.completion_tokens,
+            "cached_tokens": self.cached_tokens,
+            "reasoning_tokens": self.reasoning_tokens,
+            "retry_count": self.retry_count,
+            "returned_models": list(set(self.returned_models)),
             "latencies_ms": list(self.latencies_ms),
         }
 
@@ -87,9 +95,21 @@ class OpenAIChatClient:
                 if resp.status_code == 200:
                     data = resp.json()
                     usage = data.get("usage") or {}
+                    p_tok = int(usage.get("prompt_tokens", 0) or 0)
+                    c_tok = int(usage.get("completion_tokens", 0) or 0)
+                    p_det = usage.get("prompt_tokens_details") or {}
+                    c_det = usage.get("completion_tokens_details") or {}
+                    cached_tok = int(p_det.get("cached_tokens", 0) or 0)
+                    reas_tok = int(c_det.get("reasoning_tokens", 0) or 0)
+                    ret_model = str(data.get("model") or payload.get("model") or "")
                     self.call_count += 1
-                    self.prompt_tokens += int(usage.get("prompt_tokens", 0) or 0)
-                    self.completion_tokens += int(usage.get("completion_tokens", 0) or 0)
+                    self.prompt_tokens += p_tok
+                    self.completion_tokens += c_tok
+                    self.cached_tokens += cached_tok
+                    self.reasoning_tokens += reas_tok
+                    self.retry_count += attempt
+                    if ret_model:
+                        self.returned_models.append(ret_model)
                     self.latencies_ms.append(round(dt_ms, 2))
                     choices = [
                         SimpleNamespace(
@@ -98,10 +118,14 @@ class OpenAIChatClient:
                         for c in (data.get("choices") or [])
                     ]
                     return SimpleNamespace(
+                        model=ret_model,
+                        retries=attempt,
                         choices=choices,
                         usage=SimpleNamespace(
-                            prompt_tokens=int(usage.get("prompt_tokens", 0) or 0),
-                            completion_tokens=int(usage.get("completion_tokens", 0) or 0),
+                            prompt_tokens=p_tok,
+                            completion_tokens=c_tok,
+                            cached_tokens=cached_tok,
+                            reasoning_tokens=reas_tok,
                         ),
                     )
                 err_txt = resp.text[:400]

@@ -1,0 +1,6004 @@
+{
+  "protocol": {
+    "purpose": "Tier 0 E3: Isolated static perception + dynamic closed-loop camera x cache x robot-arm self-occlusion study under fresh-PyBullet-client isolation (zero API).",
+    "isolation_policy": "fresh_pybullet_client_per_trial",
+    "elapsed_total_s": 1438.8
+  },
+  "static_perception": {
+    "unoccluded_all_180": {
+      "1cam_single_pixel": {
+        "n_detected": 180,
+        "n_queries": 180,
+        "detect_pct": 100.0,
+        "rmse_mm": 23.85,
+        "mae_mm": 14.43,
+        "median_mm": 5.32,
+        "p95_mm": 55.01
+      },
+      "1cam_top3d": {
+        "n_detected": 180,
+        "n_queries": 180,
+        "detect_pct": 100.0,
+        "rmse_mm": 2.65,
+        "mae_mm": 2.31,
+        "median_mm": 2.25,
+        "p95_mm": 4.65
+      },
+      "4cam_3d": {
+        "n_detected": 180,
+        "n_queries": 180,
+        "detect_pct": 100.0,
+        "rmse_mm": 2.65,
+        "mae_mm": 2.31,
+        "median_mm": 2.25,
+        "p95_mm": 4.65
+      }
+    },
+    "unoccluded_by_object_type": {
+      "cube_single": {
+        "n_detected": 120,
+        "n_queries": 120,
+        "detect_pct": 100.0,
+        "rmse_mm": 4.23,
+        "mae_mm": 3.47,
+        "median_mm": 2.78,
+        "p95_mm": 7.9
+      },
+      "cube_top3d": {
+        "n_detected": 120,
+        "n_queries": 120,
+        "detect_pct": 100.0,
+        "rmse_mm": 2.77,
+        "mae_mm": 2.4,
+        "median_mm": 2.25,
+        "p95_mm": 5.04
+      },
+      "cube_4cam": {
+        "n_detected": 120,
+        "n_queries": 120,
+        "detect_pct": 100.0,
+        "rmse_mm": 2.77,
+        "mae_mm": 2.4,
+        "median_mm": 2.25,
+        "p95_mm": 5.04
+      },
+      "box_single": {
+        "n_detected": 30,
+        "n_queries": 30,
+        "detect_pct": 100.0,
+        "rmse_mm": 17.73,
+        "mae_mm": 17.73,
+        "median_mm": 17.73,
+        "p95_mm": 17.73
+      },
+      "box_top3d": {
+        "n_detected": 30,
+        "n_queries": 30,
+        "detect_pct": 100.0,
+        "rmse_mm": 3.23,
+        "mae_mm": 3.23,
+        "median_mm": 3.23,
+        "p95_mm": 3.23
+      },
+      "box_4cam": {
+        "n_detected": 30,
+        "n_queries": 30,
+        "detect_pct": 100.0,
+        "rmse_mm": 3.23,
+        "mae_mm": 3.23,
+        "median_mm": 3.23,
+        "p95_mm": 3.23
+      },
+      "wall_single": {
+        "n_detected": 30,
+        "n_queries": 30,
+        "detect_pct": 100.0,
+        "rmse_mm": 55.01,
+        "mae_mm": 55.01,
+        "median_mm": 55.01,
+        "p95_mm": 55.01
+      },
+      "wall_top3d": {
+        "n_detected": 30,
+        "n_queries": 30,
+        "detect_pct": 100.0,
+        "rmse_mm": 1.05,
+        "mae_mm": 1.05,
+        "median_mm": 1.05,
+        "p95_mm": 1.05
+      },
+      "wall_4cam": {
+        "n_detected": 30,
+        "n_queries": 30,
+        "detect_pct": 100.0,
+        "rmse_mm": 1.05,
+        "mae_mm": 1.05,
+        "median_mm": 1.05,
+        "p95_mm": 1.05
+      }
+    },
+    "stacked_bottom_60": {
+      "1cam_single_pixel": {
+        "n_detected": 57,
+        "n_queries": 60,
+        "detect_pct": 95.0,
+        "rmse_mm": 40.52,
+        "mae_mm": 38.93,
+        "median_mm": 36.36,
+        "p95_mm": 57.39
+      },
+      "1cam_top3d": {
+        "n_detected": 56,
+        "n_queries": 60,
+        "detect_pct": 93.33,
+        "rmse_mm": 27.15,
+        "mae_mm": 26.99,
+        "median_mm": 25.89,
+        "p95_mm": 33.78
+      },
+      "4cam_3d": {
+        "n_detected": 60,
+        "n_queries": 60,
+        "detect_pct": 100.0,
+        "rmse_mm": 26.35,
+        "mae_mm": 25.85,
+        "median_mm": 25.87,
+        "p95_mm": 33.62
+      }
+    }
+  },
+  "dynamic_execution": {
+    "1cam_single_pixel": {
+      "total_trials": 180,
+      "legacy_success": 120,
+      "legacy_pct": 66.67,
+      "legacy_ci95_wilson": [
+        59.5,
+        73.14
+      ],
+      "strict_success": 106,
+      "strict_pct": 58.89,
+      "strict_ci95_wilson": [
+        51.59,
+        65.82
+      ],
+      "elapsed_s": 232.2,
+      "per_task": {
+        "T1_STACK_ORDERED": {
+          "trials": 30,
+          "legacy_success": 10,
+          "strict_success": 10,
+          "records": [
+            {
+              "seed": 3000,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3001,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3002,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_Z_DROP"
+            },
+            {
+              "seed": 3003,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3004,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_Z_DROP"
+            },
+            {
+              "seed": 3005,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_Z_DROP"
+            },
+            {
+              "seed": 3006,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3007,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_Z_DROP"
+            },
+            {
+              "seed": 3008,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3009,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3010,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_Z_DROP"
+            },
+            {
+              "seed": 3011,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3012,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3013,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3014,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_Z_DROP"
+            },
+            {
+              "seed": 3015,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3016,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3017,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3018,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_Z_DROP"
+            },
+            {
+              "seed": 3019,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3020,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3021,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_Z_DROP"
+            },
+            {
+              "seed": 3022,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3023,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_Z_DROP"
+            },
+            {
+              "seed": 3024,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_Z_DROP"
+            },
+            {
+              "seed": 3025,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3026,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3027,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_Z_DROP"
+            },
+            {
+              "seed": 3028,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3029,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            }
+          ]
+        },
+        "T2_ALIGN_ROW": {
+          "trials": 30,
+          "legacy_success": 11,
+          "strict_success": 11,
+          "records": [
+            {
+              "seed": 3100,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3101,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3102,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3103,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3104,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3105,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3106,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3107,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3108,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3109,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3110,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3111,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3112,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3113,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3114,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3115,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3116,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3117,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3118,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3119,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3120,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3121,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3122,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3123,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3124,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3125,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3126,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3127,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3128,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3129,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            }
+          ]
+        },
+        "T3_DIAGONAL_PAIR": {
+          "trials": 30,
+          "legacy_success": 9,
+          "strict_success": 9,
+          "records": [
+            {
+              "seed": 3200,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3201,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_XY_ALIGN"
+            },
+            {
+              "seed": 3202,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3203,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3204,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_EXEC_SYNTAX"
+            },
+            {
+              "seed": 3205,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_EXEC_SYNTAX"
+            },
+            {
+              "seed": 3206,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3207,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3208,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3209,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3210,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_EXEC_SYNTAX"
+            },
+            {
+              "seed": 3211,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3212,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3213,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3214,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3215,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3216,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_EXEC_SYNTAX"
+            },
+            {
+              "seed": 3217,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3218,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3219,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_EXEC_SYNTAX"
+            },
+            {
+              "seed": 3220,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3221,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_EXEC_SYNTAX"
+            },
+            {
+              "seed": 3222,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_EXEC_SYNTAX"
+            },
+            {
+              "seed": 3223,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3224,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3225,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3226,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_EXEC_SYNTAX"
+            },
+            {
+              "seed": 3227,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_EXEC_SYNTAX"
+            },
+            {
+              "seed": 3228,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3229,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            }
+          ]
+        },
+        "T4_PLACE_INSIDE": {
+          "trials": 30,
+          "legacy_success": 30,
+          "strict_success": 16,
+          "records": [
+            {
+              "seed": 3300,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3301,
+              "success": true,
+              "strict_success": false,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3302,
+              "success": true,
+              "strict_success": false,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3303,
+              "success": true,
+              "strict_success": false,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3304,
+              "success": true,
+              "strict_success": false,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3305,
+              "success": true,
+              "strict_success": false,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3306,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3307,
+              "success": true,
+              "strict_success": false,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3308,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3309,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3310,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3311,
+              "success": true,
+              "strict_success": false,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3312,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3313,
+              "success": true,
+              "strict_success": false,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3314,
+              "success": true,
+              "strict_success": false,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3315,
+              "success": true,
+              "strict_success": false,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3316,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3317,
+              "success": true,
+              "strict_success": false,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3318,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3319,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3320,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3321,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3322,
+              "success": true,
+              "strict_success": false,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3323,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3324,
+              "success": true,
+              "strict_success": false,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3325,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3326,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3327,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3328,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3329,
+              "success": true,
+              "strict_success": false,
+              "failure_code": "None"
+            }
+          ]
+        },
+        "T5_UNSTACK_SWAP": {
+          "trials": 30,
+          "legacy_success": 30,
+          "strict_success": 30,
+          "records": [
+            {
+              "seed": 3400,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3401,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3402,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3403,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3404,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3405,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3406,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3407,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3408,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3409,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3410,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3411,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3412,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3413,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3414,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3415,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3416,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3417,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3418,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3419,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3420,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3421,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3422,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3423,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3424,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3425,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3426,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3427,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3428,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3429,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            }
+          ]
+        },
+        "T6_OBSTACLE_CLEARANCE": {
+          "trials": 30,
+          "legacy_success": 30,
+          "strict_success": 30,
+          "records": [
+            {
+              "seed": 3500,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3501,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3502,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3503,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3504,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3505,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3506,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3507,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3508,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3509,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3510,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3511,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3512,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3513,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3514,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3515,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3516,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3517,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3518,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3519,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3520,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3521,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3522,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3523,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3524,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3525,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3526,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3527,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3528,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3529,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            }
+          ]
+        }
+      }
+    },
+    "1cam_top3d_nocache": {
+      "total_trials": 180,
+      "legacy_success": 117,
+      "legacy_pct": 65.0,
+      "legacy_ci95_wilson": [
+        57.78,
+        71.59
+      ],
+      "strict_success": 111,
+      "strict_pct": 61.67,
+      "strict_ci95_wilson": [
+        54.39,
+        68.46
+      ],
+      "elapsed_s": 275.0,
+      "per_task": {
+        "T1_STACK_ORDERED": {
+          "trials": 30,
+          "legacy_success": 9,
+          "strict_success": 9,
+          "records": [
+            {
+              "seed": 3000,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3001,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3002,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_Z_DROP"
+            },
+            {
+              "seed": 3003,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3004,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_Z_DROP"
+            },
+            {
+              "seed": 3005,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3006,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3007,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3008,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3009,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3010,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_Z_DROP"
+            },
+            {
+              "seed": 3011,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3012,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_Z_DROP"
+            },
+            {
+              "seed": 3013,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3014,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_Z_DROP"
+            },
+            {
+              "seed": 3015,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3016,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3017,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3018,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_Z_DROP"
+            },
+            {
+              "seed": 3019,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3020,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3021,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_Z_DROP"
+            },
+            {
+              "seed": 3022,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3023,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_Z_DROP"
+            },
+            {
+              "seed": 3024,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_Z_DROP"
+            },
+            {
+              "seed": 3025,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_Z_DROP"
+            },
+            {
+              "seed": 3026,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3027,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_Z_DROP"
+            },
+            {
+              "seed": 3028,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_Z_DROP"
+            },
+            {
+              "seed": 3029,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            }
+          ]
+        },
+        "T2_ALIGN_ROW": {
+          "trials": 30,
+          "legacy_success": 11,
+          "strict_success": 11,
+          "records": [
+            {
+              "seed": 3100,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3101,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3102,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3103,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_Z_DROP"
+            },
+            {
+              "seed": 3104,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3105,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3106,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3107,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3108,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3109,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3110,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3111,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3112,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3113,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3114,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3115,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3116,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3117,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3118,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3119,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3120,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3121,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3122,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3123,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3124,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3125,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3126,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3127,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_XY_ALIGN"
+            },
+            {
+              "seed": 3128,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3129,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            }
+          ]
+        },
+        "T3_DIAGONAL_PAIR": {
+          "trials": 30,
+          "legacy_success": 8,
+          "strict_success": 8,
+          "records": [
+            {
+              "seed": 3200,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3201,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_XY_ALIGN"
+            },
+            {
+              "seed": 3202,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_XY_ALIGN"
+            },
+            {
+              "seed": 3203,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3204,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_EXEC_SYNTAX"
+            },
+            {
+              "seed": 3205,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_EXEC_SYNTAX"
+            },
+            {
+              "seed": 3206,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3207,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3208,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3209,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3210,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_EXEC_SYNTAX"
+            },
+            {
+              "seed": 3211,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3212,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3213,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3214,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3215,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3216,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_EXEC_SYNTAX"
+            },
+            {
+              "seed": 3217,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3218,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3219,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_EXEC_SYNTAX"
+            },
+            {
+              "seed": 3220,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3221,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_EXEC_SYNTAX"
+            },
+            {
+              "seed": 3222,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3223,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3224,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3225,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3226,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_EXEC_SYNTAX"
+            },
+            {
+              "seed": 3227,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_EXEC_SYNTAX"
+            },
+            {
+              "seed": 3228,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3229,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            }
+          ]
+        },
+        "T4_PLACE_INSIDE": {
+          "trials": 30,
+          "legacy_success": 29,
+          "strict_success": 23,
+          "records": [
+            {
+              "seed": 3300,
+              "success": true,
+              "strict_success": false,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3301,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3302,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3303,
+              "success": true,
+              "strict_success": false,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3304,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3305,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3306,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3307,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3308,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3309,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3310,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3311,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3312,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3313,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3314,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3315,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3316,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3317,
+              "success": true,
+              "strict_success": false,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3318,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3319,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3320,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3321,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3322,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3323,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3324,
+              "success": true,
+              "strict_success": false,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3325,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3326,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3327,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3328,
+              "success": true,
+              "strict_success": false,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3329,
+              "success": true,
+              "strict_success": false,
+              "failure_code": "None"
+            }
+          ]
+        },
+        "T5_UNSTACK_SWAP": {
+          "trials": 30,
+          "legacy_success": 30,
+          "strict_success": 30,
+          "records": [
+            {
+              "seed": 3400,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3401,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3402,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3403,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3404,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3405,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3406,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3407,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3408,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3409,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3410,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3411,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3412,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3413,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3414,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3415,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3416,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3417,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3418,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3419,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3420,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3421,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3422,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3423,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3424,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3425,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3426,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3427,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3428,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3429,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            }
+          ]
+        },
+        "T6_OBSTACLE_CLEARANCE": {
+          "trials": 30,
+          "legacy_success": 30,
+          "strict_success": 30,
+          "records": [
+            {
+              "seed": 3500,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3501,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3502,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3503,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3504,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3505,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3506,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3507,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3508,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3509,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3510,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3511,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3512,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3513,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3514,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3515,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3516,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3517,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3518,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3519,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3520,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3521,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3522,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3523,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3524,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3525,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3526,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3527,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3528,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3529,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            }
+          ]
+        }
+      }
+    },
+    "4cam_3d_nocache": {
+      "total_trials": 180,
+      "legacy_success": 149,
+      "legacy_pct": 82.78,
+      "legacy_ci95_wilson": [
+        76.59,
+        87.59
+      ],
+      "strict_success": 143,
+      "strict_pct": 79.44,
+      "strict_ci95_wilson": [
+        72.96,
+        84.7
+      ],
+      "elapsed_s": 275.2,
+      "per_task": {
+        "T1_STACK_ORDERED": {
+          "trials": 30,
+          "legacy_success": 10,
+          "strict_success": 10,
+          "records": [
+            {
+              "seed": 3000,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3001,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_Z_DROP"
+            },
+            {
+              "seed": 3002,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_Z_DROP"
+            },
+            {
+              "seed": 3003,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3004,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_Z_DROP"
+            },
+            {
+              "seed": 3005,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3006,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_Z_DROP"
+            },
+            {
+              "seed": 3007,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3008,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_Z_DROP"
+            },
+            {
+              "seed": 3009,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_Z_DROP"
+            },
+            {
+              "seed": 3010,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_Z_DROP"
+            },
+            {
+              "seed": 3011,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3012,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_Z_DROP"
+            },
+            {
+              "seed": 3013,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3014,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_Z_DROP"
+            },
+            {
+              "seed": 3015,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3016,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_Z_DROP"
+            },
+            {
+              "seed": 3017,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_Z_DROP"
+            },
+            {
+              "seed": 3018,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_Z_DROP"
+            },
+            {
+              "seed": 3019,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3020,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3021,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_Z_DROP"
+            },
+            {
+              "seed": 3022,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3023,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_Z_DROP"
+            },
+            {
+              "seed": 3024,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_Z_DROP"
+            },
+            {
+              "seed": 3025,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_Z_DROP"
+            },
+            {
+              "seed": 3026,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3027,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_Z_DROP"
+            },
+            {
+              "seed": 3028,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_Z_DROP"
+            },
+            {
+              "seed": 3029,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            }
+          ]
+        },
+        "T2_ALIGN_ROW": {
+          "trials": 30,
+          "legacy_success": 27,
+          "strict_success": 27,
+          "records": [
+            {
+              "seed": 3100,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3101,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3102,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3103,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_Z_DROP"
+            },
+            {
+              "seed": 3104,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3105,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3106,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3107,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3108,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3109,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3110,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3111,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3112,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3113,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3114,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3115,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3116,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3117,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3118,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3119,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3120,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3121,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3122,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3123,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3124,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3125,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3126,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3127,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_XY_ALIGN"
+            },
+            {
+              "seed": 3128,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3129,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            }
+          ]
+        },
+        "T3_DIAGONAL_PAIR": {
+          "trials": 30,
+          "legacy_success": 23,
+          "strict_success": 23,
+          "records": [
+            {
+              "seed": 3200,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3201,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_XY_ALIGN"
+            },
+            {
+              "seed": 3202,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_XY_ALIGN"
+            },
+            {
+              "seed": 3203,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3204,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_XY_ALIGN"
+            },
+            {
+              "seed": 3205,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3206,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3207,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3208,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_XY_ALIGN"
+            },
+            {
+              "seed": 3209,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3210,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3211,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3212,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3213,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3214,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3215,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3216,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3217,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3218,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3219,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3220,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3221,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3222,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3223,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3224,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3225,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3226,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3227,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3228,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_XY_ALIGN"
+            },
+            {
+              "seed": 3229,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            }
+          ]
+        },
+        "T4_PLACE_INSIDE": {
+          "trials": 30,
+          "legacy_success": 29,
+          "strict_success": 23,
+          "records": [
+            {
+              "seed": 3300,
+              "success": true,
+              "strict_success": false,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3301,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3302,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3303,
+              "success": true,
+              "strict_success": false,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3304,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3305,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3306,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3307,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3308,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3309,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3310,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3311,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3312,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3313,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3314,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3315,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3316,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3317,
+              "success": true,
+              "strict_success": false,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3318,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3319,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3320,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3321,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3322,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3323,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3324,
+              "success": true,
+              "strict_success": false,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3325,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3326,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3327,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3328,
+              "success": true,
+              "strict_success": false,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3329,
+              "success": true,
+              "strict_success": false,
+              "failure_code": "None"
+            }
+          ]
+        },
+        "T5_UNSTACK_SWAP": {
+          "trials": 30,
+          "legacy_success": 30,
+          "strict_success": 30,
+          "records": [
+            {
+              "seed": 3400,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3401,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3402,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3403,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3404,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3405,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3406,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3407,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3408,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3409,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3410,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3411,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3412,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3413,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3414,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3415,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3416,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3417,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3418,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3419,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3420,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3421,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3422,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3423,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3424,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3425,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3426,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3427,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3428,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3429,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            }
+          ]
+        },
+        "T6_OBSTACLE_CLEARANCE": {
+          "trials": 30,
+          "legacy_success": 30,
+          "strict_success": 30,
+          "records": [
+            {
+              "seed": 3500,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3501,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3502,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3503,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3504,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3505,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3506,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3507,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3508,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3509,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3510,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3511,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3512,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3513,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3514,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3515,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3516,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3517,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3518,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3519,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3520,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3521,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3522,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3523,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3524,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3525,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3526,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3527,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3528,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3529,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            }
+          ]
+        }
+      }
+    },
+    "1cam_top3d_withcache": {
+      "total_trials": 180,
+      "legacy_success": 128,
+      "legacy_pct": 71.11,
+      "legacy_ci95_wilson": [
+        64.1,
+        77.24
+      ],
+      "strict_success": 122,
+      "strict_pct": 67.78,
+      "strict_ci95_wilson": [
+        60.64,
+        74.17
+      ],
+      "elapsed_s": 240.3,
+      "per_task": {
+        "T1_STACK_ORDERED": {
+          "trials": 30,
+          "legacy_success": 11,
+          "strict_success": 11,
+          "records": [
+            {
+              "seed": 3000,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3001,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3002,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_Z_DROP"
+            },
+            {
+              "seed": 3003,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3004,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_Z_DROP"
+            },
+            {
+              "seed": 3005,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3006,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3007,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3008,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3009,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3010,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_Z_DROP"
+            },
+            {
+              "seed": 3011,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3012,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_Z_DROP"
+            },
+            {
+              "seed": 3013,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3014,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_Z_DROP"
+            },
+            {
+              "seed": 3015,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3016,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3017,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3018,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_Z_DROP"
+            },
+            {
+              "seed": 3019,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3020,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3021,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_Z_DROP"
+            },
+            {
+              "seed": 3022,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3023,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_Z_DROP"
+            },
+            {
+              "seed": 3024,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_Z_DROP"
+            },
+            {
+              "seed": 3025,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_Z_DROP"
+            },
+            {
+              "seed": 3026,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3027,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_Z_DROP"
+            },
+            {
+              "seed": 3028,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_Z_DROP"
+            },
+            {
+              "seed": 3029,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            }
+          ]
+        },
+        "T2_ALIGN_ROW": {
+          "trials": 30,
+          "legacy_success": 13,
+          "strict_success": 13,
+          "records": [
+            {
+              "seed": 3100,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3101,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3102,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3103,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_Z_DROP"
+            },
+            {
+              "seed": 3104,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3105,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3106,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3107,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3108,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3109,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3110,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3111,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3112,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3113,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3114,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3115,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3116,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3117,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3118,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3119,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3120,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3121,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3122,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3123,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3124,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3125,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3126,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3127,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_XY_ALIGN"
+            },
+            {
+              "seed": 3128,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3129,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            }
+          ]
+        },
+        "T3_DIAGONAL_PAIR": {
+          "trials": 30,
+          "legacy_success": 15,
+          "strict_success": 15,
+          "records": [
+            {
+              "seed": 3200,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3201,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_XY_ALIGN"
+            },
+            {
+              "seed": 3202,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_XY_ALIGN"
+            },
+            {
+              "seed": 3203,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3204,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_XY_ALIGN"
+            },
+            {
+              "seed": 3205,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3206,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3207,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3208,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3209,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3210,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_EXEC_SYNTAX"
+            },
+            {
+              "seed": 3211,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3212,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3213,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3214,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3215,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3216,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3217,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3218,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3219,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3220,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3221,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_EXEC_SYNTAX"
+            },
+            {
+              "seed": 3222,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3223,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3224,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3225,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3226,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_EXEC_SYNTAX"
+            },
+            {
+              "seed": 3227,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3228,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3229,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            }
+          ]
+        },
+        "T4_PLACE_INSIDE": {
+          "trials": 30,
+          "legacy_success": 29,
+          "strict_success": 23,
+          "records": [
+            {
+              "seed": 3300,
+              "success": true,
+              "strict_success": false,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3301,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3302,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3303,
+              "success": true,
+              "strict_success": false,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3304,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3305,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3306,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3307,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3308,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3309,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3310,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3311,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3312,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3313,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3314,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3315,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3316,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3317,
+              "success": true,
+              "strict_success": false,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3318,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3319,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3320,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3321,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3322,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3323,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3324,
+              "success": true,
+              "strict_success": false,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3325,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3326,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3327,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3328,
+              "success": true,
+              "strict_success": false,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3329,
+              "success": true,
+              "strict_success": false,
+              "failure_code": "None"
+            }
+          ]
+        },
+        "T5_UNSTACK_SWAP": {
+          "trials": 30,
+          "legacy_success": 30,
+          "strict_success": 30,
+          "records": [
+            {
+              "seed": 3400,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3401,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3402,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3403,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3404,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3405,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3406,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3407,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3408,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3409,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3410,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3411,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3412,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3413,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3414,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3415,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3416,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3417,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3418,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3419,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3420,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3421,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3422,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3423,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3424,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3425,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3426,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3427,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3428,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3429,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            }
+          ]
+        },
+        "T6_OBSTACLE_CLEARANCE": {
+          "trials": 30,
+          "legacy_success": 30,
+          "strict_success": 30,
+          "records": [
+            {
+              "seed": 3500,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3501,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3502,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3503,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3504,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3505,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3506,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3507,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3508,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3509,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3510,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3511,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3512,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3513,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3514,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3515,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3516,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3517,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3518,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3519,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3520,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3521,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3522,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3523,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3524,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3525,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3526,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3527,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3528,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3529,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            }
+          ]
+        }
+      }
+    },
+    "4cam_3d_withcache": {
+      "total_trials": 180,
+      "legacy_success": 149,
+      "legacy_pct": 82.78,
+      "legacy_ci95_wilson": [
+        76.59,
+        87.59
+      ],
+      "strict_success": 143,
+      "strict_pct": 79.44,
+      "strict_ci95_wilson": [
+        72.96,
+        84.7
+      ],
+      "elapsed_s": 266.9,
+      "per_task": {
+        "T1_STACK_ORDERED": {
+          "trials": 30,
+          "legacy_success": 10,
+          "strict_success": 10,
+          "records": [
+            {
+              "seed": 3000,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3001,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_Z_DROP"
+            },
+            {
+              "seed": 3002,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_Z_DROP"
+            },
+            {
+              "seed": 3003,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3004,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_Z_DROP"
+            },
+            {
+              "seed": 3005,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3006,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_Z_DROP"
+            },
+            {
+              "seed": 3007,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3008,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_Z_DROP"
+            },
+            {
+              "seed": 3009,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_Z_DROP"
+            },
+            {
+              "seed": 3010,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_Z_DROP"
+            },
+            {
+              "seed": 3011,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3012,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_Z_DROP"
+            },
+            {
+              "seed": 3013,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3014,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_Z_DROP"
+            },
+            {
+              "seed": 3015,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3016,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_Z_DROP"
+            },
+            {
+              "seed": 3017,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_Z_DROP"
+            },
+            {
+              "seed": 3018,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_Z_DROP"
+            },
+            {
+              "seed": 3019,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3020,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3021,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_Z_DROP"
+            },
+            {
+              "seed": 3022,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3023,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_Z_DROP"
+            },
+            {
+              "seed": 3024,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_Z_DROP"
+            },
+            {
+              "seed": 3025,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_Z_DROP"
+            },
+            {
+              "seed": 3026,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3027,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_Z_DROP"
+            },
+            {
+              "seed": 3028,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_Z_DROP"
+            },
+            {
+              "seed": 3029,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            }
+          ]
+        },
+        "T2_ALIGN_ROW": {
+          "trials": 30,
+          "legacy_success": 27,
+          "strict_success": 27,
+          "records": [
+            {
+              "seed": 3100,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3101,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3102,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3103,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_Z_DROP"
+            },
+            {
+              "seed": 3104,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3105,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3106,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3107,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3108,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3109,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3110,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3111,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3112,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3113,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3114,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3115,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3116,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3117,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3118,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3119,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3120,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3121,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3122,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3123,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3124,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3125,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3126,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3127,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_XY_ALIGN"
+            },
+            {
+              "seed": 3128,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3129,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            }
+          ]
+        },
+        "T3_DIAGONAL_PAIR": {
+          "trials": 30,
+          "legacy_success": 23,
+          "strict_success": 23,
+          "records": [
+            {
+              "seed": 3200,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3201,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_XY_ALIGN"
+            },
+            {
+              "seed": 3202,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_XY_ALIGN"
+            },
+            {
+              "seed": 3203,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3204,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_XY_ALIGN"
+            },
+            {
+              "seed": 3205,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3206,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3207,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3208,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_XY_ALIGN"
+            },
+            {
+              "seed": 3209,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3210,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3211,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3212,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3213,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3214,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3215,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3216,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3217,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3218,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3219,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3220,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3221,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3222,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3223,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3224,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3225,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3226,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3227,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3228,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_XY_ALIGN"
+            },
+            {
+              "seed": 3229,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            }
+          ]
+        },
+        "T4_PLACE_INSIDE": {
+          "trials": 30,
+          "legacy_success": 29,
+          "strict_success": 23,
+          "records": [
+            {
+              "seed": 3300,
+              "success": true,
+              "strict_success": false,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3301,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3302,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3303,
+              "success": true,
+              "strict_success": false,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3304,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3305,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3306,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3307,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3308,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3309,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3310,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3311,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3312,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3313,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3314,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3315,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3316,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3317,
+              "success": true,
+              "strict_success": false,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3318,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3319,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3320,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3321,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3322,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3323,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3324,
+              "success": true,
+              "strict_success": false,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3325,
+              "success": false,
+              "strict_success": false,
+              "failure_code": "F_COLLISION"
+            },
+            {
+              "seed": 3326,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3327,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3328,
+              "success": true,
+              "strict_success": false,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3329,
+              "success": true,
+              "strict_success": false,
+              "failure_code": "None"
+            }
+          ]
+        },
+        "T5_UNSTACK_SWAP": {
+          "trials": 30,
+          "legacy_success": 30,
+          "strict_success": 30,
+          "records": [
+            {
+              "seed": 3400,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3401,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3402,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3403,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3404,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3405,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3406,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3407,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3408,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3409,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3410,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3411,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3412,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3413,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3414,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3415,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3416,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3417,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3418,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3419,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3420,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3421,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3422,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3423,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3424,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3425,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3426,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3427,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3428,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3429,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            }
+          ]
+        },
+        "T6_OBSTACLE_CLEARANCE": {
+          "trials": 30,
+          "legacy_success": 30,
+          "strict_success": 30,
+          "records": [
+            {
+              "seed": 3500,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3501,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3502,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3503,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3504,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3505,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3506,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3507,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3508,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3509,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3510,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3511,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3512,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3513,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3514,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3515,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3516,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3517,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3518,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3519,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3520,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3521,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3522,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3523,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3524,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3525,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3526,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3527,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3528,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            },
+            {
+              "seed": 3529,
+              "success": true,
+              "strict_success": true,
+              "failure_code": "None"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "occlusion_attribution": {
+    "1cam_top3d_nocache": {
+      "total_queries": 4369,
+      "top_ok": 3712,
+      "multi_lateral": 0,
+      "cache_hit": 0,
+      "none_miss": 657,
+      "exec_non_top_events": 652,
+      "init_non_top_events": 5,
+      "occluder_counts": {
+        "exec:robot_arm": 648,
+        "exec:other_cube": 4,
+        "init:other_cube": 5
+      },
+      "lateral_err_n": 0,
+      "lateral_err_rmse_mm": null,
+      "lateral_err_median_mm": null,
+      "cache_err_n": 0,
+      "cache_err_rmse_mm": null,
+      "cache_err_median_mm": null
+    },
+    "4cam_3d_nocache": {
+      "total_queries": 3918,
+      "top_ok": 3439,
+      "multi_lateral": 477,
+      "cache_hit": 0,
+      "none_miss": 2,
+      "exec_non_top_events": 474,
+      "init_non_top_events": 5,
+      "occluder_counts": {
+        "exec:robot_arm": 474,
+        "init:other_cube": 5
+      },
+      "lateral_err_n": 477,
+      "lateral_err_rmse_mm": 14.51,
+      "lateral_err_median_mm": 11.73,
+      "cache_err_n": 0,
+      "cache_err_rmse_mm": null,
+      "cache_err_median_mm": null
+    },
+    "1cam_top3d_withcache": {
+      "total_queries": 4488,
+      "top_ok": 3785,
+      "multi_lateral": 0,
+      "cache_hit": 91,
+      "none_miss": 612,
+      "exec_non_top_events": 698,
+      "init_non_top_events": 5,
+      "occluder_counts": {
+        "exec:robot_arm": 694,
+        "exec:other_cube": 4,
+        "init:other_cube": 5
+      },
+      "lateral_err_n": 0,
+      "lateral_err_rmse_mm": null,
+      "lateral_err_median_mm": null,
+      "cache_err_n": 91,
+      "cache_err_rmse_mm": 74.78,
+      "cache_err_median_mm": 20.82
+    },
+    "4cam_3d_withcache": {
+      "total_queries": 3918,
+      "top_ok": 3439,
+      "multi_lateral": 477,
+      "cache_hit": 0,
+      "none_miss": 2,
+      "exec_non_top_events": 474,
+      "init_non_top_events": 5,
+      "occluder_counts": {
+        "exec:robot_arm": 474,
+        "init:other_cube": 5
+      },
+      "lateral_err_n": 477,
+      "lateral_err_rmse_mm": 14.51,
+      "lateral_err_median_mm": 11.73,
+      "cache_err_n": 0,
+      "cache_err_rmse_mm": null,
+      "cache_err_median_mm": null
+    }
+  },
+  "paired_mcnemar_contrasts": {
+    "4cam_nocache_vs_1cam_top3d_nocache": {
+      "strict": {
+        "n_matched": 180,
+        "b_only_a": 33,
+        "c_only_b": 1,
+        "p_value": 4.0745362639427185e-09
+      },
+      "legacy": {
+        "n_matched": 180,
+        "b_only_a": 33,
+        "c_only_b": 1,
+        "p_value": 4.0745362639427185e-09
+      }
+    },
+    "4cam_withcache_vs_1cam_top3d_withcache": {
+      "strict": {
+        "n_matched": 180,
+        "b_only_a": 23,
+        "c_only_b": 2,
+        "p_value": 1.9431114196777344e-05
+      },
+      "legacy": {
+        "n_matched": 180,
+        "b_only_a": 23,
+        "c_only_b": 2,
+        "p_value": 1.9431114196777344e-05
+      }
+    },
+    "1cam_top3d_withcache_vs_1cam_top3d_nocache": {
+      "strict": {
+        "n_matched": 180,
+        "b_only_a": 11,
+        "c_only_b": 0,
+        "p_value": 0.0009765625
+      },
+      "legacy": {
+        "n_matched": 180,
+        "b_only_a": 11,
+        "c_only_b": 0,
+        "p_value": 0.0009765625
+      }
+    },
+    "4cam_withcache_vs_4cam_nocache": {
+      "strict": {
+        "n_matched": 180,
+        "b_only_a": 0,
+        "c_only_b": 0,
+        "p_value": 1.0
+      },
+      "legacy": {
+        "n_matched": 180,
+        "b_only_a": 0,
+        "c_only_b": 0,
+        "p_value": 1.0
+      }
+    },
+    "1cam_top3d_nocache_vs_1cam_single_pixel": {
+      "strict": {
+        "n_matched": 180,
+        "b_only_a": 14,
+        "c_only_b": 9,
+        "p_value": 0.4048728942871094
+      },
+      "legacy": {
+        "n_matched": 180,
+        "b_only_a": 4,
+        "c_only_b": 7,
+        "p_value": 0.548828125
+      }
+    }
+  }
+}

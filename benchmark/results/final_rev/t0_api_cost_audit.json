@@ -1,0 +1,301 @@
+{
+  "endpoint_verification": {
+    "client_file": "planner/openai_client.py",
+    "base_url": "https://api.openai.com/v1",
+    "endpoint_path": "/chat/completions",
+    "configured_model": "gpt-6-luna",
+    "reasoning_effort": "low",
+    "pricing_official_standard_usd_per_1m": {
+      "input": 0.1,
+      "output_incl_reasoning": 0.5,
+      "cached_input": 0.01,
+      "source": "Official OpenAI API pricing (openai.com, Dec 2026, Standard tier for gpt-6-luna)"
+    },
+    "pricing_legacy_hardcoded_in_r3_step6b_usd_per_1m": {
+      "input": 2.5,
+      "output": 10.0,
+      "source": "benchmark/r3_step6b_adaptive.py:63-64 (hardcoded conservative GPT-4o/flagship ballpark; 25x input and 20x output higher than official gpt-6-luna)"
+    },
+    "why_0_47_vs_10_05_differed": "Both figures were computed on the EXACT same projected token budget (~1.54M input + 0.62M output). $0.47 used official gpt-6-luna Standard pricing ($0.10/1M in + $0.50/1M out => $0.154 + $0.310 = $0.464). $10.05 used r3_step6b_adaptive.py's hardcoded conservative multiplier ($2.50/1M in + $10.00/1M out => $3.85 + $6.20 = $10.05), which is 21.4x higher than actual gpt-6-luna Standard billing."
+  },
+  "empirical_arm_token_profiles": {
+    "four_cameras_00": {
+      "source_file": "e1_repetitions.json",
+      "arm": "four_cameras",
+      "trials": 540,
+      "calls": 540,
+      "calls_per_trial": 1.0,
+      "prompt_tokens": 397680,
+      "completion_tokens": 272100,
+      "in_per_call": 736.4,
+      "out_per_call": 503.9,
+      "in_per_trial": 736.4,
+      "out_per_trial": 503.9,
+      "cost_usd_official_std": 0.17582,
+      "cost_usd_legacy_cap": 3.7152
+    },
+    "four_cameras_lift_01": {
+      "source_file": "r2_factorial_2x2.json",
+      "arm": "four_cameras_lift",
+      "trials": 540,
+      "calls": 540,
+      "calls_per_trial": 1.0,
+      "prompt_tokens": 397680,
+      "completion_tokens": 282126,
+      "in_per_call": 736.4,
+      "out_per_call": 522.5,
+      "in_per_trial": 736.4,
+      "out_per_trial": 522.5,
+      "cost_usd_official_std": 0.18083,
+      "cost_usd_legacy_cap": 3.8155
+    },
+    "roboteach_default_no_lift_10": {
+      "source_file": "e6_calibration_v2.json",
+      "arm": "default_no_lift",
+      "trials": 540,
+      "calls": 631,
+      "calls_per_trial": 1.169,
+      "prompt_tokens": 515129,
+      "completion_tokens": 189189,
+      "in_per_call": 816.4,
+      "out_per_call": 299.8,
+      "in_per_trial": 953.9,
+      "out_per_trial": 350.4,
+      "cost_usd_official_std": 0.14611,
+      "cost_usd_legacy_cap": 3.1797
+    },
+    "roboteach_default_11": {
+      "source_file": "e1_repetitions.json",
+      "arm": "roboteach_default",
+      "trials": 540,
+      "calls": 631,
+      "calls_per_trial": 1.169,
+      "prompt_tokens": 515129,
+      "completion_tokens": 193678,
+      "in_per_call": 816.4,
+      "out_per_call": 306.9,
+      "in_per_trial": 953.9,
+      "out_per_trial": 358.7,
+      "cost_usd_official_std": 0.14835,
+      "cost_usd_legacy_cap": 3.2246
+    },
+    "roboteach_calibrated": {
+      "source_file": "e1_repetitions.json",
+      "arm": "roboteach",
+      "trials": 540,
+      "calls": 631,
+      "calls_per_trial": 1.169,
+      "prompt_tokens": 527099,
+      "completion_tokens": 193427,
+      "in_per_call": 835.3,
+      "out_per_call": 306.5,
+      "in_per_trial": 976.1,
+      "out_per_trial": 358.2,
+      "cost_usd_official_std": 0.14942,
+      "cost_usd_legacy_cap": 3.252
+    },
+    "four_cameras_conditions": {
+      "source_file": "e3_fair_baseline.json",
+      "arm": "four_cameras_conditions",
+      "trials": 180,
+      "calls": 180,
+      "calls_per_trial": 1.0,
+      "prompt_tokens": 165320,
+      "completion_tokens": 84540,
+      "in_per_call": 918.4,
+      "out_per_call": 469.7,
+      "in_per_trial": 918.4,
+      "out_per_trial": 469.7,
+      "cost_usd_official_std": 0.0588,
+      "cost_usd_legacy_cap": 1.2587
+    },
+    "control_c_handbook": {
+      "source_file": "r3_controls_cd.json",
+      "arm": "control_c_geom_handbook_lift",
+      "trials": 180,
+      "calls": 180,
+      "calls_per_trial": 1.0,
+      "prompt_tokens": 206540,
+      "completion_tokens": 52000,
+      "in_per_call": 1147.4,
+      "out_per_call": 288.9,
+      "in_per_trial": 1147.4,
+      "out_per_trial": 288.9,
+      "cost_usd_official_std": 0.04665,
+      "cost_usd_legacy_cap": 1.0364
+    },
+    "control_d_fewshot": {
+      "source_file": "r3_controls_cd.json",
+      "arm": "control_d_cap_fewshot",
+      "trials": 180,
+      "calls": 180,
+      "calls_per_trial": 1.0,
+      "prompt_tokens": 183140,
+      "completion_tokens": 61999,
+      "in_per_call": 1017.4,
+      "out_per_call": 344.4,
+      "in_per_trial": 1017.4,
+      "out_per_trial": 344.4,
+      "cost_usd_official_std": 0.04931,
+      "cost_usd_legacy_cap": 1.0778
+    },
+    "hybrid_router_known_only": {
+      "source_file": "r3_hybrid_reps23.json",
+      "arm": "hybrid_router",
+      "trials": 360,
+      "calls": 360,
+      "calls_per_trial": 1.0,
+      "prompt_tokens": 120300,
+      "completion_tokens": 36571,
+      "in_per_call": 334.2,
+      "out_per_call": 101.6,
+      "in_per_trial": 334.2,
+      "out_per_trial": 101.6,
+      "cost_usd_official_std": 0.03032,
+      "cost_usd_legacy_cap": 0.6665
+    },
+    "no_side_cameras_ablation": {
+      "source_file": "r2_ablation_and_dr.json",
+      "arm": "no_side_cameras",
+      "trials": 540,
+      "calls": 619,
+      "calls_per_trial": 1.146,
+      "prompt_tokens": 517201,
+      "completion_tokens": 191985,
+      "in_per_call": 835.5,
+      "out_per_call": 310.2,
+      "in_per_trial": 957.8,
+      "out_per_trial": 355.5,
+      "cost_usd_official_std": 0.14771,
+      "cost_usd_legacy_cap": 3.2129
+    }
+  },
+  "historical_corpus_logged": {
+    "total_calls": 12090,
+    "total_prompt_tokens": 9435952,
+    "total_completion_tokens": 4366862,
+    "total_cost_official_std_usd": 3.127,
+    "total_cost_legacy_cap_usd": 67.26,
+    "by_file": {
+      "e1_repetitions.json": {
+        "calls": 2342,
+        "prompt_tokens": 1836688,
+        "completion_tokens": 929865,
+        "cost_official_std_usd": 0.6486,
+        "cost_legacy_cap_usd": 13.8904
+      },
+      "e2_w2_decomposition.json": {
+        "calls": 539,
+        "prompt_tokens": 399405,
+        "completion_tokens": 268584,
+        "cost_official_std_usd": 0.17423,
+        "cost_legacy_cap_usd": 3.6844
+      },
+      "e3_fair_baseline.json": {
+        "calls": 360,
+        "prompt_tokens": 330640,
+        "completion_tokens": 173990,
+        "cost_official_std_usd": 0.12006,
+        "cost_legacy_cap_usd": 2.5665
+      },
+      "e5_verbal_embedding.json": {
+        "calls": 180,
+        "prompt_tokens": 136730,
+        "completion_tokens": 91779,
+        "cost_official_std_usd": 0.05956,
+        "cost_legacy_cap_usd": 1.2596
+      },
+      "e6_calibration_v2.json": {
+        "calls": 1892,
+        "prompt_tokens": 1544488,
+        "completion_tokens": 566439,
+        "cost_official_std_usd": 0.43767,
+        "cost_legacy_cap_usd": 9.5256
+      },
+      "e7_sensitivity.json": {
+        "calls": 1171,
+        "prompt_tokens": 924779,
+        "completion_tokens": 468744,
+        "cost_official_std_usd": 0.32685,
+        "cost_legacy_cap_usd": 6.9994
+      },
+      "e9_generalization.json": {
+        "calls": 180,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "cost_official_std_usd": 0.0,
+        "cost_legacy_cap_usd": 0.0
+      },
+      "r2_ablation_and_dr.json": {
+        "calls": 1792,
+        "prompt_tokens": 1443598,
+        "completion_tokens": 663385,
+        "cost_official_std_usd": 0.47605,
+        "cost_legacy_cap_usd": 10.2428
+      },
+      "r2_calib_aligned.json": {
+        "calls": 1263,
+        "prompt_tokens": 1031157,
+        "completion_tokens": 381180,
+        "cost_official_std_usd": 0.29371,
+        "cost_legacy_cap_usd": 6.3897
+      },
+      "r2_factorial_2x2.json": {
+        "calls": 540,
+        "prompt_tokens": 397680,
+        "completion_tokens": 282126,
+        "cost_official_std_usd": 0.18083,
+        "cost_legacy_cap_usd": 3.8155
+      },
+      "r2_json_and_hybrid.json": {
+        "calls": 570,
+        "prompt_tokens": 291710,
+        "completion_tokens": 99274,
+        "cost_official_std_usd": 0.07881,
+        "cost_legacy_cap_usd": 1.722
+      },
+      "r2_parser_subcomponents.json": {
+        "calls": 361,
+        "prompt_tokens": 284289,
+        "completion_tokens": 158270,
+        "cost_official_std_usd": 0.10756,
+        "cost_legacy_cap_usd": 2.2934
+      },
+      "r3_controls_cd.json": {
+        "calls": 360,
+        "prompt_tokens": 389680,
+        "completion_tokens": 113999,
+        "cost_official_std_usd": 0.09597,
+        "cost_legacy_cap_usd": 2.1142
+      },
+      "r3_heldout_stress.json": {
+        "calls": 180,
+        "prompt_tokens": 107535,
+        "completion_tokens": 54125,
+        "cost_official_std_usd": 0.03782,
+        "cost_legacy_cap_usd": 0.8101
+      },
+      "r3_hybrid_reps23.json": {
+        "calls": 360,
+        "prompt_tokens": 120300,
+        "completion_tokens": 36571,
+        "cost_official_std_usd": 0.03032,
+        "cost_legacy_cap_usd": 0.6665
+      },
+      "r3_step6a_temporal.json": {
+        "calls": 0,
+        "prompt_tokens": 15384,
+        "completion_tokens": 3421,
+        "cost_official_std_usd": 0.00325,
+        "cost_legacy_cap_usd": 0.0727
+      },
+      "r3_step6b_adaptive.json": {
+        "calls": 0,
+        "prompt_tokens": 181889,
+        "completion_tokens": 75110,
+        "cost_official_std_usd": 0.05574,
+        "cost_legacy_cap_usd": 1.2058
+      }
+    }
+  }
+}

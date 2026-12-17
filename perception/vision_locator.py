@@ -22,11 +22,15 @@ class VisionLocator:
         object_dimensions: dict,
         lateral_ray_coeff: float = 0.82,
         min_top_points: int = 24,
+        use_lateral_views: bool = True,
+        use_cache: bool = True,
     ):
         self.camera = camera
         self.object_dimensions = object_dimensions
         self.lateral_ray_coeff = float(lateral_ray_coeff)
         self.min_top_points = int(min_top_points)
+        self.use_lateral_views = bool(use_lateral_views)
+        self.use_cache = bool(use_cache)
         self._last_known: dict[str, list[float]] = {}
         self._last_metadata: dict[str, dict] = {}
 
@@ -137,53 +141,59 @@ class VisionLocator:
             return info
 
         # 2. Multi-view lateral fusion when occluded from overhead (e.g., bottom cube of a tower)
-        lateral_views = ["front_isometric", "side_isometric", "opposite_isometric"]
-        fused_centers = []
-        all_pts = []
-        for vname in lateral_views:
-            lat_frame = None
-            if cached_frames is not None:
-                if vname not in cached_frames:
-                    cached_frames[vname] = self.camera.capture_rgbd(vname)
-                lat_frame = cached_frames[vname]
-            pts = self._extract_view_cloud(vname, object_name, frame=lat_frame)
-            if pts is None:
-                continue
-            all_pts.append(pts)
-            surf_med = np.median(pts, axis=0)
-            eye = np.asarray(self.camera.VIEWS[vname]["eye"], dtype=np.float64)
-            # Push surface centroid inward along horizontal viewing ray by half-width
-            horiz_ray = surf_med[:2] - eye[:2]
-            norm = np.linalg.norm(horiz_ray)
-            if norm > 1e-6:
-                horiz_unit = horiz_ray / norm
-            else:
-                horiz_unit = np.zeros(2)
-            est_xy = surf_med[:2] + horiz_unit * (half[0] * self.lateral_ray_coeff)
-            # Vertical center from visible side face median
-            est_z = float(np.clip(np.median(pts[:, 2]), 0.445, self.Z_MAX))
-            fused_centers.append([float(est_xy[0]), float(est_xy[1]), est_z])
+        if self.use_lateral_views:
+            lateral_views = ["front_isometric", "side_isometric", "opposite_isometric"]
+            fused_centers = []
+            all_pts = []
+            for vname in lateral_views:
+                lat_frame = None
+                if cached_frames is not None:
+                    if vname not in cached_frames:
+                        cached_frames[vname] = self.camera.capture_rgbd(vname)
+                    lat_frame = cached_frames[vname]
+                pts = self._extract_view_cloud(vname, object_name, frame=lat_frame)
+                if pts is None:
+                    continue
+                all_pts.append(pts)
+                surf_med = np.median(pts, axis=0)
+                eye = np.asarray(self.camera.VIEWS[vname]["eye"], dtype=np.float64)
+                # Push surface centroid inward along horizontal viewing ray by half-width
+                horiz_ray = surf_med[:2] - eye[:2]
+                norm = np.linalg.norm(horiz_ray)
+                if norm > 1e-6:
+                    horiz_unit = horiz_ray / norm
+                else:
+                    horiz_unit = np.zeros(2)
+                est_xy = surf_med[:2] + horiz_unit * (half[0] * self.lateral_ray_coeff)
+                # Vertical center from visible side face median
+                est_z = float(np.clip(np.median(pts[:, 2]), 0.445, self.Z_MAX))
+                fused_centers.append([float(est_xy[0]), float(est_xy[1]), est_z])
 
-        if fused_centers:
-            pos = np.median(np.asarray(fused_centers), axis=0).tolist()
-            merged = np.concatenate(all_pts, axis=0)
-            info = {
-                "position": pos,
-                "z_top": float(pos[2] + half[2]),
-                "bbox_min": np.percentile(merged, 5, axis=0).tolist(),
-                "bbox_max": np.percentile(merged, 95, axis=0).tolist(),
-                "occluded_from_top": True,
-                "source_view": "multi_lateral",
-            }
-            self._last_known[object_name] = list(pos)
-            self._last_metadata[object_name] = info
-            return info
+            if fused_centers:
+                pos = np.median(np.asarray(fused_centers), axis=0).tolist()
+                merged = np.concatenate(all_pts, axis=0)
+                info = {
+                    "position": pos,
+                    "z_top": float(pos[2] + half[2]),
+                    "bbox_min": np.percentile(merged, 5, axis=0).tolist(),
+                    "bbox_max": np.percentile(merged, 95, axis=0).tolist(),
+                    "occluded_from_top": True,
+                    "source_view": "multi_lateral",
+                }
+                self._last_known[object_name] = list(pos)
+                self._last_metadata[object_name] = info
+                return info
 
-        if object_name in self._last_known:
-            return self._last_metadata.get(
-                object_name,
-                {"position": list(self._last_known[object_name]), "occluded_from_top": True, "source_view": "cache"},
+        if self.use_cache and object_name in self._last_known:
+            cached = dict(
+                self._last_metadata.get(
+                    object_name,
+                    {"position": list(self._last_known[object_name]), "occluded_from_top": True},
+                )
             )
+            cached["source_view"] = "cache"
+            cached["occluded_from_top"] = True
+            return cached
         return None
 
     def locate(self, object_name: str) -> list[float] | None:

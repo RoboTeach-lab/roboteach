@@ -48,23 +48,8 @@ from skills.primitives import RobotSkills  # noqa: E402
 # ---------------------------------------------------------------------------
 # LLM JSON structured parser (with explicit UNKNOWN class for OOD routing)
 # ---------------------------------------------------------------------------
-JSON_PARSER_SYS = (
-    "You parse Turkish or English tabletop robot manipulation commands into strict JSON. "
-    "Available objects: red_cube, blue_cube, green_cube, yellow_cube, brown_box. "
-    "Known canonical families (use ONLY if the ENTIRE command matches one of these 6 single-goal tasks):\n"
-    "- STACK_ORDERED: build ONE single vertical tower of 2-4 cubes (ordered_objects bottom-to-top).\n"
-    "- ALIGN_ROW: place 4 cubes in one collinear straight line/row on the table (ordered_objects in order).\n"
-    "- DIAGONAL_PAIR: place cube(s) diagonally offset from reference cube(s) (relational_pairs=[[moving,ref],...]).\n"
-    "- PLACE_INSIDE: put cube(s) inside brown_box (ordered_objects, target_container='brown_box').\n"
-    "- UNSTACK_SWAP: command explicitly says one cube is ALREADY on another and asks to swap/re-stack them "
-    "(initial_stacks=[[top_init, bottom_init]], ordered_objects=[bottom_goal, top_goal]).\n"
-    "- OBSTACLE_CLEARANCE: carry cube over an obstacle wall/barrier to stack on another cube "
-    "(ordered_objects=[bottom_goal, top_goal], has_obstacle=true).\n"
-    "- UNKNOWN: ANY other task (e.g., midpoint/between, specific distance like 15 cm, TWO separate towers, "
-    "compound multi-goal tasks combining box+stack, triangle/circle shapes, etc.).\n"
-    "Output ONLY valid JSON with keys: canonical_type, ordered_objects, relational_pairs, "
-    "target_container, initial_stacks, has_obstacle."
-)
+# Single source of truth: reuse leak-free prompt from CanonicalTaskOntology
+JSON_PARSER_SYS = CanonicalTaskOntology.JSON_PARSER_SYSTEM_PROMPT
 
 
 def llm_json_parse(client: OpenAIChatClient, command: str, model: str = "gpt-6-luna") -> TaskSpec:

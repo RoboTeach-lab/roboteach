@@ -1,0 +1,1908 @@
+{
+  "protocol": {
+    "purpose": "Tier 0 E4: Strict 3D-corner Box re-scoring, 6-point stacking precision sweep, Row color order, and unequal-rep exchangeability audit (zero API).",
+    "primary_box_rule": "All 8 rotated corners within [-70, +70] mm cavity XY (69mm + 1mm contact tol), floor-to-rim Z [425, 495] mm, tilt <= 0.35 rad."
+  },
+  "box_audit": {
+    "e1_repetitions::single_camera": {
+      "n_total_trials": 90,
+      "n_with_poses": 60,
+      "n_missing_poses": 30,
+      "legacy_logged_on_posed": 12,
+      "legacy_68mm": 12,
+      "strict_corners_anyz": 0,
+      "strict_cavity_primary": 0,
+      "strict_cavity_zero_tol": 0,
+      "legacy_pct": 20.0,
+      "strict_anyz_pct": 0.0,
+      "strict_primary_pct": 0.0,
+      "strict_primary_ci95_wilson": [
+        0.0,
+        6.02
+      ],
+      "false_passes_eliminated_total": 12,
+      "false_passes_rim_or_overhang": 12,
+      "false_passes_stacked_above_rim": 0,
+      "mcnemar_legacy_vs_strict": {
+        "n_matched": 60,
+        "b_only_a": 12,
+        "c_only_b": 0,
+        "p_value": 0.00048828125
+      },
+      "per_rep": {
+        "rep1": {
+          "n_total": 30,
+          "n_with_poses": 0,
+          "legacy_logged": 0,
+          "legacy_68mm": 0,
+          "strict_corners_anyz": 0,
+          "strict_cavity_primary": 0,
+          "strict_cavity_zero_tol": 0
+        },
+        "rep2": {
+          "n_total": 30,
+          "n_with_poses": 30,
+          "legacy_logged": 8,
+          "legacy_68mm": 8,
+          "strict_corners_anyz": 0,
+          "strict_cavity_primary": 0,
+          "strict_cavity_zero_tol": 0
+        },
+        "rep3": {
+          "n_total": 30,
+          "n_with_poses": 30,
+          "legacy_logged": 4,
+          "legacy_68mm": 4,
+          "strict_corners_anyz": 0,
+          "strict_cavity_primary": 0,
+          "strict_cavity_zero_tol": 0
+        }
+      }
+    },
+    "e1_repetitions::four_cameras": {
+      "n_total_trials": 90,
+      "n_with_poses": 60,
+      "n_missing_poses": 30,
+      "legacy_logged_on_posed": 21,
+      "legacy_68mm": 22,
+      "strict_corners_anyz": 3,
+      "strict_cavity_primary": 0,
+      "strict_cavity_zero_tol": 0,
+      "legacy_pct": 36.67,
+      "strict_anyz_pct": 5.0,
+      "strict_primary_pct": 0.0,
+      "strict_primary_ci95_wilson": [
+        0.0,
+        6.02
+      ],
+      "false_passes_eliminated_total": 22,
+      "false_passes_rim_or_overhang": 19,
+      "false_passes_stacked_above_rim": 3,
+      "mcnemar_legacy_vs_strict": {
+        "n_matched": 60,
+        "b_only_a": 22,
+        "c_only_b": 0,
+        "p_value": 4.76837158203125e-07
+      },
+      "per_rep": {
+        "rep1": {
+          "n_total": 30,
+          "n_with_poses": 0,
+          "legacy_logged": 0,
+          "legacy_68mm": 0,
+          "strict_corners_anyz": 0,
+          "strict_cavity_primary": 0,
+          "strict_cavity_zero_tol": 0
+        },
+        "rep2": {
+          "n_total": 30,
+          "n_with_poses": 30,
+          "legacy_logged": 9,
+          "legacy_68mm": 9,
+          "strict_corners_anyz": 1,
+          "strict_cavity_primary": 0,
+          "strict_cavity_zero_tol": 0
+        },
+        "rep3": {
+          "n_total": 30,
+          "n_with_poses": 30,
+          "legacy_logged": 12,
+          "legacy_68mm": 13,
+          "strict_corners_anyz": 2,
+          "strict_cavity_primary": 0,
+          "strict_cavity_zero_tol": 0
+        }
+      }
+    },
+    "e1_repetitions::roboteach_default": {
+      "n_total_trials": 90,
+      "n_with_poses": 60,
+      "n_missing_poses": 30,
+      "legacy_logged_on_posed": 45,
+      "legacy_68mm": 45,
+      "strict_corners_anyz": 34,
+      "strict_cavity_primary": 32,
+      "strict_cavity_zero_tol": 32,
+      "legacy_pct": 75.0,
+      "strict_anyz_pct": 56.67,
+      "strict_primary_pct": 53.33,
+      "strict_primary_ci95_wilson": [
+        40.89,
+        65.37
+      ],
+      "false_passes_eliminated_total": 13,
+      "false_passes_rim_or_overhang": 11,
+      "false_passes_stacked_above_rim": 2,
+      "mcnemar_legacy_vs_strict": {
+        "n_matched": 60,
+        "b_only_a": 13,
+        "c_only_b": 0,
+        "p_value": 0.000244140625
+      },
+      "per_rep": {
+        "rep1": {
+          "n_total": 30,
+          "n_with_poses": 0,
+          "legacy_logged": 0,
+          "legacy_68mm": 0,
+          "strict_corners_anyz": 0,
+          "strict_cavity_primary": 0,
+          "strict_cavity_zero_tol": 0
+        },
+        "rep2": {
+          "n_total": 30,
+          "n_with_poses": 30,
+          "legacy_logged": 23,
+          "legacy_68mm": 23,
+          "strict_corners_anyz": 17,
+          "strict_cavity_primary": 15,
+          "strict_cavity_zero_tol": 15
+        },
+        "rep3": {
+          "n_total": 30,
+          "n_with_poses": 30,
+          "legacy_logged": 22,
+          "legacy_68mm": 22,
+          "strict_corners_anyz": 17,
+          "strict_cavity_primary": 17,
+          "strict_cavity_zero_tol": 17
+        }
+      }
+    },
+    "e1_repetitions::roboteach": {
+      "n_total_trials": 90,
+      "n_with_poses": 60,
+      "n_missing_poses": 30,
+      "legacy_logged_on_posed": 50,
+      "legacy_68mm": 50,
+      "strict_corners_anyz": 41,
+      "strict_cavity_primary": 39,
+      "strict_cavity_zero_tol": 38,
+      "legacy_pct": 83.33,
+      "strict_anyz_pct": 68.33,
+      "strict_primary_pct": 65.0,
+      "strict_primary_ci95_wilson": [
+        52.36,
+        75.83
+      ],
+      "false_passes_eliminated_total": 11,
+      "false_passes_rim_or_overhang": 9,
+      "false_passes_stacked_above_rim": 2,
+      "mcnemar_legacy_vs_strict": {
+        "n_matched": 60,
+        "b_only_a": 11,
+        "c_only_b": 0,
+        "p_value": 0.0009765625
+      },
+      "per_rep": {
+        "rep1": {
+          "n_total": 30,
+          "n_with_poses": 0,
+          "legacy_logged": 0,
+          "legacy_68mm": 0,
+          "strict_corners_anyz": 0,
+          "strict_cavity_primary": 0,
+          "strict_cavity_zero_tol": 0
+        },
+        "rep2": {
+          "n_total": 30,
+          "n_with_poses": 30,
+          "legacy_logged": 27,
+          "legacy_68mm": 27,
+          "strict_corners_anyz": 23,
+          "strict_cavity_primary": 23,
+          "strict_cavity_zero_tol": 22
+        },
+        "rep3": {
+          "n_total": 30,
+          "n_with_poses": 30,
+          "legacy_logged": 23,
+          "legacy_68mm": 23,
+          "strict_corners_anyz": 18,
+          "strict_cavity_primary": 16,
+          "strict_cavity_zero_tol": 16
+        }
+      }
+    },
+    "r2_factorial_2x2::four_cameras_lift": {
+      "n_total_trials": 90,
+      "n_with_poses": 90,
+      "n_missing_poses": 0,
+      "legacy_logged_on_posed": 19,
+      "legacy_68mm": 19,
+      "strict_corners_anyz": 3,
+      "strict_cavity_primary": 1,
+      "strict_cavity_zero_tol": 1,
+      "legacy_pct": 21.11,
+      "strict_anyz_pct": 3.33,
+      "strict_primary_pct": 1.11,
+      "strict_primary_ci95_wilson": [
+        0.2,
+        6.03
+      ],
+      "false_passes_eliminated_total": 18,
+      "false_passes_rim_or_overhang": 16,
+      "false_passes_stacked_above_rim": 2,
+      "mcnemar_legacy_vs_strict": {
+        "n_matched": 90,
+        "b_only_a": 18,
+        "c_only_b": 0,
+        "p_value": 7.62939453125e-06
+      },
+      "per_rep": {
+        "rep1": {
+          "n_total": 30,
+          "n_with_poses": 30,
+          "legacy_logged": 5,
+          "legacy_68mm": 5,
+          "strict_corners_anyz": 2,
+          "strict_cavity_primary": 1,
+          "strict_cavity_zero_tol": 1
+        },
+        "rep2": {
+          "n_total": 30,
+          "n_with_poses": 30,
+          "legacy_logged": 7,
+          "legacy_68mm": 7,
+          "strict_corners_anyz": 0,
+          "strict_cavity_primary": 0,
+          "strict_cavity_zero_tol": 0
+        },
+        "rep3": {
+          "n_total": 30,
+          "n_with_poses": 30,
+          "legacy_logged": 7,
+          "legacy_68mm": 7,
+          "strict_corners_anyz": 1,
+          "strict_cavity_primary": 0,
+          "strict_cavity_zero_tol": 0
+        }
+      }
+    },
+    "e6_calibration_v2::default_no_lift": {
+      "n_total_trials": 90,
+      "n_with_poses": 90,
+      "n_missing_poses": 0,
+      "legacy_logged_on_posed": 76,
+      "legacy_68mm": 76,
+      "strict_corners_anyz": 64,
+      "strict_cavity_primary": 60,
+      "strict_cavity_zero_tol": 58,
+      "legacy_pct": 84.44,
+      "strict_anyz_pct": 71.11,
+      "strict_primary_pct": 66.67,
+      "strict_primary_ci95_wilson": [
+        56.42,
+        75.55
+      ],
+      "false_passes_eliminated_total": 16,
+      "false_passes_rim_or_overhang": 12,
+      "false_passes_stacked_above_rim": 4,
+      "mcnemar_legacy_vs_strict": {
+        "n_matched": 90,
+        "b_only_a": 16,
+        "c_only_b": 0,
+        "p_value": 3.0517578125e-05
+      },
+      "per_rep": {
+        "rep1": {
+          "n_total": 30,
+          "n_with_poses": 30,
+          "legacy_logged": 26,
+          "legacy_68mm": 26,
+          "strict_corners_anyz": 22,
+          "strict_cavity_primary": 20,
+          "strict_cavity_zero_tol": 19
+        },
+        "rep2": {
+          "n_total": 30,
+          "n_with_poses": 30,
+          "legacy_logged": 26,
+          "legacy_68mm": 26,
+          "strict_corners_anyz": 20,
+          "strict_cavity_primary": 19,
+          "strict_cavity_zero_tol": 19
+        },
+        "rep3": {
+          "n_total": 30,
+          "n_with_poses": 30,
+          "legacy_logged": 24,
+          "legacy_68mm": 24,
+          "strict_corners_anyz": 22,
+          "strict_cavity_primary": 21,
+          "strict_cavity_zero_tol": 20
+        }
+      }
+    },
+    "e3_fair_baseline::four_cameras_conditions": {
+      "n_total_trials": 30,
+      "n_with_poses": 30,
+      "n_missing_poses": 0,
+      "legacy_logged_on_posed": 22,
+      "legacy_68mm": 22,
+      "strict_corners_anyz": 12,
+      "strict_cavity_primary": 7,
+      "strict_cavity_zero_tol": 4,
+      "legacy_pct": 73.33,
+      "strict_anyz_pct": 40.0,
+      "strict_primary_pct": 23.33,
+      "strict_primary_ci95_wilson": [
+        11.79,
+        40.93
+      ],
+      "false_passes_eliminated_total": 15,
+      "false_passes_rim_or_overhang": 10,
+      "false_passes_stacked_above_rim": 5,
+      "mcnemar_legacy_vs_strict": {
+        "n_matched": 30,
+        "b_only_a": 15,
+        "c_only_b": 0,
+        "p_value": 6.103515625e-05
+      },
+      "per_rep": {
+        "rep1": {
+          "n_total": 30,
+          "n_with_poses": 30,
+          "legacy_logged": 22,
+          "legacy_68mm": 22,
+          "strict_corners_anyz": 12,
+          "strict_cavity_primary": 7,
+          "strict_cavity_zero_tol": 4
+        }
+      }
+    },
+    "r3_controls_cd::control_c_geom_handbook_lift": {
+      "n_total_trials": 30,
+      "n_with_poses": 30,
+      "n_missing_poses": 0,
+      "legacy_logged_on_posed": 23,
+      "legacy_68mm": 23,
+      "strict_corners_anyz": 20,
+      "strict_cavity_primary": 19,
+      "strict_cavity_zero_tol": 18,
+      "legacy_pct": 76.67,
+      "strict_anyz_pct": 66.67,
+      "strict_primary_pct": 63.33,
+      "strict_primary_ci95_wilson": [
+        45.51,
+        78.13
+      ],
+      "false_passes_eliminated_total": 4,
+      "false_passes_rim_or_overhang": 3,
+      "false_passes_stacked_above_rim": 1,
+      "mcnemar_legacy_vs_strict": {
+        "n_matched": 30,
+        "b_only_a": 4,
+        "c_only_b": 0,
+        "p_value": 0.125
+      },
+      "per_rep": {
+        "rep1": {
+          "n_total": 30,
+          "n_with_poses": 30,
+          "legacy_logged": 23,
+          "legacy_68mm": 23,
+          "strict_corners_anyz": 20,
+          "strict_cavity_primary": 19,
+          "strict_cavity_zero_tol": 18
+        }
+      }
+    },
+    "r3_controls_cd::control_d_cap_fewshot": {
+      "n_total_trials": 30,
+      "n_with_poses": 30,
+      "n_missing_poses": 0,
+      "legacy_logged_on_posed": 10,
+      "legacy_68mm": 10,
+      "strict_corners_anyz": 2,
+      "strict_cavity_primary": 0,
+      "strict_cavity_zero_tol": 0,
+      "legacy_pct": 33.33,
+      "strict_anyz_pct": 6.67,
+      "strict_primary_pct": 0.0,
+      "strict_primary_ci95_wilson": [
+        0.0,
+        11.35
+      ],
+      "false_passes_eliminated_total": 10,
+      "false_passes_rim_or_overhang": 8,
+      "false_passes_stacked_above_rim": 2,
+      "mcnemar_legacy_vs_strict": {
+        "n_matched": 30,
+        "b_only_a": 10,
+        "c_only_b": 0,
+        "p_value": 0.001953125
+      },
+      "per_rep": {
+        "rep1": {
+          "n_total": 30,
+          "n_with_poses": 30,
+          "legacy_logged": 10,
+          "legacy_68mm": 10,
+          "strict_corners_anyz": 2,
+          "strict_cavity_primary": 0,
+          "strict_cavity_zero_tol": 0
+        }
+      }
+    },
+    "r2_json_and_hybrid::llm_json_rt": {
+      "n_total_trials": 30,
+      "n_with_poses": 30,
+      "n_missing_poses": 0,
+      "legacy_logged_on_posed": 19,
+      "legacy_68mm": 19,
+      "strict_corners_anyz": 14,
+      "strict_cavity_primary": 13,
+      "strict_cavity_zero_tol": 13,
+      "legacy_pct": 63.33,
+      "strict_anyz_pct": 46.67,
+      "strict_primary_pct": 43.33,
+      "strict_primary_ci95_wilson": [
+        27.38,
+        60.8
+      ],
+      "false_passes_eliminated_total": 6,
+      "false_passes_rim_or_overhang": 5,
+      "false_passes_stacked_above_rim": 1,
+      "mcnemar_legacy_vs_strict": {
+        "n_matched": 30,
+        "b_only_a": 6,
+        "c_only_b": 0,
+        "p_value": 0.03125
+      },
+      "per_rep": {
+        "rep1": {
+          "n_total": 30,
+          "n_with_poses": 30,
+          "legacy_logged": 19,
+          "legacy_68mm": 19,
+          "strict_corners_anyz": 14,
+          "strict_cavity_primary": 13,
+          "strict_cavity_zero_tol": 13
+        }
+      }
+    },
+    "r2_json_and_hybrid::hybrid_router": {
+      "n_total_trials": 30,
+      "n_with_poses": 30,
+      "n_missing_poses": 0,
+      "legacy_logged_on_posed": 28,
+      "legacy_68mm": 28,
+      "strict_corners_anyz": 26,
+      "strict_cavity_primary": 25,
+      "strict_cavity_zero_tol": 22,
+      "legacy_pct": 93.33,
+      "strict_anyz_pct": 86.67,
+      "strict_primary_pct": 83.33,
+      "strict_primary_ci95_wilson": [
+        66.44,
+        92.66
+      ],
+      "false_passes_eliminated_total": 3,
+      "false_passes_rim_or_overhang": 2,
+      "false_passes_stacked_above_rim": 1,
+      "mcnemar_legacy_vs_strict": {
+        "n_matched": 30,
+        "b_only_a": 3,
+        "c_only_b": 0,
+        "p_value": 0.25
+      },
+      "per_rep": {
+        "rep1": {
+          "n_total": 30,
+          "n_with_poses": 30,
+          "legacy_logged": 28,
+          "legacy_68mm": 28,
+          "strict_corners_anyz": 26,
+          "strict_cavity_primary": 25,
+          "strict_cavity_zero_tol": 22
+        }
+      }
+    },
+    "r3_hybrid_reps23::hybrid_router": {
+      "n_total_trials": 60,
+      "n_with_poses": 60,
+      "n_missing_poses": 0,
+      "legacy_logged_on_posed": 60,
+      "legacy_68mm": 60,
+      "strict_corners_anyz": 52,
+      "strict_cavity_primary": 48,
+      "strict_cavity_zero_tol": 44,
+      "legacy_pct": 100.0,
+      "strict_anyz_pct": 86.67,
+      "strict_primary_pct": 80.0,
+      "strict_primary_ci95_wilson": [
+        68.22,
+        88.17
+      ],
+      "false_passes_eliminated_total": 12,
+      "false_passes_rim_or_overhang": 8,
+      "false_passes_stacked_above_rim": 4,
+      "mcnemar_legacy_vs_strict": {
+        "n_matched": 60,
+        "b_only_a": 12,
+        "c_only_b": 0,
+        "p_value": 0.00048828125
+      },
+      "per_rep": {
+        "rep2": {
+          "n_total": 30,
+          "n_with_poses": 30,
+          "legacy_logged": 30,
+          "legacy_68mm": 30,
+          "strict_corners_anyz": 26,
+          "strict_cavity_primary": 24,
+          "strict_cavity_zero_tol": 22
+        },
+        "rep3": {
+          "n_total": 30,
+          "n_with_poses": 30,
+          "legacy_logged": 30,
+          "legacy_68mm": 30,
+          "strict_corners_anyz": 26,
+          "strict_cavity_primary": 24,
+          "strict_cavity_zero_tol": 22
+        }
+      }
+    },
+    "r2_ablation_and_dr::no_side_cameras": {
+      "n_total_trials": 90,
+      "n_with_poses": 90,
+      "n_missing_poses": 0,
+      "legacy_logged_on_posed": 71,
+      "legacy_68mm": 71,
+      "strict_corners_anyz": 39,
+      "strict_cavity_primary": 39,
+      "strict_cavity_zero_tol": 37,
+      "legacy_pct": 78.89,
+      "strict_anyz_pct": 43.33,
+      "strict_primary_pct": 43.33,
+      "strict_primary_ci95_wilson": [
+        33.58,
+        53.64
+      ],
+      "false_passes_eliminated_total": 32,
+      "false_passes_rim_or_overhang": 32,
+      "false_passes_stacked_above_rim": 0,
+      "mcnemar_legacy_vs_strict": {
+        "n_matched": 90,
+        "b_only_a": 32,
+        "c_only_b": 0,
+        "p_value": 4.656612873077393e-10
+      },
+      "per_rep": {
+        "rep1": {
+          "n_total": 30,
+          "n_with_poses": 30,
+          "legacy_logged": 25,
+          "legacy_68mm": 25,
+          "strict_corners_anyz": 15,
+          "strict_cavity_primary": 15,
+          "strict_cavity_zero_tol": 15
+        },
+        "rep2": {
+          "n_total": 30,
+          "n_with_poses": 30,
+          "legacy_logged": 23,
+          "legacy_68mm": 23,
+          "strict_corners_anyz": 14,
+          "strict_cavity_primary": 14,
+          "strict_cavity_zero_tol": 12
+        },
+        "rep3": {
+          "n_total": 30,
+          "n_with_poses": 30,
+          "legacy_logged": 23,
+          "legacy_68mm": 23,
+          "strict_corners_anyz": 10,
+          "strict_cavity_primary": 10,
+          "strict_cavity_zero_tol": 10
+        }
+      }
+    },
+    "r2_ablation_and_dr::four_cameras_dr": {
+      "n_total_trials": 90,
+      "n_with_poses": 90,
+      "n_missing_poses": 0,
+      "legacy_logged_on_posed": 29,
+      "legacy_68mm": 29,
+      "strict_corners_anyz": 5,
+      "strict_cavity_primary": 0,
+      "strict_cavity_zero_tol": 0,
+      "legacy_pct": 32.22,
+      "strict_anyz_pct": 5.56,
+      "strict_primary_pct": 0.0,
+      "strict_primary_ci95_wilson": [
+        0.0,
+        4.09
+      ],
+      "false_passes_eliminated_total": 29,
+      "false_passes_rim_or_overhang": 24,
+      "false_passes_stacked_above_rim": 5,
+      "mcnemar_legacy_vs_strict": {
+        "n_matched": 90,
+        "b_only_a": 29,
+        "c_only_b": 0,
+        "p_value": 3.725290298461914e-09
+      },
+      "per_rep": {
+        "rep1": {
+          "n_total": 30,
+          "n_with_poses": 30,
+          "legacy_logged": 7,
+          "legacy_68mm": 7,
+          "strict_corners_anyz": 1,
+          "strict_cavity_primary": 0,
+          "strict_cavity_zero_tol": 0
+        },
+        "rep2": {
+          "n_total": 30,
+          "n_with_poses": 30,
+          "legacy_logged": 11,
+          "legacy_68mm": 11,
+          "strict_corners_anyz": 3,
+          "strict_cavity_primary": 0,
+          "strict_cavity_zero_tol": 0
+        },
+        "rep3": {
+          "n_total": 30,
+          "n_with_poses": 30,
+          "legacy_logged": 11,
+          "legacy_68mm": 11,
+          "strict_corners_anyz": 1,
+          "strict_cavity_primary": 0,
+          "strict_cavity_zero_tol": 0
+        }
+      }
+    },
+    "r2_ablation_and_dr::roboteach_dr": {
+      "n_total_trials": 90,
+      "n_with_poses": 90,
+      "n_missing_poses": 0,
+      "legacy_logged_on_posed": 66,
+      "legacy_68mm": 66,
+      "strict_corners_anyz": 51,
+      "strict_cavity_primary": 47,
+      "strict_cavity_zero_tol": 45,
+      "legacy_pct": 73.33,
+      "strict_anyz_pct": 56.67,
+      "strict_primary_pct": 52.22,
+      "strict_primary_ci95_wilson": [
+        42.02,
+        62.24
+      ],
+      "false_passes_eliminated_total": 19,
+      "false_passes_rim_or_overhang": 15,
+      "false_passes_stacked_above_rim": 4,
+      "mcnemar_legacy_vs_strict": {
+        "n_matched": 90,
+        "b_only_a": 19,
+        "c_only_b": 0,
+        "p_value": 3.814697265625e-06
+      },
+      "per_rep": {
+        "rep1": {
+          "n_total": 30,
+          "n_with_poses": 30,
+          "legacy_logged": 22,
+          "legacy_68mm": 22,
+          "strict_corners_anyz": 18,
+          "strict_cavity_primary": 16,
+          "strict_cavity_zero_tol": 16
+        },
+        "rep2": {
+          "n_total": 30,
+          "n_with_poses": 30,
+          "legacy_logged": 20,
+          "legacy_68mm": 20,
+          "strict_corners_anyz": 15,
+          "strict_cavity_primary": 15,
+          "strict_cavity_zero_tol": 13
+        },
+        "rep3": {
+          "n_total": 30,
+          "n_with_poses": 30,
+          "legacy_logged": 24,
+          "legacy_68mm": 24,
+          "strict_corners_anyz": 18,
+          "strict_cavity_primary": 16,
+          "strict_cavity_zero_tol": 16
+        }
+      }
+    },
+    "e7_sensitivity::four_cameras_lowfric": {
+      "n_total_trials": 90,
+      "n_with_poses": 90,
+      "n_missing_poses": 0,
+      "legacy_logged_on_posed": 48,
+      "legacy_68mm": 48,
+      "strict_corners_anyz": 15,
+      "strict_cavity_primary": 1,
+      "strict_cavity_zero_tol": 1,
+      "legacy_pct": 53.33,
+      "strict_anyz_pct": 16.67,
+      "strict_primary_pct": 1.11,
+      "strict_primary_ci95_wilson": [
+        0.2,
+        6.03
+      ],
+      "false_passes_eliminated_total": 47,
+      "false_passes_rim_or_overhang": 33,
+      "false_passes_stacked_above_rim": 14,
+      "mcnemar_legacy_vs_strict": {
+        "n_matched": 90,
+        "b_only_a": 47,
+        "c_only_b": 0,
+        "p_value": 1.4210854715202004e-14
+      },
+      "per_rep": {
+        "rep1": {
+          "n_total": 30,
+          "n_with_poses": 30,
+          "legacy_logged": 14,
+          "legacy_68mm": 14,
+          "strict_corners_anyz": 7,
+          "strict_cavity_primary": 1,
+          "strict_cavity_zero_tol": 1
+        },
+        "rep2": {
+          "n_total": 30,
+          "n_with_poses": 30,
+          "legacy_logged": 15,
+          "legacy_68mm": 15,
+          "strict_corners_anyz": 3,
+          "strict_cavity_primary": 0,
+          "strict_cavity_zero_tol": 0
+        },
+        "rep3": {
+          "n_total": 30,
+          "n_with_poses": 30,
+          "legacy_logged": 19,
+          "legacy_68mm": 19,
+          "strict_corners_anyz": 5,
+          "strict_cavity_primary": 0,
+          "strict_cavity_zero_tol": 0
+        }
+      }
+    },
+    "e7_sensitivity::roboteach_lowfric": {
+      "n_total_trials": 90,
+      "n_with_poses": 90,
+      "n_missing_poses": 0,
+      "legacy_logged_on_posed": 73,
+      "legacy_68mm": 73,
+      "strict_corners_anyz": 67,
+      "strict_cavity_primary": 66,
+      "strict_cavity_zero_tol": 64,
+      "legacy_pct": 81.11,
+      "strict_anyz_pct": 74.44,
+      "strict_primary_pct": 73.33,
+      "strict_primary_ci95_wilson": [
+        63.38,
+        81.38
+      ],
+      "false_passes_eliminated_total": 7,
+      "false_passes_rim_or_overhang": 6,
+      "false_passes_stacked_above_rim": 1,
+      "mcnemar_legacy_vs_strict": {
+        "n_matched": 90,
+        "b_only_a": 7,
+        "c_only_b": 0,
+        "p_value": 0.015625
+      },
+      "per_rep": {
+        "rep1": {
+          "n_total": 30,
+          "n_with_poses": 30,
+          "legacy_logged": 26,
+          "legacy_68mm": 26,
+          "strict_corners_anyz": 25,
+          "strict_cavity_primary": 24,
+          "strict_cavity_zero_tol": 23
+        },
+        "rep2": {
+          "n_total": 30,
+          "n_with_poses": 30,
+          "legacy_logged": 24,
+          "legacy_68mm": 24,
+          "strict_corners_anyz": 21,
+          "strict_cavity_primary": 21,
+          "strict_cavity_zero_tol": 21
+        },
+        "rep3": {
+          "n_total": 30,
+          "n_with_poses": 30,
+          "legacy_logged": 23,
+          "legacy_68mm": 23,
+          "strict_corners_anyz": 21,
+          "strict_cavity_primary": 21,
+          "strict_cavity_zero_tol": 20
+        }
+      }
+    },
+    "e7b_sensitivity_rule::rule_planner_lowfric": {
+      "n_total_trials": 30,
+      "n_with_poses": 30,
+      "n_missing_poses": 0,
+      "legacy_logged_on_posed": 30,
+      "legacy_68mm": 30,
+      "strict_corners_anyz": 20,
+      "strict_cavity_primary": 20,
+      "strict_cavity_zero_tol": 19,
+      "legacy_pct": 100.0,
+      "strict_anyz_pct": 66.67,
+      "strict_primary_pct": 66.67,
+      "strict_primary_ci95_wilson": [
+        48.78,
+        80.77
+      ],
+      "false_passes_eliminated_total": 10,
+      "false_passes_rim_or_overhang": 10,
+      "false_passes_stacked_above_rim": 0,
+      "mcnemar_legacy_vs_strict": {
+        "n_matched": 30,
+        "b_only_a": 10,
+        "c_only_b": 0,
+        "p_value": 0.001953125
+      },
+      "per_rep": {
+        "rep1": {
+          "n_total": 30,
+          "n_with_poses": 30,
+          "legacy_logged": 30,
+          "legacy_68mm": 30,
+          "strict_corners_anyz": 20,
+          "strict_cavity_primary": 20,
+          "strict_cavity_zero_tol": 19
+        }
+      }
+    },
+    "r3_torque_limits::pos_240_140": {
+      "n_total_trials": 30,
+      "n_with_poses": 30,
+      "n_missing_poses": 0,
+      "legacy_logged_on_posed": 30,
+      "legacy_68mm": 30,
+      "strict_corners_anyz": 26,
+      "strict_cavity_primary": 24,
+      "strict_cavity_zero_tol": 22,
+      "legacy_pct": 100.0,
+      "strict_anyz_pct": 86.67,
+      "strict_primary_pct": 80.0,
+      "strict_primary_ci95_wilson": [
+        62.69,
+        90.49
+      ],
+      "false_passes_eliminated_total": 6,
+      "false_passes_rim_or_overhang": 4,
+      "false_passes_stacked_above_rim": 2,
+      "mcnemar_legacy_vs_strict": {
+        "n_matched": 30,
+        "b_only_a": 6,
+        "c_only_b": 0,
+        "p_value": 0.03125
+      },
+      "per_rep": {
+        "rep1": {
+          "n_total": 30,
+          "n_with_poses": 30,
+          "legacy_logged": 30,
+          "legacy_68mm": 30,
+          "strict_corners_anyz": 26,
+          "strict_cavity_primary": 24,
+          "strict_cavity_zero_tol": 22
+        }
+      }
+    },
+    "r3_torque_limits::pos_87_12": {
+      "n_total_trials": 30,
+      "n_with_poses": 30,
+      "n_missing_poses": 0,
+      "legacy_logged_on_posed": 29,
+      "legacy_68mm": 29,
+      "strict_corners_anyz": 29,
+      "strict_cavity_primary": 28,
+      "strict_cavity_zero_tol": 26,
+      "legacy_pct": 96.67,
+      "strict_anyz_pct": 96.67,
+      "strict_primary_pct": 93.33,
+      "strict_primary_ci95_wilson": [
+        78.68,
+        98.15
+      ],
+      "false_passes_eliminated_total": 1,
+      "false_passes_rim_or_overhang": 0,
+      "false_passes_stacked_above_rim": 1,
+      "mcnemar_legacy_vs_strict": {
+        "n_matched": 30,
+        "b_only_a": 1,
+        "c_only_b": 0,
+        "p_value": 1.0
+      },
+      "per_rep": {
+        "rep1": {
+          "n_total": 30,
+          "n_with_poses": 30,
+          "legacy_logged": 29,
+          "legacy_68mm": 29,
+          "strict_corners_anyz": 29,
+          "strict_cavity_primary": 28,
+          "strict_cavity_zero_tol": 26
+        }
+      }
+    },
+    "r3_torque_limits::torque_87_12_gc": {
+      "n_total_trials": 30,
+      "n_with_poses": 30,
+      "n_missing_poses": 0,
+      "legacy_logged_on_posed": 29,
+      "legacy_68mm": 29,
+      "strict_corners_anyz": 13,
+      "strict_cavity_primary": 11,
+      "strict_cavity_zero_tol": 9,
+      "legacy_pct": 96.67,
+      "strict_anyz_pct": 43.33,
+      "strict_primary_pct": 36.67,
+      "strict_primary_ci95_wilson": [
+        21.87,
+        54.49
+      ],
+      "false_passes_eliminated_total": 18,
+      "false_passes_rim_or_overhang": 16,
+      "false_passes_stacked_above_rim": 2,
+      "mcnemar_legacy_vs_strict": {
+        "n_matched": 30,
+        "b_only_a": 18,
+        "c_only_b": 0,
+        "p_value": 7.62939453125e-06
+      },
+      "per_rep": {
+        "rep1": {
+          "n_total": 30,
+          "n_with_poses": 30,
+          "legacy_logged": 29,
+          "legacy_68mm": 29,
+          "strict_corners_anyz": 13,
+          "strict_cavity_primary": 11,
+          "strict_cavity_zero_tol": 9
+        }
+      }
+    },
+    "e4_rule_planner::rule_planner": {
+      "n_total_trials": 30,
+      "n_with_poses": 0,
+      "n_missing_poses": 30,
+      "legacy_logged_on_posed": 0,
+      "legacy_68mm": 0,
+      "strict_corners_anyz": 0,
+      "strict_cavity_primary": 0,
+      "strict_cavity_zero_tol": 0,
+      "legacy_pct": null,
+      "strict_anyz_pct": null,
+      "strict_primary_pct": null,
+      "strict_primary_ci95_wilson": null,
+      "false_passes_eliminated_total": 0,
+      "false_passes_rim_or_overhang": 0,
+      "false_passes_stacked_above_rim": 0,
+      "mcnemar_legacy_vs_strict": null,
+      "per_rep": {
+        "rep1": {
+          "n_total": 30,
+          "n_with_poses": 0,
+          "legacy_logged": 0,
+          "legacy_68mm": 0,
+          "strict_corners_anyz": 0,
+          "strict_cavity_primary": 0,
+          "strict_cavity_zero_tol": 0
+        }
+      }
+    }
+  },
+  "stacking_sweep": {
+    "e1_repetitions::four_cameras": {
+      "n_posed_stack_trials": 150,
+      "by_tol_mm": {
+        "5": {
+          "success": 51,
+          "pct": 34.0
+        },
+        "10": {
+          "success": 91,
+          "pct": 60.67
+        },
+        "15": {
+          "success": 102,
+          "pct": 68.0
+        },
+        "20": {
+          "success": 104,
+          "pct": 69.33
+        },
+        "25": {
+          "success": 106,
+          "pct": 70.67
+        },
+        "32": {
+          "success": 109,
+          "pct": 72.67
+        }
+      },
+      "per_task": {
+        "T1_STACK_ORDERED": {
+          "n": 30,
+          "5": 0,
+          "10": 1,
+          "15": 4,
+          "20": 5,
+          "25": 5,
+          "32": 5
+        },
+        "T5_UNSTACK_SWAP": {
+          "n": 60,
+          "5": 26,
+          "10": 36,
+          "15": 41,
+          "20": 42,
+          "25": 44,
+          "32": 46
+        },
+        "T6_OBSTACLE_CLEARANCE": {
+          "n": 60,
+          "5": 25,
+          "10": 54,
+          "15": 57,
+          "20": 57,
+          "25": 57,
+          "32": 58
+        }
+      }
+    },
+    "e1_repetitions::roboteach_default": {
+      "n_posed_stack_trials": 150,
+      "by_tol_mm": {
+        "5": {
+          "success": 33,
+          "pct": 22.0
+        },
+        "10": {
+          "success": 95,
+          "pct": 63.33
+        },
+        "15": {
+          "success": 126,
+          "pct": 84.0
+        },
+        "20": {
+          "success": 131,
+          "pct": 87.33
+        },
+        "25": {
+          "success": 133,
+          "pct": 88.67
+        },
+        "32": {
+          "success": 134,
+          "pct": 89.33
+        }
+      },
+      "per_task": {
+        "T1_STACK_ORDERED": {
+          "n": 30,
+          "5": 0,
+          "10": 7,
+          "15": 14,
+          "20": 17,
+          "25": 17,
+          "32": 18
+        },
+        "T5_UNSTACK_SWAP": {
+          "n": 60,
+          "5": 16,
+          "10": 41,
+          "15": 57,
+          "20": 59,
+          "25": 59,
+          "32": 59
+        },
+        "T6_OBSTACLE_CLEARANCE": {
+          "n": 60,
+          "5": 17,
+          "10": 47,
+          "15": 55,
+          "20": 55,
+          "25": 57,
+          "32": 57
+        }
+      }
+    },
+    "e1_repetitions::roboteach": {
+      "n_posed_stack_trials": 150,
+      "by_tol_mm": {
+        "5": {
+          "success": 30,
+          "pct": 20.0
+        },
+        "10": {
+          "success": 98,
+          "pct": 65.33
+        },
+        "15": {
+          "success": 123,
+          "pct": 82.0
+        },
+        "20": {
+          "success": 130,
+          "pct": 86.67
+        },
+        "25": {
+          "success": 131,
+          "pct": 87.33
+        },
+        "32": {
+          "success": 135,
+          "pct": 90.0
+        }
+      },
+      "per_task": {
+        "T1_STACK_ORDERED": {
+          "n": 30,
+          "5": 0,
+          "10": 6,
+          "15": 13,
+          "20": 17,
+          "25": 17,
+          "32": 18
+        },
+        "T5_UNSTACK_SWAP": {
+          "n": 60,
+          "5": 17,
+          "10": 47,
+          "15": 56,
+          "20": 58,
+          "25": 58,
+          "32": 59
+        },
+        "T6_OBSTACLE_CLEARANCE": {
+          "n": 60,
+          "5": 13,
+          "10": 45,
+          "15": 54,
+          "20": 55,
+          "25": 56,
+          "32": 58
+        }
+      }
+    },
+    "r2_factorial_2x2::four_cameras_lift": {
+      "n_posed_stack_trials": 270,
+      "by_tol_mm": {
+        "5": {
+          "success": 59,
+          "pct": 21.85
+        },
+        "10": {
+          "success": 122,
+          "pct": 45.19
+        },
+        "15": {
+          "success": 156,
+          "pct": 57.78
+        },
+        "20": {
+          "success": 165,
+          "pct": 61.11
+        },
+        "25": {
+          "success": 168,
+          "pct": 62.22
+        },
+        "32": {
+          "success": 173,
+          "pct": 64.07
+        }
+      },
+      "per_task": {
+        "T1_STACK_ORDERED": {
+          "n": 90,
+          "5": 0,
+          "10": 2,
+          "15": 5,
+          "20": 8,
+          "25": 10,
+          "32": 13
+        },
+        "T5_UNSTACK_SWAP": {
+          "n": 90,
+          "5": 35,
+          "10": 52,
+          "15": 64,
+          "20": 69,
+          "25": 70,
+          "32": 70
+        },
+        "T6_OBSTACLE_CLEARANCE": {
+          "n": 90,
+          "5": 24,
+          "10": 68,
+          "15": 87,
+          "20": 88,
+          "25": 88,
+          "32": 90
+        }
+      }
+    },
+    "r3_controls_cd::control_c_geom_handbook_lift": {
+      "n_posed_stack_trials": 90,
+      "by_tol_mm": {
+        "5": {
+          "success": 21,
+          "pct": 23.33
+        },
+        "10": {
+          "success": 55,
+          "pct": 61.11
+        },
+        "15": {
+          "success": 74,
+          "pct": 82.22
+        },
+        "20": {
+          "success": 77,
+          "pct": 85.56
+        },
+        "25": {
+          "success": 80,
+          "pct": 88.89
+        },
+        "32": {
+          "success": 80,
+          "pct": 88.89
+        }
+      },
+      "per_task": {
+        "T1_STACK_ORDERED": {
+          "n": 30,
+          "5": 0,
+          "10": 6,
+          "15": 16,
+          "20": 18,
+          "25": 21,
+          "32": 21
+        },
+        "T5_UNSTACK_SWAP": {
+          "n": 30,
+          "5": 11,
+          "10": 24,
+          "15": 28,
+          "20": 29,
+          "25": 29,
+          "32": 29
+        },
+        "T6_OBSTACLE_CLEARANCE": {
+          "n": 30,
+          "5": 10,
+          "10": 25,
+          "15": 30,
+          "20": 30,
+          "25": 30,
+          "32": 30
+        }
+      }
+    },
+    "r3_controls_cd::control_d_cap_fewshot": {
+      "n_posed_stack_trials": 90,
+      "by_tol_mm": {
+        "5": {
+          "success": 16,
+          "pct": 17.78
+        },
+        "10": {
+          "success": 43,
+          "pct": 47.78
+        },
+        "15": {
+          "success": 55,
+          "pct": 61.11
+        },
+        "20": {
+          "success": 56,
+          "pct": 62.22
+        },
+        "25": {
+          "success": 58,
+          "pct": 64.44
+        },
+        "32": {
+          "success": 58,
+          "pct": 64.44
+        }
+      },
+      "per_task": {
+        "T1_STACK_ORDERED": {
+          "n": 30,
+          "5": 0,
+          "10": 5,
+          "15": 9,
+          "20": 10,
+          "25": 11,
+          "32": 11
+        },
+        "T5_UNSTACK_SWAP": {
+          "n": 30,
+          "5": 7,
+          "10": 9,
+          "15": 16,
+          "20": 16,
+          "25": 17,
+          "32": 17
+        },
+        "T6_OBSTACLE_CLEARANCE": {
+          "n": 30,
+          "5": 9,
+          "10": 29,
+          "15": 30,
+          "20": 30,
+          "25": 30,
+          "32": 30
+        }
+      }
+    },
+    "r2_json_and_hybrid::hybrid_router": {
+      "n_posed_stack_trials": 90,
+      "by_tol_mm": {
+        "5": {
+          "success": 23,
+          "pct": 25.56
+        },
+        "10": {
+          "success": 56,
+          "pct": 62.22
+        },
+        "15": {
+          "success": 71,
+          "pct": 78.89
+        },
+        "20": {
+          "success": 75,
+          "pct": 83.33
+        },
+        "25": {
+          "success": 75,
+          "pct": 83.33
+        },
+        "32": {
+          "success": 75,
+          "pct": 83.33
+        }
+      },
+      "per_task": {
+        "T1_STACK_ORDERED": {
+          "n": 30,
+          "5": 0,
+          "10": 5,
+          "15": 13,
+          "20": 17,
+          "25": 17,
+          "32": 17
+        },
+        "T5_UNSTACK_SWAP": {
+          "n": 30,
+          "5": 13,
+          "10": 28,
+          "15": 28,
+          "20": 28,
+          "25": 28,
+          "32": 28
+        },
+        "T6_OBSTACLE_CLEARANCE": {
+          "n": 30,
+          "5": 10,
+          "10": 23,
+          "15": 30,
+          "20": 30,
+          "25": 30,
+          "32": 30
+        }
+      }
+    },
+    "r3_hybrid_reps23::hybrid_router": {
+      "n_posed_stack_trials": 180,
+      "by_tol_mm": {
+        "5": {
+          "success": 48,
+          "pct": 26.67
+        },
+        "10": {
+          "success": 120,
+          "pct": 66.67
+        },
+        "15": {
+          "success": 152,
+          "pct": 84.44
+        },
+        "20": {
+          "success": 156,
+          "pct": 86.67
+        },
+        "25": {
+          "success": 162,
+          "pct": 90.0
+        },
+        "32": {
+          "success": 162,
+          "pct": 90.0
+        }
+      },
+      "per_task": {
+        "T1_STACK_ORDERED": {
+          "n": 60,
+          "5": 0,
+          "10": 12,
+          "15": 32,
+          "20": 36,
+          "25": 42,
+          "32": 42
+        },
+        "T5_UNSTACK_SWAP": {
+          "n": 60,
+          "5": 28,
+          "10": 60,
+          "15": 60,
+          "20": 60,
+          "25": 60,
+          "32": 60
+        },
+        "T6_OBSTACLE_CLEARANCE": {
+          "n": 60,
+          "5": 20,
+          "10": 48,
+          "15": 60,
+          "20": 60,
+          "25": 60,
+          "32": 60
+        }
+      }
+    },
+    "r3_torque_limits::pos_240_140": {
+      "n_posed_stack_trials": 90,
+      "by_tol_mm": {
+        "5": {
+          "success": 24,
+          "pct": 26.67
+        },
+        "10": {
+          "success": 59,
+          "pct": 65.56
+        },
+        "15": {
+          "success": 73,
+          "pct": 81.11
+        },
+        "20": {
+          "success": 77,
+          "pct": 85.56
+        },
+        "25": {
+          "success": 77,
+          "pct": 85.56
+        },
+        "32": {
+          "success": 77,
+          "pct": 85.56
+        }
+      },
+      "per_task": {
+        "T1_STACK_ORDERED": {
+          "n": 30,
+          "5": 0,
+          "10": 5,
+          "15": 13,
+          "20": 17,
+          "25": 17,
+          "32": 17
+        },
+        "T5_UNSTACK_SWAP": {
+          "n": 30,
+          "5": 14,
+          "10": 30,
+          "15": 30,
+          "20": 30,
+          "25": 30,
+          "32": 30
+        },
+        "T6_OBSTACLE_CLEARANCE": {
+          "n": 30,
+          "5": 10,
+          "10": 24,
+          "15": 30,
+          "20": 30,
+          "25": 30,
+          "32": 30
+        }
+      }
+    },
+    "r3_torque_limits::torque_87_12_gc": {
+      "n_posed_stack_trials": 90,
+      "by_tol_mm": {
+        "5": {
+          "success": 18,
+          "pct": 20.0
+        },
+        "10": {
+          "success": 43,
+          "pct": 47.78
+        },
+        "15": {
+          "success": 64,
+          "pct": 71.11
+        },
+        "20": {
+          "success": 72,
+          "pct": 80.0
+        },
+        "25": {
+          "success": 72,
+          "pct": 80.0
+        },
+        "32": {
+          "success": 73,
+          "pct": 81.11
+        }
+      },
+      "per_task": {
+        "T1_STACK_ORDERED": {
+          "n": 30,
+          "5": 1,
+          "10": 4,
+          "15": 9,
+          "20": 13,
+          "25": 13,
+          "32": 14
+        },
+        "T5_UNSTACK_SWAP": {
+          "n": 30,
+          "5": 6,
+          "10": 18,
+          "15": 27,
+          "20": 30,
+          "25": 30,
+          "32": 30
+        },
+        "T6_OBSTACLE_CLEARANCE": {
+          "n": 30,
+          "5": 11,
+          "10": 21,
+          "15": 28,
+          "20": 29,
+          "25": 29,
+          "32": 29
+        }
+      }
+    },
+    "e7_sensitivity::four_cameras_lowfric": {
+      "n_posed_stack_trials": 270,
+      "by_tol_mm": {
+        "5": {
+          "success": 79,
+          "pct": 29.26
+        },
+        "10": {
+          "success": 158,
+          "pct": 58.52
+        },
+        "15": {
+          "success": 167,
+          "pct": 61.85
+        },
+        "20": {
+          "success": 169,
+          "pct": 62.59
+        },
+        "25": {
+          "success": 174,
+          "pct": 64.44
+        },
+        "32": {
+          "success": 175,
+          "pct": 64.81
+        }
+      },
+      "per_task": {
+        "T1_STACK_ORDERED": {
+          "n": 90,
+          "5": 9,
+          "10": 15,
+          "15": 16,
+          "20": 17,
+          "25": 17,
+          "32": 17
+        },
+        "T5_UNSTACK_SWAP": {
+          "n": 90,
+          "5": 36,
+          "10": 61,
+          "15": 64,
+          "20": 65,
+          "25": 68,
+          "32": 69
+        },
+        "T6_OBSTACLE_CLEARANCE": {
+          "n": 90,
+          "5": 34,
+          "10": 82,
+          "15": 87,
+          "20": 87,
+          "25": 89,
+          "32": 89
+        }
+      }
+    },
+    "e7_sensitivity::roboteach_lowfric": {
+      "n_posed_stack_trials": 270,
+      "by_tol_mm": {
+        "5": {
+          "success": 113,
+          "pct": 41.85
+        },
+        "10": {
+          "success": 207,
+          "pct": 76.67
+        },
+        "15": {
+          "success": 249,
+          "pct": 92.22
+        },
+        "20": {
+          "success": 258,
+          "pct": 95.56
+        },
+        "25": {
+          "success": 259,
+          "pct": 95.93
+        },
+        "32": {
+          "success": 266,
+          "pct": 98.52
+        }
+      },
+      "per_task": {
+        "T1_STACK_ORDERED": {
+          "n": 90,
+          "5": 41,
+          "10": 70,
+          "15": 84,
+          "20": 87,
+          "25": 87,
+          "32": 87
+        },
+        "T5_UNSTACK_SWAP": {
+          "n": 90,
+          "5": 34,
+          "10": 69,
+          "15": 84,
+          "20": 89,
+          "25": 89,
+          "32": 90
+        },
+        "T6_OBSTACLE_CLEARANCE": {
+          "n": 90,
+          "5": 38,
+          "10": 68,
+          "15": 81,
+          "20": 82,
+          "25": 83,
+          "32": 89
+        }
+      }
+    },
+    "e7b_sensitivity_rule::rule_planner_lowfric": {
+      "n_posed_stack_trials": 90,
+      "by_tol_mm": {
+        "5": {
+          "success": 43,
+          "pct": 47.78
+        },
+        "10": {
+          "success": 79,
+          "pct": 87.78
+        },
+        "15": {
+          "success": 88,
+          "pct": 97.78
+        },
+        "20": {
+          "success": 89,
+          "pct": 98.89
+        },
+        "25": {
+          "success": 89,
+          "pct": 98.89
+        },
+        "32": {
+          "success": 89,
+          "pct": 98.89
+        }
+      },
+      "per_task": {
+        "T1_STACK_ORDERED": {
+          "n": 30,
+          "5": 15,
+          "10": 24,
+          "15": 28,
+          "20": 29,
+          "25": 29,
+          "32": 29
+        },
+        "T5_UNSTACK_SWAP": {
+          "n": 30,
+          "5": 13,
+          "10": 28,
+          "15": 30,
+          "20": 30,
+          "25": 30,
+          "32": 30
+        },
+        "T6_OBSTACLE_CLEARANCE": {
+          "n": 30,
+          "5": 15,
+          "10": 27,
+          "15": 30,
+          "20": 30,
+          "25": 30,
+          "32": 30
+        }
+      }
+    }
+  },
+  "row_order_audit": {
+    "e1_repetitions::four_cameras": {
+      "n_posed": 60,
+      "geom_success": 14,
+      "geom_and_color_order_success": 13,
+      "color_order_preserved_of_geom_pct": 92.86
+    },
+    "e1_repetitions::roboteach_default": {
+      "n_posed": 60,
+      "geom_success": 56,
+      "geom_and_color_order_success": 56,
+      "color_order_preserved_of_geom_pct": 100.0
+    },
+    "e1_repetitions::roboteach": {
+      "n_posed": 60,
+      "geom_success": 56,
+      "geom_and_color_order_success": 56,
+      "color_order_preserved_of_geom_pct": 100.0
+    },
+    "r2_factorial_2x2::four_cameras_lift": {
+      "n_posed": 90,
+      "geom_success": 30,
+      "geom_and_color_order_success": 24,
+      "color_order_preserved_of_geom_pct": 80.0
+    },
+    "r3_controls_cd::control_c_geom_handbook_lift": {
+      "n_posed": 30,
+      "geom_success": 29,
+      "geom_and_color_order_success": 29,
+      "color_order_preserved_of_geom_pct": 100.0
+    },
+    "r3_controls_cd::control_d_cap_fewshot": {
+      "n_posed": 30,
+      "geom_success": 9,
+      "geom_and_color_order_success": 9,
+      "color_order_preserved_of_geom_pct": 100.0
+    },
+    "r2_json_and_hybrid::hybrid_router": {
+      "n_posed": 30,
+      "geom_success": 27,
+      "geom_and_color_order_success": 27,
+      "color_order_preserved_of_geom_pct": 100.0
+    },
+    "r3_hybrid_reps23::hybrid_router": {
+      "n_posed": 60,
+      "geom_success": 52,
+      "geom_and_color_order_success": 52,
+      "color_order_preserved_of_geom_pct": 100.0
+    },
+    "r3_torque_limits::pos_240_140": {
+      "n_posed": 30,
+      "geom_success": 27,
+      "geom_and_color_order_success": 27,
+      "color_order_preserved_of_geom_pct": 100.0
+    }
+  },
+  "exchangeability_audit": {
+    "roboteach_3rep_vs_control_c_1rep": {
+      "n_scenes": 180,
+      "reps_a": 3,
+      "reps_b": 1,
+      "diff_pp": -1.48,
+      "ci95_scene_bootstrap_pp": [
+        -5.56,
+        2.41
+      ],
+      "p_signflip_perm": 0.5321,
+      "nonzero_scene_diffs": {
+        "total": 36,
+        "pos": 13,
+        "neg": 23
+      },
+      "matched_single_rep_mcnemar": {
+        "rep1_vs_rep1": {
+          "n_matched": 180,
+          "b_only_a": 8,
+          "c_only_b": 12,
+          "p_value": 0.5034446716308594
+        },
+        "rep2_vs_rep1": {
+          "n_matched": 180,
+          "b_only_a": 9,
+          "c_only_b": 10,
+          "p_value": 1.0
+        },
+        "rep3_vs_rep1": {
+          "n_matched": 180,
+          "b_only_a": 9,
+          "c_only_b": 12,
+          "p_value": 0.6636238098144531
+        }
+      }
+    },
+    "roboteach_3rep_vs_rule_1rep": {
+      "n_scenes": 180,
+      "reps_a": 3,
+      "reps_b": 1,
+      "diff_pp": -4.81,
+      "ci95_scene_bootstrap_pp": [
+        -8.89,
+        -0.74
+      ],
+      "p_signflip_perm": 0.0285,
+      "nonzero_scene_diffs": {
+        "total": 38,
+        "pos": 7,
+        "neg": 31
+      },
+      "matched_single_rep_mcnemar": {
+        "rep1_vs_rep1": {
+          "n_matched": 180,
+          "b_only_a": 6,
+          "c_only_b": 16,
+          "p_value": 0.052478790283203125
+        },
+        "rep2_vs_rep1": {
+          "n_matched": 180,
+          "b_only_a": 7,
+          "c_only_b": 14,
+          "p_value": 0.18924713134765625
+        },
+        "rep3_vs_rep1": {
+          "n_matched": 180,
+          "b_only_a": 6,
+          "c_only_b": 15,
+          "p_value": 0.0783538818359375
+        }
+      }
+    },
+    "methodological_note": "When K_A != K_B (e.g., 3 reps vs 1 rep) on binary outcomes with p != 0.5, d_s = mean_3(A) - y_1(B) is NOT strictly symmetric around 0 under H0 because Var(mean_3) = p(1-p)/3 < p(1-p) = Var(y_1), creating asymmetric fractional atoms (+1/3, +2/3 vs -1/3, -2/3). Therefore: (1) primary factorial contrasts MUST use matched equal rep counts (K_A = K_B = 3 in Tier 1-Full), where d_s is strictly exchangeable under H0; (2) for any unequal-rep contrast (e.g., 3-rep vs deterministic 1-rep), report task-stratified scene-clustered bootstrap CI as primary (no symmetry assumption) alongside per-repetition matched exact McNemar (and note sign-flip permutation as approximate sensitivity check)."
+  }
+}
