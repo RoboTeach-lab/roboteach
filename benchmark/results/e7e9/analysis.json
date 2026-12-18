@@ -1,0 +1,486 @@
+{
+ "e7": {
+  "family": {
+   "neutral_vs_lift_01": {
+    "n_scenes": 180,
+    "reps": 3,
+    "a": "251/540",
+    "b": "255/540",
+    "diff_pp": -0.74,
+    "ci95_pp": [
+     -4.44,
+     2.96
+    ],
+    "ci90_pp": [
+     -3.89,
+     2.41
+    ],
+    "p_exact": 0.7759174276020457,
+    "equivalent_at_margin_pp": {
+     "2.0": false,
+     "3.0": false,
+     "5.0": true
+    },
+    "p_holm": 0.7759174276020457,
+    "equal_task_weight": {
+     "diff_pp": -0.74,
+     "ci95_pp": [
+      -4.44,
+      2.96
+     ],
+     "scenes_per_task": {
+      "T1_STACK_ORDERED": 30,
+      "T2_ALIGN_ROW": 30,
+      "T3_DIAGONAL_PAIR": 30,
+      "T4_PLACE_INSIDE": 30,
+      "T5_UNSTACK_SWAP": 30,
+      "T6_OBSTACLE_CLEARANCE": 30
+     }
+    }
+   },
+   "handbook_vs_neutral": {
+    "n_scenes": 180,
+    "reps": 3,
+    "a": "435/540",
+    "b": "251/540",
+    "diff_pp": 34.07,
+    "ci95_pp": [
+     29.44,
+     38.7
+    ],
+    "ci90_pp": [
+     30.19,
+     37.96
+    ],
+    "p_exact": 4.11189210580703e-21,
+    "equivalent_at_margin_pp": {
+     "2.0": false,
+     "3.0": false,
+     "5.0": false
+    },
+    "p_holm": 8.22378421161406e-21,
+    "equal_task_weight": {
+     "diff_pp": 34.07,
+     "ci95_pp": [
+      29.44,
+      38.7
+     ],
+     "scenes_per_task": {
+      "T1_STACK_ORDERED": 30,
+      "T2_ALIGN_ROW": 30,
+      "T3_DIAGONAL_PAIR": 30,
+      "T4_PLACE_INSIDE": 30,
+      "T5_UNSTACK_SWAP": 30,
+      "T6_OBSTACLE_CLEARANCE": 30
+     }
+    }
+   }
+  },
+  "family_valid_scenes": {
+   "neutral_vs_lift_01": {
+    "n_scenes": 170,
+    "reps": 3,
+    "a": "247/510",
+    "b": "251/510",
+    "diff_pp": -0.78,
+    "ci95_pp": [
+     -4.71,
+     3.14
+    ],
+    "ci90_pp": [
+     -4.12,
+     2.55
+    ],
+    "p_exact": 0.7759174276020457,
+    "equivalent_at_margin_pp": {
+     "2.0": false,
+     "3.0": false,
+     "5.0": true
+    },
+    "p_holm": 0.7759174276020457,
+    "equal_task_weight": {
+     "diff_pp": -0.75,
+     "ci95_pp": [
+      -4.59,
+      3.04
+     ],
+     "scenes_per_task": {
+      "T1_STACK_ORDERED": 28,
+      "T2_ALIGN_ROW": 29,
+      "T3_DIAGONAL_PAIR": 29,
+      "T4_PLACE_INSIDE": 25,
+      "T5_UNSTACK_SWAP": 30,
+      "T6_OBSTACLE_CLEARANCE": 29
+     }
+    }
+   },
+   "handbook_vs_neutral": {
+    "n_scenes": 170,
+    "reps": 3,
+    "a": "420/510",
+    "b": "247/510",
+    "diff_pp": 33.92,
+    "ci95_pp": [
+     29.22,
+     38.63
+    ],
+    "ci90_pp": [
+     30.0,
+     37.84
+    ],
+    "p_exact": 6.196244855629646e-20,
+    "equivalent_at_margin_pp": {
+     "2.0": false,
+     "3.0": false,
+     "5.0": false
+    },
+    "p_holm": 1.2392489711259293e-19,
+    "equal_task_weight": {
+     "diff_pp": 34.63,
+     "ci95_pp": [
+      29.84,
+      39.33
+     ],
+     "scenes_per_task": {
+      "T1_STACK_ORDERED": 28,
+      "T2_ALIGN_ROW": 29,
+      "T3_DIAGONAL_PAIR": 29,
+      "T4_PLACE_INSIDE": 25,
+      "T5_UNSTACK_SWAP": 30,
+      "T6_OBSTACLE_CLEARANCE": 29
+     }
+    }
+   }
+  },
+  "wall_contacts": {
+   "neutral": {
+    "T1_STACK_ORDERED": "0/90",
+    "T2_ALIGN_ROW": "0/90",
+    "T3_DIAGONAL_PAIR": "0/90",
+    "T4_PLACE_INSIDE": "0/90",
+    "T5_UNSTACK_SWAP": "0/90",
+    "T6_OBSTACLE_CLEARANCE": "2/90"
+   }
+  },
+  "usage": {
+   "trials": 540,
+   "tokens_per_trial": 1484.2,
+   "api_s_per_trial": 5.125,
+   "missing_trials": 0,
+   "reasoning_tokens": 158537,
+   "ast_rejected_trials": 4,
+   "runtime_error_trials": 35,
+   "empty_plan_trials": 0
+  },
+  "parity": {
+   "trials": 540,
+   "prompt_as_expected": 540,
+   "start_poses_equal_archive": 540
+  },
+  "drift_descriptive": {
+   "rep1": {
+    "n_scenes": 180,
+    "reps": 1,
+    "a": "88/180",
+    "b": "84/180",
+    "diff_pp": 2.22,
+    "ci95_pp": [
+     -4.44,
+     8.89
+    ],
+    "ci90_pp": [
+     -3.33,
+     7.78
+    ],
+    "p_exact": 0.6358280026288412,
+    "equivalent_at_margin_pp": {
+     "2.0": false,
+     "3.0": false,
+     "5.0": false
+    },
+    "p_holm": 0.6358280026288412,
+    "equal_task_weight": {
+     "diff_pp": 2.22,
+     "ci95_pp": [
+      -4.44,
+      8.89
+     ],
+     "scenes_per_task": {
+      "T1_STACK_ORDERED": 30,
+      "T2_ALIGN_ROW": 30,
+      "T3_DIAGONAL_PAIR": 30,
+      "T4_PLACE_INSIDE": 30,
+      "T5_UNSTACK_SWAP": 30,
+      "T6_OBSTACLE_CLEARANCE": 30
+     }
+    }
+   },
+   "rep2": {
+    "n_scenes": 180,
+    "reps": 1,
+    "a": "88/180",
+    "b": "89/180",
+    "diff_pp": -0.56,
+    "ci95_pp": [
+     -7.78,
+     6.67
+    ],
+    "ci90_pp": [
+     -6.67,
+     5.56
+    ],
+    "p_exact": 1.0,
+    "equivalent_at_margin_pp": {
+     "2.0": false,
+     "3.0": false,
+     "5.0": false
+    },
+    "p_holm": 1.0,
+    "equal_task_weight": {
+     "diff_pp": -0.56,
+     "ci95_pp": [
+      -7.78,
+      6.67
+     ],
+     "scenes_per_task": {
+      "T1_STACK_ORDERED": 30,
+      "T2_ALIGN_ROW": 30,
+      "T3_DIAGONAL_PAIR": 30,
+      "T4_PLACE_INSIDE": 30,
+      "T5_UNSTACK_SWAP": 30,
+      "T6_OBSTACLE_CLEARANCE": 30
+     }
+    }
+   },
+   "rep3": {
+    "n_scenes": 180,
+    "reps": 1,
+    "a": "88/180",
+    "b": "82/180",
+    "diff_pp": 3.33,
+    "ci95_pp": [
+     -3.33,
+     10.0
+    ],
+    "ci90_pp": [
+     -2.78,
+     9.44
+    ],
+    "p_exact": 0.44079906734259566,
+    "equivalent_at_margin_pp": {
+     "2.0": false,
+     "3.0": false,
+     "5.0": false
+    },
+    "p_holm": 0.44079906734259566,
+    "equal_task_weight": {
+     "diff_pp": 3.33,
+     "ci95_pp": [
+      -3.89,
+      10.56
+     ],
+     "scenes_per_task": {
+      "T1_STACK_ORDERED": 30,
+      "T2_ALIGN_ROW": 30,
+      "T3_DIAGONAL_PAIR": 30,
+      "T4_PLACE_INSIDE": 30,
+      "T5_UNSTACK_SWAP": 30,
+      "T6_OBSTACLE_CLEARANCE": 30
+     }
+    }
+   }
+  },
+  "drift_parity": {
+   "trials": 180,
+   "prompt_as_expected": 180,
+   "start_poses_equal_archive": 180
+  }
+ },
+ "e8": {
+  "family": {
+   "removal_only": {
+    "n_scenes": 30,
+    "reps": 3,
+    "a": "66/90",
+    "b": "54/90",
+    "diff_pp": 13.33,
+    "ci95_pp": [
+     3.33,
+     24.44
+    ],
+    "ci90_pp": [
+     4.44,
+     23.33
+    ],
+    "p_exact": 0.039306640625,
+    "equivalent_at_margin_pp": {
+     "2.0": false,
+     "3.0": false,
+     "5.0": false
+    },
+    "p_holm": 0.039306640625,
+    "equal_task_weight": {
+     "diff_pp": 13.33,
+     "ci95_pp": [
+      3.33,
+      24.44
+     ],
+     "scenes_per_task": {
+      "T6_OBSTACLE_CLEARANCE": 30
+     }
+    }
+   },
+   "advice_given_removal": {
+    "n_scenes": 30,
+    "reps": 3,
+    "a": "89/90",
+    "b": "66/90",
+    "diff_pp": 25.56,
+    "ci95_pp": [
+     14.44,
+     37.78
+    ],
+    "ci90_pp": [
+     15.56,
+     35.56
+    ],
+    "p_exact": 0.0001220703125,
+    "equivalent_at_margin_pp": {
+     "2.0": false,
+     "3.0": false,
+     "5.0": false
+    },
+    "p_holm": 0.000244140625,
+    "equal_task_weight": {
+     "diff_pp": 25.56,
+     "ci95_pp": [
+      14.44,
+      37.78
+     ],
+     "scenes_per_task": {
+      "T6_OBSTACLE_CLEARANCE": 30
+     }
+    }
+   }
+  },
+  "family_valid_scenes": {
+   "removal_only": {
+    "n_scenes": 29,
+    "reps": 3,
+    "a": "64/87",
+    "b": "51/87",
+    "diff_pp": 14.94,
+    "ci95_pp": [
+     4.6,
+     26.44
+    ],
+    "ci90_pp": [
+     5.75,
+     24.14
+    ],
+    "p_exact": 0.01953125,
+    "equivalent_at_margin_pp": {
+     "2.0": false,
+     "3.0": false,
+     "5.0": false
+    },
+    "p_holm": 0.01953125,
+    "equal_task_weight": {
+     "diff_pp": 14.94,
+     "ci95_pp": [
+      4.6,
+      26.44
+     ],
+     "scenes_per_task": {
+      "T6_OBSTACLE_CLEARANCE": 29
+     }
+    }
+   },
+   "advice_given_removal": {
+    "n_scenes": 29,
+    "reps": 3,
+    "a": "86/87",
+    "b": "64/87",
+    "diff_pp": 25.29,
+    "ci95_pp": [
+     13.79,
+     37.93
+    ],
+    "ci90_pp": [
+     14.94,
+     35.63
+    ],
+    "p_exact": 0.000244140625,
+    "equivalent_at_margin_pp": {
+     "2.0": false,
+     "3.0": false,
+     "5.0": false
+    },
+    "p_holm": 0.00048828125,
+    "equal_task_weight": {
+     "diff_pp": 25.29,
+     "ci95_pp": [
+      13.79,
+      37.93
+     ],
+     "scenes_per_task": {
+      "T6_OBSTACLE_CLEARANCE": 29
+     }
+    }
+   }
+  },
+  "wall_contacts": {
+   "original": "75/90",
+   "clause_deleted": "54/90",
+   "advice_added": "7/90",
+   "clause_deleted_lift": "0/90"
+  },
+  "usage": {
+   "trials": 90,
+   "tokens_per_trial": 1259.2,
+   "api_s_per_trial": 6.68,
+   "missing_trials": 0,
+   "reasoning_tokens": 28628,
+   "ast_rejected_trials": 0,
+   "runtime_error_trials": 0,
+   "empty_plan_trials": 0
+  },
+  "parity": {
+   "trials": 90,
+   "prompt_as_expected": 90,
+   "start_poses_equal_archive": 90
+  },
+  "lift_on_descriptive": {
+   "n_scenes": 30,
+   "reps": 3,
+   "a": "90/90",
+   "b": "88/90",
+   "diff_pp": 2.22,
+   "ci95_pp": [
+    0.0,
+    5.56
+   ],
+   "ci90_pp": [
+    0.0,
+    4.44
+   ],
+   "p_exact": 0.5,
+   "equivalent_at_margin_pp": {
+    "2.0": false,
+    "3.0": false,
+    "5.0": true
+   },
+   "p_holm": 0.5,
+   "equal_task_weight": {
+    "diff_pp": 2.22,
+    "ci95_pp": [
+     0.0,
+     5.56
+    ],
+    "scenes_per_task": {
+     "T6_OBSTACLE_CLEARANCE": 30
+    }
+   }
+  }
+ }
+}

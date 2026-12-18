@@ -1,0 +1,75 @@
+{
+ "label": "POST-HOC audit of archived plans",
+ "grasp_order_field": {
+  "records": 4464,
+  "non_empty": 0
+ },
+ "t4_release_points": {
+  "rule_planner": {
+   "trials": 30,
+   "all_cubes_released_at_one_point": 0
+  },
+  "four_cameras_00": {
+   "trials": 90,
+   "all_cubes_released_at_one_point": 62
+  },
+  "four_cameras_lift_01": {
+   "trials": 90,
+   "all_cubes_released_at_one_point": 56
+  },
+  "roboteach_default_no_lift_10": {
+   "trials": 90,
+   "all_cubes_released_at_one_point": 0
+  },
+  "roboteach_default_11": {
+   "trials": 90,
+   "all_cubes_released_at_one_point": 0
+  },
+  "control_c_handbook": {
+   "trials": 90,
+   "all_cubes_released_at_one_point": 0
+  },
+  "control_d_fewshot": {
+   "trials": 90,
+   "all_cubes_released_at_one_point": 54
+  },
+  "hybrid_json_leakfree": {
+   "trials": 90,
+   "all_cubes_released_at_one_point": 0
+  }
+ },
+ "i1": {
+  "rule_planner": {
+   "grasp_calls_in_plans": 16,
+   "explicit_refusals": 0,
+   "max_cube_displacement_mm": 412.32
+  },
+  "direct_llm": {
+   "grasp_calls_in_plans": 0,
+   "explicit_refusals": 12,
+   "max_cube_displacement_mm": 0.36
+  },
+  "control_c_handbook": {
+   "grasp_calls_in_plans": 0,
+   "explicit_refusals": 13,
+   "max_cube_displacement_mm": 0.56
+  },
+  "hybrid_json": {
+   "grasp_calls_in_plans": 0,
+   "explicit_refusals": 11,
+   "max_cube_displacement_mm": 0.36
+  }
+ },
+ "p1_successes_by_grasp_order": {
+  "rule_planner": {},
+  "direct_llm": {
+   "red_cube > blue_cube > green_cube": 5
+  },
+  "control_c_handbook": {
+   "red_cube > blue_cube > green_cube": 15
+  },
+  "hybrid_json": {
+   "red_cube > blue_cube > green_cube": 2
+  }
+ }
+}

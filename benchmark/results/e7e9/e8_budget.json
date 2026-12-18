@@ -1,0 +1,47 @@
+{
+  "limit_usd": 0.1,
+  "spent_std_usd": 0.0495078,
+  "spent_cached_adj_usd": 0.0495078,
+  "reserved_inflight_usd": 0.0,
+  "total_calls": 181,
+  "total_retries": 1,
+  "prompt_tokens": 158918,
+  "cached_tokens": 0,
+  "completion_tokens": 67232,
+  "reasoning_tokens": 55832,
+  "returned_models": {
+    "gpt-6-luna": 181
+  },
+  "by_experiment": {
+    "e8_clause_deleted_pilot1:obstacle_clause_deleted_no_lift": {
+      "calls": 1,
+      "retries": 0,
+      "prompt_tokens": 878,
+      "cached_tokens": 0,
+      "completion_tokens": 345,
+      "reasoning_tokens": 296,
+      "std_usd": 0.0002603,
+      "cached_adj_usd": 0.0002603
+    },
+    "e8_clause_deleted:obstacle_clause_deleted_no_lift": {
+      "calls": 90,
+      "retries": 0,
+      "prompt_tokens": 79020,
+      "cached_tokens": 0,
+      "completion_tokens": 34310,
+      "reasoning_tokens": 28628,
+      "std_usd": 0.025057,
+      "cached_adj_usd": 0.025057
+    },
+    "e8_clause_deleted_lift:obstacle_clause_deleted_lift": {
+      "calls": 90,
+      "retries": 1,
+      "prompt_tokens": 79020,
+      "cached_tokens": 0,
+      "completion_tokens": 32577,
+      "reasoning_tokens": 26908,
+      "std_usd": 0.0241905,
+      "cached_adj_usd": 0.0241905
+    }
+  }
+}

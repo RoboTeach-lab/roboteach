@@ -1,0 +1,47 @@
+{
+  "limit_usd": 0.5,
+  "spent_std_usd": 0.2376267,
+  "spent_cached_adj_usd": 0.2038191,
+  "reserved_inflight_usd": 0.0,
+  "total_calls": 726,
+  "total_retries": 0,
+  "prompt_tokens": 703927,
+  "cached_tokens": 375640,
+  "completion_tokens": 334468,
+  "reasoning_tokens": 225560,
+  "returned_models": {
+    "gpt-6-luna": 726
+  },
+  "by_experiment": {
+    "e7_neutral_fewshot_pilot1:neutral_fewshot_lift_01": {
+      "calls": 6,
+      "retries": 0,
+      "prompt_tokens": 6287,
+      "cached_tokens": 0,
+      "completion_tokens": 2642,
+      "reasoning_tokens": 1690,
+      "std_usd": 0.0019497,
+      "cached_adj_usd": 0.0019497
+    },
+    "e7_neutral_fewshot:neutral_fewshot_lift_01": {
+      "calls": 540,
+      "retries": 0,
+      "prompt_tokens": 565080,
+      "cached_tokens": 375640,
+      "completion_tokens": 236376,
+      "reasoning_tokens": 158537,
+      "std_usd": 0.174696,
+      "cached_adj_usd": 0.1408884
+    },
+    "e7_drift_check:drift_four_cameras_lift_01": {
+      "calls": 180,
+      "retries": 0,
+      "prompt_tokens": 132560,
+      "cached_tokens": 0,
+      "completion_tokens": 95450,
+      "reasoning_tokens": 65333,
+      "std_usd": 0.060981,
+      "cached_adj_usd": 0.060981
+    }
+  }
+}
