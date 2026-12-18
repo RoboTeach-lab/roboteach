@@ -1,0 +1,110 @@
+{
+ "label": "POST-HOC replay check, default setting, zero API",
+ "summary": {
+  "e1": {
+   "passed": true,
+   "trials": 144,
+   "strict_success": 144,
+   "legacy_success": 144,
+   "failure_code": 144,
+   "initial_poses": 144,
+   "final_poses": 144,
+   "wall_contact_robot_steps": 144,
+   "wall_contact_cube_steps": 144,
+   "prompts_identical": 144,
+   "complete": 144
+  },
+  "e1_obstacle": {
+   "passed": true,
+   "trials": 6,
+   "strict_success": 6,
+   "legacy_success": 6,
+   "failure_code": 6,
+   "initial_poses": 6,
+   "final_poses": 6,
+   "wall_contact_robot_steps": 6,
+   "wall_contact_cube_steps": 6,
+   "prompts_identical": 6,
+   "complete": 6
+  },
+  "e7": {
+   "passed": true,
+   "trials": 18,
+   "strict_success": 18,
+   "legacy_success": 18,
+   "failure_code": 18,
+   "initial_poses": 18,
+   "final_poses": 18,
+   "wall_contact_robot_steps": 18,
+   "wall_contact_cube_steps": 18,
+   "prompts_identical": 18,
+   "complete": 18
+  },
+  "e8": {
+   "passed": true,
+   "trials": 3,
+   "strict_success": 3,
+   "legacy_success": 3,
+   "failure_code": 3,
+   "initial_poses": 3,
+   "final_poses": 3,
+   "wall_contact_robot_steps": 3,
+   "wall_contact_cube_steps": 3,
+   "prompts_identical": 3,
+   "complete": 3
+  },
+  "e8_lift": {
+   "passed": true,
+   "trials": 3,
+   "strict_success": 3,
+   "legacy_success": 3,
+   "failure_code": 3,
+   "initial_poses": 3,
+   "final_poses": 3,
+   "wall_contact_robot_steps": 3,
+   "wall_contact_cube_steps": 3,
+   "prompts_identical": 3,
+   "complete": 3
+  },
+  "e2": {
+   "passed": true,
+   "trials": 128,
+   "strict_success": 128,
+   "legacy_success": 128,
+   "failure_code": 128,
+   "initial_poses": 128,
+   "final_poses": 128,
+   "wall_contact_robot_steps": 128,
+   "wall_contact_cube_steps": 128,
+   "prompts_identical": 128,
+   "complete": 128
+  },
+  "e9_e1": {
+   "passed": true,
+   "trials": 90,
+   "strict_success": 90,
+   "legacy_success": 90,
+   "failure_code": 90,
+   "initial_poses": 90,
+   "final_poses": 90,
+   "wall_contact_robot_steps": 90,
+   "wall_contact_cube_steps": 90,
+   "prompts_identical": 90,
+   "complete": 90
+  },
+  "e9_e2": {
+   "passed": true,
+   "trials": 96,
+   "strict_success": 96,
+   "legacy_success": 96,
+   "failure_code": 96,
+   "initial_poses": 96,
+   "final_poses": 96,
+   "wall_contact_robot_steps": 96,
+   "wall_contact_cube_steps": 96,
+   "prompts_identical": 96,
+   "complete": 96
+  }
+ },
+ "mismatches": []
+}

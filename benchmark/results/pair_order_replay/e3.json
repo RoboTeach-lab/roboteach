@@ -1,0 +1,5769 @@
+{
+ "label": "POST-HOC SIMULATOR SENSITIVITY ANALYSIS: deterministic E3 conditions, deterministicOverlappingPairs=1, zero API",
+ "default_setting_check": {
+  "trials": 72,
+  "equal_outcomes": 72
+ },
+ "trials": [
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3000,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3001,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3002,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3003,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3004,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3005,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3006,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3007,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3008,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3009,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3010,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3011,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3012,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3013,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3014,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3015,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3016,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3017,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3018,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3019,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3020,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3021,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3022,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3023,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_Z_DROP"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3024,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_Z_DROP"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3025,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3026,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3027,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3028,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3029,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3100,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3101,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3102,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3103,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3104,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3105,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3106,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3107,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3108,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3109,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3110,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3111,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3112,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3113,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3114,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3115,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3116,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3117,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3118,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3119,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3120,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3121,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3122,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3123,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3124,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3125,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3126,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3127,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3128,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3129,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3200,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3201,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_XY_ALIGN"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3202,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3203,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3204,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_XY_ALIGN"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3205,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_EXEC_SYNTAX"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3206,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3207,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3208,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3209,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3210,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_EXEC_SYNTAX"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3211,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3212,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3213,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3214,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_XY_ALIGN"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3215,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3216,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_EXEC_SYNTAX"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3217,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3218,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3219,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_EXEC_SYNTAX"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3220,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3221,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_EXEC_SYNTAX"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3222,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_EXEC_SYNTAX"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3223,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3224,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3225,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3226,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_EXEC_SYNTAX"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3227,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_EXEC_SYNTAX"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3228,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3229,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3300,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3301,
+   "success": true,
+   "strict_success": false,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3302,
+   "success": true,
+   "strict_success": false,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3303,
+   "success": true,
+   "strict_success": false,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3304,
+   "success": true,
+   "strict_success": false,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3305,
+   "success": true,
+   "strict_success": false,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3306,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3307,
+   "success": true,
+   "strict_success": false,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3308,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3309,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3310,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3311,
+   "success": true,
+   "strict_success": false,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3312,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3313,
+   "success": true,
+   "strict_success": false,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3314,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3315,
+   "success": true,
+   "strict_success": false,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3316,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3317,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3318,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3319,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3320,
+   "success": true,
+   "strict_success": false,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3321,
+   "success": true,
+   "strict_success": false,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3322,
+   "success": true,
+   "strict_success": false,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3323,
+   "success": true,
+   "strict_success": false,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3324,
+   "success": true,
+   "strict_success": false,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3325,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3326,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3327,
+   "success": true,
+   "strict_success": false,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3328,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3329,
+   "success": true,
+   "strict_success": false,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3400,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3401,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3402,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3403,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3404,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3405,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3406,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3407,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3408,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3409,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3410,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3411,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3412,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3413,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3414,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3415,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3416,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3417,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3418,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3419,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3420,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3421,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3422,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3423,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3424,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3425,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3426,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3427,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3428,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3429,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3500,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3501,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3502,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3503,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3504,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3505,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3506,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3507,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3508,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3509,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3510,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3511,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3512,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3513,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3514,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3515,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3516,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3517,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3518,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3519,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3520,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3521,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3522,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3523,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3524,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3525,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3526,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3527,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3528,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_single_pixel",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3529,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3000,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3001,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3002,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3003,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3004,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3005,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3006,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3007,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3008,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3009,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3010,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3011,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3012,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3013,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3014,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3015,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3016,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3017,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3018,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3019,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3020,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3021,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3022,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3023,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3024,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3025,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3026,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3027,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3028,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3029,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3100,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3101,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3102,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3103,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_Z_DROP"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3104,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3105,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3106,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3107,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3108,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3109,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3110,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3111,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3112,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3113,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3114,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3115,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3116,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3117,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3118,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3119,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3120,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3121,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3122,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3123,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3124,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3125,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3126,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3127,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3128,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3129,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3200,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3201,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_XY_ALIGN"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3202,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3203,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3204,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_EXEC_SYNTAX"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3205,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_EXEC_SYNTAX"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3206,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3207,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3208,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3209,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3210,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_EXEC_SYNTAX"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3211,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3212,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3213,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3214,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_XY_ALIGN"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3215,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3216,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_EXEC_SYNTAX"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3217,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3218,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3219,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3220,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3221,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_EXEC_SYNTAX"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3222,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_EXEC_SYNTAX"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3223,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3224,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3225,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3226,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_EXEC_SYNTAX"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3227,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_EXEC_SYNTAX"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3228,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3229,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3300,
+   "success": true,
+   "strict_success": false,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3301,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3302,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3303,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3304,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3305,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3306,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3307,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3308,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3309,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3310,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3311,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3312,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3313,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3314,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3315,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3316,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3317,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3318,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3319,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3320,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3321,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3322,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3323,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3324,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3325,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3326,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3327,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3328,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3329,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3400,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3401,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3402,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3403,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3404,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3405,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3406,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3407,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3408,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3409,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3410,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3411,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3412,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3413,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3414,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3415,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3416,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3417,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3418,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3419,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3420,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3421,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3422,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3423,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3424,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3425,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3426,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3427,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3428,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3429,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3500,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3501,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3502,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3503,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3504,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3505,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3506,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3507,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3508,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3509,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3510,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3511,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3512,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3513,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3514,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3515,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3516,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3517,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3518,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3519,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3520,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3521,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3522,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3523,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3524,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3525,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3526,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3527,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3528,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_nocache",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3529,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3000,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3001,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3002,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3003,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3004,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3005,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3006,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3007,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3008,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3009,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3010,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3011,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3012,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3013,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3014,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3015,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3016,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_Z_DROP"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3017,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3018,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3019,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3020,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3021,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3022,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_Z_DROP"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3023,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3024,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3025,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3026,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3027,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3028,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3029,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3100,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3101,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3102,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3103,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_Z_DROP"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3104,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3105,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3106,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3107,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3108,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3109,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3110,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3111,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3112,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3113,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3114,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3115,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3116,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3117,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_Z_DROP"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3118,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3119,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3120,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3121,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3122,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3123,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3124,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3125,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3126,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3127,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3128,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3129,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3200,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3201,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_XY_ALIGN"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3202,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3203,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3204,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_EXEC_SYNTAX"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3205,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3206,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3207,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3208,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3209,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3210,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_EXEC_SYNTAX"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3211,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3212,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3213,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3214,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_XY_ALIGN"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3215,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3216,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3217,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3218,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3219,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3220,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3221,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_EXEC_SYNTAX"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3222,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_EXEC_SYNTAX"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3223,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3224,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3225,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3226,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_EXEC_SYNTAX"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3227,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3228,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3229,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3300,
+   "success": true,
+   "strict_success": false,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3301,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3302,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3303,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3304,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3305,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3306,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3307,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3308,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3309,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3310,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3311,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3312,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3313,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3314,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3315,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3316,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3317,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3318,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3319,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3320,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3321,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3322,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3323,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3324,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3325,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3326,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3327,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3328,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3329,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3400,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3401,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3402,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3403,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3404,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3405,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3406,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3407,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3408,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3409,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3410,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3411,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3412,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3413,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3414,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3415,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3416,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3417,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3418,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3419,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3420,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3421,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3422,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3423,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3424,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3425,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3426,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3427,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3428,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3429,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3500,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3501,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3502,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3503,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3504,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3505,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3506,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3507,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3508,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3509,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3510,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3511,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3512,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3513,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3514,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3515,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3516,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3517,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3518,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3519,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3520,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3521,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3522,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3523,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3524,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3525,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3526,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3527,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3528,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "1cam_top3d_withcache",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3529,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3000,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3001,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3002,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3003,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3004,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3005,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3006,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3007,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3008,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3009,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3010,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3011,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3012,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3013,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3014,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3015,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3016,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3017,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3018,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3019,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3020,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3021,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3022,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3023,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3024,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3025,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3026,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3027,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3028,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T1_STACK_ORDERED",
+   "seed": 3029,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3100,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_COLLISION"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3101,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3102,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3103,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_Z_DROP"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3104,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3105,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3106,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3107,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3108,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3109,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3110,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3111,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3112,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_XY_ALIGN"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3113,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3114,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3115,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3116,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3117,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3118,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3119,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3120,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3121,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3122,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3123,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3124,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3125,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3126,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3127,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3128,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T2_ALIGN_ROW",
+   "seed": 3129,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3200,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3201,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_XY_ALIGN"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3202,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3203,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3204,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_XY_ALIGN"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3205,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3206,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3207,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3208,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_XY_ALIGN"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3209,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3210,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3211,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3212,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3213,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3214,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_XY_ALIGN"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3215,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3216,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3217,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3218,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_XY_ALIGN"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3219,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3220,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_XY_ALIGN"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3221,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3222,
+   "success": false,
+   "strict_success": false,
+   "failure_code": "F_XY_ALIGN"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3223,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3224,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3225,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3226,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3227,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3228,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T3_DIAGONAL_PAIR",
+   "seed": 3229,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3300,
+   "success": true,
+   "strict_success": false,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3301,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3302,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3303,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3304,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3305,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3306,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3307,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3308,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3309,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3310,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3311,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3312,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3313,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3314,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3315,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3316,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3317,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3318,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3319,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3320,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3321,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3322,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3323,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3324,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3325,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3326,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3327,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3328,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T4_PLACE_INSIDE",
+   "seed": 3329,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3400,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3401,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3402,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3403,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3404,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3405,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3406,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3407,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3408,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3409,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3410,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3411,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3412,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3413,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3414,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3415,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3416,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3417,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3418,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3419,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3420,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3421,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3422,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3423,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3424,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3425,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3426,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3427,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3428,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T5_UNSTACK_SWAP",
+   "seed": 3429,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3500,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3501,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3502,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3503,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3504,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3505,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3506,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3507,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3508,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3509,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3510,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3511,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3512,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3513,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3514,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3515,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3516,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3517,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3518,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3519,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3520,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3521,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3522,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3523,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3524,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3525,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3526,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3527,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3528,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  },
+  {
+   "mode": "4cam_3d_withcache",
+   "task": "T6_OBSTACLE_CLEARANCE",
+   "seed": 3529,
+   "success": true,
+   "strict_success": true,
+   "failure_code": "None"
+  }
+ ]
+}
