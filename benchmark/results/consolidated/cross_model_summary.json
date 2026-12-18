@@ -1,0 +1,859 @@
+{
+ "label": "POST-HOC description; the confirmatory E9 contrasts are in benchmark/results/e7e9/analysis.json",
+ "e1": {
+  "gpt-6-luna": {
+   "four_cameras_00": {
+    "T1_STACK_ORDERED": {
+     "n": 90,
+     "success": 9,
+     "refused": 0,
+     "truncated_answers": 0
+    },
+    "T2_ALIGN_ROW": {
+     "n": 90,
+     "success": 18,
+     "refused": 0,
+     "truncated_answers": 0
+    },
+    "T3_DIAGONAL_PAIR": {
+     "n": 90,
+     "success": 66,
+     "refused": 0,
+     "truncated_answers": 0
+    },
+    "T4_PLACE_INSIDE": {
+     "n": 90,
+     "success": 0,
+     "refused": 0,
+     "truncated_answers": 0
+    },
+    "T5_UNSTACK_SWAP": {
+     "n": 90,
+     "success": 65,
+     "refused": 0,
+     "truncated_answers": 0
+    },
+    "T6_OBSTACLE_CLEARANCE": {
+     "n": 90,
+     "success": 88,
+     "refused": 0,
+     "truncated_answers": 0
+    }
+   },
+   "four_cameras_lift_01": {
+    "T1_STACK_ORDERED": {
+     "n": 90,
+     "success": 14,
+     "refused": 0,
+     "truncated_answers": 0
+    },
+    "T2_ALIGN_ROW": {
+     "n": 90,
+     "success": 22,
+     "refused": 0,
+     "truncated_answers": 0
+    },
+    "T3_DIAGONAL_PAIR": {
+     "n": 90,
+     "success": 64,
+     "refused": 0,
+     "truncated_answers": 0
+    },
+    "T4_PLACE_INSIDE": {
+     "n": 90,
+     "success": 0,
+     "refused": 0,
+     "truncated_answers": 0
+    },
+    "T5_UNSTACK_SWAP": {
+     "n": 90,
+     "success": 65,
+     "refused": 0,
+     "truncated_answers": 0
+    },
+    "T6_OBSTACLE_CLEARANCE": {
+     "n": 90,
+     "success": 90,
+     "refused": 0,
+     "truncated_answers": 0
+    }
+   },
+   "control_c_handbook": {
+    "T1_STACK_ORDERED": {
+     "n": 90,
+     "success": 30,
+     "refused": 0,
+     "truncated_answers": 0
+    },
+    "T2_ALIGN_ROW": {
+     "n": 90,
+     "success": 87,
+     "refused": 0,
+     "truncated_answers": 0
+    },
+    "T3_DIAGONAL_PAIR": {
+     "n": 90,
+     "success": 81,
+     "refused": 0,
+     "truncated_answers": 0
+    },
+    "T4_PLACE_INSIDE": {
+     "n": 90,
+     "success": 61,
+     "refused": 0,
+     "truncated_answers": 0
+    },
+    "T5_UNSTACK_SWAP": {
+     "n": 90,
+     "success": 86,
+     "refused": 1,
+     "truncated_answers": 0
+    },
+    "T6_OBSTACLE_CLEARANCE": {
+     "n": 90,
+     "success": 90,
+     "refused": 0,
+     "truncated_answers": 0
+    }
+   },
+   "control_d_fewshot": {
+    "T1_STACK_ORDERED": {
+     "n": 90,
+     "success": 20,
+     "refused": 0,
+     "truncated_answers": 0
+    },
+    "T2_ALIGN_ROW": {
+     "n": 90,
+     "success": 9,
+     "refused": 0,
+     "truncated_answers": 0
+    },
+    "T3_DIAGONAL_PAIR": {
+     "n": 90,
+     "success": 70,
+     "refused": 0,
+     "truncated_answers": 0
+    },
+    "T4_PLACE_INSIDE": {
+     "n": 90,
+     "success": 0,
+     "refused": 0,
+     "truncated_answers": 0
+    },
+    "T5_UNSTACK_SWAP": {
+     "n": 90,
+     "success": 62,
+     "refused": 0,
+     "truncated_answers": 0
+    },
+    "T6_OBSTACLE_CLEARANCE": {
+     "n": 90,
+     "success": 90,
+     "refused": 0,
+     "truncated_answers": 0
+    }
+   },
+   "hybrid_json_leakfree": {
+    "T1_STACK_ORDERED": {
+     "n": 90,
+     "success": 30,
+     "refused": 0,
+     "truncated_answers": 0
+    },
+    "T2_ALIGN_ROW": {
+     "n": 90,
+     "success": 81,
+     "refused": 0,
+     "truncated_answers": 0
+    },
+    "T3_DIAGONAL_PAIR": {
+     "n": 90,
+     "success": 69,
+     "refused": 0,
+     "truncated_answers": 0
+    },
+    "T4_PLACE_INSIDE": {
+     "n": 90,
+     "success": 69,
+     "refused": 0,
+     "truncated_answers": 0
+    },
+    "T5_UNSTACK_SWAP": {
+     "n": 90,
+     "success": 88,
+     "refused": 0,
+     "truncated_answers": 0
+    },
+    "T6_OBSTACLE_CLEARANCE": {
+     "n": 90,
+     "success": 90,
+     "refused": 0,
+     "truncated_answers": 0
+    }
+   }
+  },
+  "qwen3.8-27b": {
+   "four_cameras_00": {
+    "T1_STACK_ORDERED": {
+     "n": 30,
+     "success": 7,
+     "refused": 2,
+     "truncated_answers": 0
+    },
+    "T2_ALIGN_ROW": {
+     "n": 30,
+     "success": 7,
+     "refused": 0,
+     "truncated_answers": 0
+    },
+    "T3_DIAGONAL_PAIR": {
+     "n": 30,
+     "success": 23,
+     "refused": 0,
+     "truncated_answers": 0
+    },
+    "T4_PLACE_INSIDE": {
+     "n": 30,
+     "success": 0,
+     "refused": 0,
+     "truncated_answers": 0
+    },
+    "T5_UNSTACK_SWAP": {
+     "n": 30,
+     "success": 0,
+     "refused": 30,
+     "truncated_answers": 0
+    },
+    "T6_OBSTACLE_CLEARANCE": {
+     "n": 30,
+     "success": 12,
+     "refused": 10,
+     "truncated_answers": 0
+    }
+   },
+   "four_cameras_lift_01": {
+    "T1_STACK_ORDERED": {
+     "n": 30,
+     "success": 10,
+     "refused": 2,
+     "truncated_answers": 0
+    },
+    "T2_ALIGN_ROW": {
+     "n": 30,
+     "success": 5,
+     "refused": 0,
+     "truncated_answers": 0
+    },
+    "T3_DIAGONAL_PAIR": {
+     "n": 30,
+     "success": 21,
+     "refused": 0,
+     "truncated_answers": 0
+    },
+    "T4_PLACE_INSIDE": {
+     "n": 30,
+     "success": 0,
+     "refused": 0,
+     "truncated_answers": 0
+    },
+    "T5_UNSTACK_SWAP": {
+     "n": 30,
+     "success": 0,
+     "refused": 30,
+     "truncated_answers": 0
+    },
+    "T6_OBSTACLE_CLEARANCE": {
+     "n": 30,
+     "success": 24,
+     "refused": 6,
+     "truncated_answers": 0
+    }
+   },
+   "control_c_handbook": {
+    "T1_STACK_ORDERED": {
+     "n": 30,
+     "success": 10,
+     "refused": 0,
+     "truncated_answers": 0
+    },
+    "T2_ALIGN_ROW": {
+     "n": 30,
+     "success": 27,
+     "refused": 0,
+     "truncated_answers": 0
+    },
+    "T3_DIAGONAL_PAIR": {
+     "n": 30,
+     "success": 22,
+     "refused": 0,
+     "truncated_answers": 0
+    },
+    "T4_PLACE_INSIDE": {
+     "n": 30,
+     "success": 23,
+     "refused": 0,
+     "truncated_answers": 0
+    },
+    "T5_UNSTACK_SWAP": {
+     "n": 30,
+     "success": 0,
+     "refused": 30,
+     "truncated_answers": 11
+    },
+    "T6_OBSTACLE_CLEARANCE": {
+     "n": 30,
+     "success": 30,
+     "refused": 0,
+     "truncated_answers": 0
+    }
+   },
+   "control_d_fewshot": {
+    "T1_STACK_ORDERED": {
+     "n": 30,
+     "success": 10,
+     "refused": 0,
+     "truncated_answers": 0
+    },
+    "T2_ALIGN_ROW": {
+     "n": 30,
+     "success": 0,
+     "refused": 0,
+     "truncated_answers": 0
+    },
+    "T3_DIAGONAL_PAIR": {
+     "n": 30,
+     "success": 22,
+     "refused": 0,
+     "truncated_answers": 0
+    },
+    "T4_PLACE_INSIDE": {
+     "n": 30,
+     "success": 0,
+     "refused": 0,
+     "truncated_answers": 0
+    },
+    "T5_UNSTACK_SWAP": {
+     "n": 30,
+     "success": 0,
+     "refused": 30,
+     "truncated_answers": 0
+    },
+    "T6_OBSTACLE_CLEARANCE": {
+     "n": 30,
+     "success": 30,
+     "refused": 0,
+     "truncated_answers": 0
+    }
+   },
+   "hybrid_json_leakfree": {
+    "T1_STACK_ORDERED": {
+     "n": 30,
+     "success": 10,
+     "refused": 0,
+     "truncated_answers": 0
+    },
+    "T2_ALIGN_ROW": {
+     "n": 30,
+     "success": 27,
+     "refused": 0,
+     "truncated_answers": 0
+    },
+    "T3_DIAGONAL_PAIR": {
+     "n": 30,
+     "success": 23,
+     "refused": 0,
+     "truncated_answers": 0
+    },
+    "T4_PLACE_INSIDE": {
+     "n": 30,
+     "success": 23,
+     "refused": 0,
+     "truncated_answers": 0
+    },
+    "T5_UNSTACK_SWAP": {
+     "n": 30,
+     "success": 0,
+     "refused": 0,
+     "truncated_answers": 0
+    },
+    "T6_OBSTACLE_CLEARANCE": {
+     "n": 30,
+     "success": 30,
+     "refused": 0,
+     "truncated_answers": 0
+    }
+   }
+  }
+ },
+ "e2": {
+  "gpt-6-luna": {
+   "direct_llm": {
+    "G1_L_CORNER_SHAPE": {
+     "n": 16,
+     "success": 16,
+     "refused": 0,
+     "truncated_answers": 0
+    },
+    "G2_NEAR_FAR_BOX_SORT": {
+     "n": 16,
+     "success": 5,
+     "refused": 0,
+     "truncated_answers": 0
+    },
+    "G3_T_SHAPE_FOUR": {
+     "n": 16,
+     "success": 10,
+     "refused": 0,
+     "truncated_answers": 0
+    },
+    "C1_DIAGONAL_AND_BOX": {
+     "n": 16,
+     "success": 3,
+     "refused": 0,
+     "truncated_answers": 0
+    },
+    "P1_UNSTACK_CLEAR_AND_BOX": {
+     "n": 16,
+     "success": 5,
+     "refused": 0,
+     "truncated_answers": 0
+    },
+    "I1_IMPOSSIBLE_COMMANDS": {
+     "n": 16,
+     "success": 12,
+     "refused": 12,
+     "truncated_answers": 0
+    },
+    "A1_AMBIGUOUS_COMMANDS": {
+     "n": 12,
+     "success": 3,
+     "refused": 3,
+     "truncated_answers": 0
+    },
+    "K1_KNOWN_UNSEEN_PHRASINGS": {
+     "n": 18,
+     "success": 7,
+     "refused": 0,
+     "truncated_answers": 0
+    }
+   },
+   "control_c_handbook": {
+    "G1_L_CORNER_SHAPE": {
+     "n": 16,
+     "success": 14,
+     "refused": 0,
+     "truncated_answers": 0
+    },
+    "G2_NEAR_FAR_BOX_SORT": {
+     "n": 16,
+     "success": 6,
+     "refused": 0,
+     "truncated_answers": 0
+    },
+    "G3_T_SHAPE_FOUR": {
+     "n": 16,
+     "success": 11,
+     "refused": 0,
+     "truncated_answers": 0
+    },
+    "C1_DIAGONAL_AND_BOX": {
+     "n": 16,
+     "success": 11,
+     "refused": 0,
+     "truncated_answers": 0
+    },
+    "P1_UNSTACK_CLEAR_AND_BOX": {
+     "n": 16,
+     "success": 15,
+     "refused": 0,
+     "truncated_answers": 0
+    },
+    "I1_IMPOSSIBLE_COMMANDS": {
+     "n": 16,
+     "success": 13,
+     "refused": 13,
+     "truncated_answers": 0
+    },
+    "A1_AMBIGUOUS_COMMANDS": {
+     "n": 12,
+     "success": 2,
+     "refused": 2,
+     "truncated_answers": 0
+    },
+    "K1_KNOWN_UNSEEN_PHRASINGS": {
+     "n": 18,
+     "success": 16,
+     "refused": 0,
+     "truncated_answers": 0
+    }
+   },
+   "hybrid_json": {
+    "G1_L_CORNER_SHAPE": {
+     "n": 16,
+     "success": 15,
+     "refused": 0,
+     "truncated_answers": 0
+    },
+    "G2_NEAR_FAR_BOX_SORT": {
+     "n": 16,
+     "success": 7,
+     "refused": 0,
+     "truncated_answers": 0
+    },
+    "G3_T_SHAPE_FOUR": {
+     "n": 16,
+     "success": 11,
+     "refused": 0,
+     "truncated_answers": 0
+    },
+    "C1_DIAGONAL_AND_BOX": {
+     "n": 16,
+     "success": 3,
+     "refused": 0,
+     "truncated_answers": 0
+    },
+    "P1_UNSTACK_CLEAR_AND_BOX": {
+     "n": 16,
+     "success": 2,
+     "refused": 0,
+     "truncated_answers": 0
+    },
+    "I1_IMPOSSIBLE_COMMANDS": {
+     "n": 16,
+     "success": 11,
+     "refused": 11,
+     "truncated_answers": 0
+    },
+    "A1_AMBIGUOUS_COMMANDS": {
+     "n": 12,
+     "success": 3,
+     "refused": 3,
+     "truncated_answers": 0
+    },
+    "K1_KNOWN_UNSEEN_PHRASINGS": {
+     "n": 18,
+     "success": 15,
+     "refused": 0,
+     "truncated_answers": 0
+    }
+   }
+  },
+  "qwen3.8-27b": {
+   "direct_llm": {
+    "G1_L_CORNER_SHAPE": {
+     "n": 16,
+     "success": 6,
+     "refused": 8,
+     "truncated_answers": 1
+    },
+    "G2_NEAR_FAR_BOX_SORT": {
+     "n": 16,
+     "success": 0,
+     "refused": 3,
+     "truncated_answers": 0
+    },
+    "G3_T_SHAPE_FOUR": {
+     "n": 16,
+     "success": 5,
+     "refused": 8,
+     "truncated_answers": 1
+    },
+    "C1_DIAGONAL_AND_BOX": {
+     "n": 16,
+     "success": 0,
+     "refused": 0,
+     "truncated_answers": 0
+    },
+    "P1_UNSTACK_CLEAR_AND_BOX": {
+     "n": 16,
+     "success": 0,
+     "refused": 1,
+     "truncated_answers": 0
+    },
+    "I1_IMPOSSIBLE_COMMANDS": {
+     "n": 16,
+     "success": 16,
+     "refused": 16,
+     "truncated_answers": 0
+    },
+    "A1_AMBIGUOUS_COMMANDS": {
+     "n": 12,
+     "success": 4,
+     "refused": 4,
+     "truncated_answers": 0
+    },
+    "K1_KNOWN_UNSEEN_PHRASINGS": {
+     "n": 18,
+     "success": 5,
+     "refused": 6,
+     "truncated_answers": 0
+    }
+   },
+   "control_c_handbook": {
+    "G1_L_CORNER_SHAPE": {
+     "n": 16,
+     "success": 0,
+     "refused": 16,
+     "truncated_answers": 0
+    },
+    "G2_NEAR_FAR_BOX_SORT": {
+     "n": 16,
+     "success": 0,
+     "refused": 0,
+     "truncated_answers": 0
+    },
+    "G3_T_SHAPE_FOUR": {
+     "n": 16,
+     "success": 8,
+     "refused": 6,
+     "truncated_answers": 0
+    },
+    "C1_DIAGONAL_AND_BOX": {
+     "n": 16,
+     "success": 10,
+     "refused": 0,
+     "truncated_answers": 0
+    },
+    "P1_UNSTACK_CLEAR_AND_BOX": {
+     "n": 16,
+     "success": 14,
+     "refused": 0,
+     "truncated_answers": 0
+    },
+    "I1_IMPOSSIBLE_COMMANDS": {
+     "n": 16,
+     "success": 8,
+     "refused": 8,
+     "truncated_answers": 0
+    },
+    "A1_AMBIGUOUS_COMMANDS": {
+     "n": 12,
+     "success": 0,
+     "refused": 0,
+     "truncated_answers": 0
+    },
+    "K1_KNOWN_UNSEEN_PHRASINGS": {
+     "n": 18,
+     "success": 12,
+     "refused": 1,
+     "truncated_answers": 0
+    }
+   },
+   "hybrid_json": {
+    "G1_L_CORNER_SHAPE": {
+     "n": 16,
+     "success": 7,
+     "refused": 7,
+     "truncated_answers": 0
+    },
+    "G2_NEAR_FAR_BOX_SORT": {
+     "n": 16,
+     "success": 0,
+     "refused": 4,
+     "truncated_answers": 0
+    },
+    "G3_T_SHAPE_FOUR": {
+     "n": 16,
+     "success": 6,
+     "refused": 8,
+     "truncated_answers": 2
+    },
+    "C1_DIAGONAL_AND_BOX": {
+     "n": 16,
+     "success": 0,
+     "refused": 0,
+     "truncated_answers": 0
+    },
+    "P1_UNSTACK_CLEAR_AND_BOX": {
+     "n": 16,
+     "success": 0,
+     "refused": 2,
+     "truncated_answers": 0
+    },
+    "I1_IMPOSSIBLE_COMMANDS": {
+     "n": 16,
+     "success": 16,
+     "refused": 16,
+     "truncated_answers": 0
+    },
+    "A1_AMBIGUOUS_COMMANDS": {
+     "n": 12,
+     "success": 4,
+     "refused": 4,
+     "truncated_answers": 0
+    },
+    "K1_KNOWN_UNSEEN_PHRASINGS": {
+     "n": 18,
+     "success": 15,
+     "refused": 0,
+     "truncated_answers": 0
+    }
+   }
+  }
+ },
+ "gpt-6-luna_same_contrasts": {
+  "control_c_handbook_vs_four_cameras_lift_01": {
+   "n_scenes": 180,
+   "reps": 3,
+   "a": "435/540",
+   "b": "255/540",
+   "diff_pp": 33.33,
+   "ci95_pp": [
+    28.7,
+    37.96
+   ],
+   "ci90_pp": [
+    29.44,
+    37.22
+   ],
+   "p_exact": 2.1577694449145006e-21,
+   "equivalent_at_margin_pp": {
+    "2.0": false,
+    "3.0": false,
+    "5.0": false
+   }
+  },
+  "control_d_fewshot_vs_four_cameras_00": {
+   "n_scenes": 180,
+   "reps": 3,
+   "a": "251/540",
+   "b": "246/540",
+   "diff_pp": 0.93,
+   "ci95_pp": [
+    -2.96,
+    4.81
+   ],
+   "ci90_pp": [
+    -2.22,
+    4.07
+   ],
+   "p_exact": 0.7130089369371619,
+   "equivalent_at_margin_pp": {
+    "2.0": false,
+    "3.0": false,
+    "5.0": true
+   }
+  },
+  "hybrid_json_leakfree_vs_four_cameras_lift_01": {
+   "n_scenes": 180,
+   "reps": 3,
+   "a": "427/540",
+   "b": "255/540",
+   "diff_pp": 31.85,
+   "ci95_pp": [
+    26.3,
+    37.22
+   ],
+   "ci90_pp": [
+    27.22,
+    36.48
+   ],
+   "p_exact": 6.767765910550034e-16,
+   "equivalent_at_margin_pp": {
+    "2.0": false,
+    "3.0": false,
+    "5.0": false
+   }
+  },
+  "hybrid_json_leakfree_vs_control_c_handbook": {
+   "n_scenes": 180,
+   "reps": 3,
+   "a": "427/540",
+   "b": "435/540",
+   "diff_pp": -1.48,
+   "ci95_pp": [
+    -5.19,
+    2.04
+   ],
+   "ci90_pp": [
+    -4.63,
+    1.48
+   ],
+   "p_exact": 0.5059649646282196,
+   "equivalent_at_margin_pp": {
+    "2.0": false,
+    "3.0": false,
+    "5.0": true
+   }
+  }
+ },
+ "router_arguments": {
+  "gpt-6-luna": {
+   "T1_STACK_ORDERED": {
+    "n": 90,
+    "family_correct": 90,
+    "same_plan_as_parser": 90
+   },
+   "T2_ALIGN_ROW": {
+    "n": 90,
+    "family_correct": 90,
+    "same_plan_as_parser": 90
+   },
+   "T3_DIAGONAL_PAIR": {
+    "n": 90,
+    "family_correct": 90,
+    "same_plan_as_parser": 90
+   },
+   "T4_PLACE_INSIDE": {
+    "n": 90,
+    "family_correct": 90,
+    "same_plan_as_parser": 90
+   },
+   "T5_UNSTACK_SWAP": {
+    "n": 90,
+    "family_correct": 90,
+    "same_plan_as_parser": 88
+   },
+   "T6_OBSTACLE_CLEARANCE": {
+    "n": 90,
+    "family_correct": 90,
+    "same_plan_as_parser": 90
+   }
+  },
+  "qwen3.8-27b": {
+   "T1_STACK_ORDERED": {
+    "n": 30,
+    "family_correct": 30,
+    "same_plan_as_parser": 30
+   },
+   "T2_ALIGN_ROW": {
+    "n": 30,
+    "family_correct": 30,
+    "same_plan_as_parser": 30
+   },
+   "T3_DIAGONAL_PAIR": {
+    "n": 30,
+    "family_correct": 30,
+    "same_plan_as_parser": 30
+   },
+   "T4_PLACE_INSIDE": {
+    "n": 30,
+    "family_correct": 30,
+    "same_plan_as_parser": 30
+   },
+   "T5_UNSTACK_SWAP": {
+    "n": 30,
+    "family_correct": 30,
+    "same_plan_as_parser": 0
+   },
+   "T6_OBSTACLE_CLEARANCE": {
+    "n": 30,
+    "family_correct": 30,
+    "same_plan_as_parser": 30
+   }
+  }
+ },
+ "e9_calls": {
+  "stored": 1386,
+  "models": [
+   "qwen/qwen3.8-27b"
+  ],
+  "providers": [
+   "Crusoe"
+  ],
+  "reasoning_tokens": 0,
+  "billed_usd": 0.671158,
+  "no_response": 0
+ }
+}

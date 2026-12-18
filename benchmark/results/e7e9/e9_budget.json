@@ -1,0 +1,177 @@
+{
+  "limit_usd": 3.0,
+  "spent_std_usd": 0.74264975,
+  "spent_cached_adj_usd": 0.70778255,
+  "reserved_inflight_usd": 0.016284,
+  "total_calls": 1447,
+  "total_retries": 95,
+  "prompt_tokens": 1249255,
+  "cached_tokens": 348672,
+  "completion_tokens": 215168,
+  "reasoning_tokens": 0,
+  "returned_models": {
+    "qwen/qwen3.8-27b": 1447
+  },
+  "by_experiment": {
+    "e9_qwen_e1_pilot1:four_cameras_00": {
+      "calls": 6,
+      "retries": 0,
+      "prompt_tokens": 4988,
+      "cached_tokens": 768,
+      "completion_tokens": 1126,
+      "reasoning_tokens": 0,
+      "std_usd": 0.003499,
+      "cached_adj_usd": 0.0034222
+    },
+    "e9_qwen_e1_pilot1:four_cameras_lift_01": {
+      "calls": 6,
+      "retries": 0,
+      "prompt_tokens": 4988,
+      "cached_tokens": 4096,
+      "completion_tokens": 1082,
+      "reasoning_tokens": 0,
+      "std_usd": 0.003411,
+      "cached_adj_usd": 0.0030014
+    },
+    "e9_qwen_e1_pilot1:control_c_handbook": {
+      "calls": 6,
+      "retries": 0,
+      "prompt_tokens": 7736,
+      "cached_tokens": 1152,
+      "completion_tokens": 1815,
+      "reasoning_tokens": 0,
+      "std_usd": 0.005564,
+      "cached_adj_usd": 0.0054488
+    },
+    "e9_qwen_e1_pilot1:control_d_fewshot": {
+      "calls": 6,
+      "retries": 0,
+      "prompt_tokens": 6914,
+      "cached_tokens": 3904,
+      "completion_tokens": 678,
+      "reasoning_tokens": 0,
+      "std_usd": 0.0030845,
+      "cached_adj_usd": 0.0026941
+    },
+    "e9_qwen_e1_pilot1:hybrid_json_leakfree": {
+      "calls": 6,
+      "retries": 0,
+      "prompt_tokens": 1965,
+      "cached_tokens": 1024,
+      "completion_tokens": 494,
+      "reasoning_tokens": 0,
+      "std_usd": 0.00147925,
+      "cached_adj_usd": 0.00137685
+    },
+    "e2_unseen_pilot1:direct_llm": {
+      "calls": 8,
+      "retries": 0,
+      "prompt_tokens": 6699,
+      "cached_tokens": 1536,
+      "completion_tokens": 2296,
+      "reasoning_tokens": 0,
+      "std_usd": 0.00626675,
+      "cached_adj_usd": 0.00611315
+    },
+    "e2_unseen_pilot1:control_c_handbook": {
+      "calls": 8,
+      "retries": 0,
+      "prompt_tokens": 10363,
+      "cached_tokens": 1536,
+      "completion_tokens": 1645,
+      "reasoning_tokens": 0,
+      "std_usd": 0.00588075,
+      "cached_adj_usd": 0.00572715
+    },
+    "e2_unseen_pilot1:hybrid_json": {
+      "calls": 15,
+      "retries": 0,
+      "prompt_tokens": 8629,
+      "cached_tokens": 7488,
+      "completion_tokens": 3716,
+      "reasoning_tokens": 0,
+      "std_usd": 0.00958925,
+      "cached_adj_usd": 0.00884045
+    },
+    "e9_qwen_e1:four_cameras_00": {
+      "calls": 180,
+      "retries": 26,
+      "prompt_tokens": 149491,
+      "cached_tokens": 33792,
+      "completion_tokens": 32419,
+      "reasoning_tokens": 0,
+      "std_usd": 0.10221075,
+      "cached_adj_usd": 0.09883155
+    },
+    "e9_qwen_e1:four_cameras_lift_01": {
+      "calls": 180,
+      "retries": 69,
+      "prompt_tokens": 149491,
+      "cached_tokens": 44544,
+      "completion_tokens": 33174,
+      "reasoning_tokens": 0,
+      "std_usd": 0.10372075,
+      "cached_adj_usd": 0.09926635
+    },
+    "e9_qwen_e1:control_c_handbook": {
+      "calls": 180,
+      "retries": 0,
+      "prompt_tokens": 231931,
+      "cached_tokens": 34176,
+      "completion_tokens": 34653,
+      "reasoning_tokens": 0,
+      "std_usd": 0.12728875,
+      "cached_adj_usd": 0.12387115
+    },
+    "e9_qwen_e1:control_d_fewshot": {
+      "calls": 180,
+      "retries": 0,
+      "prompt_tokens": 207271,
+      "cached_tokens": 37696,
+      "completion_tokens": 20714,
+      "reasoning_tokens": 0,
+      "std_usd": 0.09324575,
+      "cached_adj_usd": 0.08947615
+    },
+    "e9_qwen_e1:hybrid_json_leakfree": {
+      "calls": 180,
+      "retries": 0,
+      "prompt_tokens": 58950,
+      "cached_tokens": 52416,
+      "completion_tokens": 14825,
+      "reasoning_tokens": 0,
+      "std_usd": 0.0443875,
+      "cached_adj_usd": 0.0391459
+    },
+    "e2_unseen_leakfree:direct_llm": {
+      "calls": 126,
+      "retries": 0,
+      "prompt_tokens": 104836,
+      "cached_tokens": 24192,
+      "completion_tokens": 23898,
+      "reasoning_tokens": 0,
+      "std_usd": 0.074005,
+      "cached_adj_usd": 0.0715858
+    },
+    "e2_unseen_leakfree:control_c_handbook": {
+      "calls": 126,
+      "retries": 0,
+      "prompt_tokens": 162544,
+      "cached_tokens": 24192,
+      "completion_tokens": 14649,
+      "reasoning_tokens": 0,
+      "std_usd": 0.069934,
+      "cached_adj_usd": 0.0675148
+    },
+    "e2_unseen_leakfree:hybrid_json": {
+      "calls": 234,
+      "retries": 0,
+      "prompt_tokens": 132459,
+      "cached_tokens": 76160,
+      "completion_tokens": 27984,
+      "reasoning_tokens": 0,
+      "std_usd": 0.08908275,
+      "cached_adj_usd": 0.08146675
+    }
+  }
+}
